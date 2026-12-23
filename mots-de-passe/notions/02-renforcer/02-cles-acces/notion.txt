@@ -1,0 +1,10 @@
+titre: Se connecter sans mot de passe
+genre: liens
+
+ressource: MDN, API Web Authentication | https://developer.mozilla.org/fr/docs/Web/API/Web_Authentication_API | français | cours | CC BY-SA
+ressource: Wikipédia, Authentification forte | https://fr.wikipedia.org/wiki/Authentification_forte | français | article | CC BY-SA
+ressource: Wikipédia, WebAuthn | https://fr.wikipedia.org/wiki/WebAuthn | français | article | CC BY-SA
+ressource: Wikipédia, Clé d'accès | https://fr.wikipedia.org/wiki/Cl%C3%A9_d'acc%C3%A8s | français | article | CC BY-SA
+ressource: Wikipedia, Passkey | https://en.wikipedia.org/wiki/Passkey | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Passkey Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Passkey_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: Privacy Guides, Clés de sécurité | https://www.privacyguides.org/fr/security-keys/ | français | outil | CC BY-SA

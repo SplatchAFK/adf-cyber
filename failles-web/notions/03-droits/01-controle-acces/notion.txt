@@ -1,0 +1,10 @@
+titre: Voir ce qui n'est pas à soi
+genre: liens
+
+ressource: OWASP Top 10, A01:2025 Broken Access Control | https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/ | anglais | cours | CC BY
+ressource: Payloads All The Things, Insecure Direct Object References | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Direct%20Object%20References | anglais | exemples | MIT
+ressource: Wikipédia, Contrôle d'accès | https://fr.wikipedia.org/wiki/Contr%C3%B4le_d'acc%C3%A8s | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Authorization Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Insecure Direct Object Reference Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Insecure Direct Object References | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References/ | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Bypassing Authorization Schema | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema/ | anglais | référence | CC BY-SA

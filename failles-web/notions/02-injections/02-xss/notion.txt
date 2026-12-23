@@ -1,0 +1,11 @@
+titre: Le script glissé dans la page
+genre: liens
+
+ressource: MDN, Content Security Policy (CSP) | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP | français | cours | CC BY-SA
+ressource: MDN, Cross-site scripting (XSS) | https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/XSS | anglais | cours | CC BY-SA
+ressource: Payloads All The Things, XSS Injection | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XSS%20Injection | anglais | exemples | MIT
+ressource: Wikipédia, Cross-site scripting | https://fr.wikipedia.org/wiki/Cross-site_scripting | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Cross Site Scripting Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, DOM based XSS Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Reflected Cross Site Scripting | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/01-Testing_for_Reflected_Cross_Site_Scripting/ | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Stored Cross Site Scripting | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/02-Testing_for_Stored_Cross_Site_Scripting/ | anglais | référence | CC BY-SA

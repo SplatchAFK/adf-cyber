@@ -1,0 +1,10 @@
+titre: Cookies et sessions
+genre: liens
+
+ressource: MDN, Utiliser les cookies HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Cookies | français | cours | CC BY-SA
+ressource: OWASP Top 10, A07:2025 Authentication Failures | https://top10.owasp.org/2025/A07_2025-Authentication_Failures/ | anglais | cours | CC BY
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Session hijacking | https://en.wikipedia.org/wiki/Session_hijacking | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Session Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Cookies Attributes | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes/ | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Session Management Schema | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/01-Testing_for_Session_Management_Schema/ | anglais | référence | CC BY-SA

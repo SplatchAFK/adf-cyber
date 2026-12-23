@@ -1,0 +1,11 @@
+titre: Écouter et couper un réseau
+genre: liens
+
+ressource: Security in a Box, Comment fonctionne internet et comment il peut être censuré | https://securityinabox.org/fr/internet-connection/how-the-internet-works | français | cours | CC BY-SA
+ressource: School of SRE, Part II: Network Security | https://linkedin.github.io/school-of-sre/level101/security/network_security/ | anglais | cours | CC BY
+ressource: School of SRE, Security | https://linkedin.github.io/school-of-sre/level102/networking/security/ | anglais | cours | CC BY
+ressource: Wikipédia, Attaque de l'homme du milieu | https://fr.wikipedia.org/wiki/Attaque_de_l'homme_du_milieu | français | article | CC BY-SA
+ressource: Wikipédia, Analyseur de paquets | https://fr.wikipedia.org/wiki/Analyseur_de_paquets | français | article | CC BY-SA
+ressource: Wikipédia, Attaque par déni de service | https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service | français | article | CC BY-SA
+ressource: Wikipédia, ARP poisoning | https://fr.wikipedia.org/wiki/ARP_poisoning | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Denial of Service Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Denial_of_Service_Cheat_Sheet.html | anglais | référence | CC BY-SA

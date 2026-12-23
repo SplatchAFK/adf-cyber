@@ -1,0 +1,11 @@
+titre: Mon compte a été volé
+genre: liens
+
+ressource: Security in a Box, Récupération d'un compte possiblement compromis | https://securityinabox.org/fr/communication/account-compromise | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, Violation ou fuite de données personnelles, que faire ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fuite-de-donnees-personnelles | français | cours | Licence Ouverte
+ressource: Privacy Guides, Suppression de compte | https://www.privacyguides.org/fr/basics/account-deletion/ | français | cours | CC BY-SA
+ressource: Wikipédia, Fuite d'information | https://fr.wikipedia.org/wiki/Fuite_d'information | français | article | CC BY-SA
+ressource: Wikipédia, Have I Been Pwned? | https://fr.wikipedia.org/wiki/Have_I_Been_Pwned%3F | français | article | CC BY-SA
+ressource: Wikipédia, Usurpation d'identité | https://fr.wikipedia.org/wiki/Usurpation_d'identit%C3%A9 | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Credential Stuffing Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Forgot Password Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html | anglais | référence | CC BY-SA

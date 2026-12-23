@@ -1,0 +1,10 @@
+id: cyber
+genre: cursus
+nom: Les bases de la cybersécurité
+description: Comprendre comment on attaque pour savoir se défendre, sur des machines faites pour ça.
+version: 0.1.0
+base: 0.1.0
+groupe: penser | Penser sécurité
+groupe: attaques | Comment on attaque
+groupe: defendre | Se défendre
+groupe: s-entrainer | S'entraîner

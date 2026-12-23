@@ -1,0 +1,10 @@
+titre: Faire agir quelqu'un sans qu'il le sache
+genre: liens
+
+ressource: MDN, Cross-site request forgery (CSRF) | https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF | anglais | cours | CC BY-SA
+ressource: MDN, Clickjacking | https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Clickjacking | anglais | cours | CC BY-SA
+ressource: Payloads All The Things, Cross Site Request Forgery | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Cross-Site%20Request%20Forgery | anglais | exemples | MIT
+ressource: Wikipédia, Cross-site request forgery | https://fr.wikipedia.org/wiki/Cross-site_request_forgery | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Cross-Site Request Forgery Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Cross Site Request Forgery | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery/ | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Clickjacking Defense Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Clickjacking_Defense_Cheat_Sheet.html | anglais | référence | CC BY-SA

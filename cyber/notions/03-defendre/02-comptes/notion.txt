@@ -1,0 +1,10 @@
+titre: Protéger ses comptes
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Créer des mots de passe forts | https://ssd.eff.org/fr/module/cr%C3%A9er-des-mots-de-passe-robustes | français | cours | CC BY
+ressource: Security in a Box, Créer et maintenir des mots de passe forts | https://securityinabox.org/fr/passwords/passwords | français | cours | CC BY-SA
+ressource: Security in a Box, Utilisez l'authentification à deux facteurs | https://securityinabox.org/fr/passwords/2fa | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, Pourquoi et comment bien gérer ses mots de passe ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/mots-de-passe | français | cours | Licence Ouverte
+ressource: Privacy Guides, Authentification Multi-Facteurs | https://www.privacyguides.org/fr/basics/multi-factor-authentication/ | français | cours | CC BY-SA
+ressource: Wikipédia, Double authentification | https://fr.wikipedia.org/wiki/Double_authentification | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA

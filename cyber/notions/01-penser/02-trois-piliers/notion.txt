@@ -1,0 +1,11 @@
+titre: Secret, intact, disponible
+genre: liens
+
+ressource: Linux Goffinet, Cryptologie | https://linux.goffinet.org/administration/confidentialite/cryptologie | français | cours | CC BY-SA
+ressource: School of SRE, Part I: Fundamentals | https://linkedin.github.io/school-of-sre/level101/security/fundamentals/ | anglais | cours | CC BY
+ressource: Computer Networks, A Systems Approach, Trust and Threats | https://book.systemsapproach.org/security/trust.html | anglais | cours | CC BY
+ressource: Wikipédia, Sécurité de l'information | https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_de_l'information | français | article | CC BY-SA
+ressource: Wikipédia, Confidentialité | https://fr.wikipedia.org/wiki/Confidentialit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Intégrité (cryptographie) | https://fr.wikipedia.org/wiki/Int%C3%A9grit%C3%A9_(cryptographie) | français | article | CC BY-SA
+ressource: Wikipedia, Information security | https://en.wikipedia.org/wiki/Information_security | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Security Terminology Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Security_Terminology_Cheat_Sheet.html | anglais | référence | CC BY-SA

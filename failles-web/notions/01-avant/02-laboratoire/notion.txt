@@ -1,0 +1,10 @@
+titre: Un site fait pour être cassé
+genre: liens
+
+ressource: MDN, Qu'est-ce que sont les outils de développement ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools | français | cours | CC BY-SA
+ressource: OWASP Juice Shop | https://github.com/juice-shop/juice-shop | anglais | exercice | MIT
+ressource: OWASP WebGoat | https://github.com/WebGoat/WebGoat | anglais | exercice | GPL
+ressource: Damn Vulnerable Web Application | https://github.com/digininja/DVWA | anglais | exercice | GPL
+ressource: Payloads All The Things, Méthode et ressources | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Methodology%20and%20Resources | anglais | exemples | MIT
+ressource: Wikipédia, Test d'intrusion | https://fr.wikipedia.org/wiki/Test_d'intrusion | français | article | CC BY-SA
+ressource: OWASP, guide de test, Le guide complet | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/ | anglais | référence | CC BY-SA

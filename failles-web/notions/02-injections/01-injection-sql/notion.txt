@@ -1,0 +1,11 @@
+titre: L'injection SQL
+genre: liens
+
+ressource: MDN, Injection SQL | https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security#injection_sql | français | cours | CC BY-SA
+ressource: OWASP Top 10, A05:2025 Injection | https://top10.owasp.org/2025/A05_2025-Injection/ | anglais | cours | CC BY
+ressource: Payloads All The Things, SQL Injection | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection | anglais | exemples | MIT
+ressource: Rosetta Code, Parameterized SQL statement | https://rosettacode.org/wiki/Parameterized_SQL_statement | anglais | exemples | GNU FDL
+ressource: Wikipédia, Injection SQL | https://fr.wikipedia.org/wiki/Injection_SQL | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, SQL Injection Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Query Parameterization Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for SQL Injection | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05-Testing_for_SQL_Injection/ | anglais | référence | CC BY-SA

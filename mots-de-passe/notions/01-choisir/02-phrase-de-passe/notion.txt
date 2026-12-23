@@ -1,0 +1,10 @@
+titre: Une phrase tirée aux dés
+genre: liens
+
+ressource: Privacy Guides, Introduction aux mots de passe | https://www.privacyguides.org/fr/basics/passwords-overview/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Animated Overview: How to Make a Super-Secure Password Using Dice | https://ssd.eff.org/fr/module/animated-overview-how-make-super-secure-password-using-dice | anglais | cours | CC BY
+ressource: Wikipédia, Phrase secrète | https://fr.wikipedia.org/wiki/Phrase_secr%C3%A8te | français | article | CC BY-SA
+ressource: Wikipédia, Diceware | https://fr.wikipedia.org/wiki/Diceware | français | article | CC BY-SA
+ressource: Wikipédia, Entropie de Shannon | https://fr.wikipedia.org/wiki/Entropie_de_Shannon | français | article | CC BY-SA
+ressource: Wikipedia, Diceware | https://en.wikipedia.org/wiki/Diceware | anglais | article | CC BY-SA
+ressource: Wikipedia, Passphrase | https://en.wikipedia.org/wiki/Passphrase | anglais | article | CC BY-SA

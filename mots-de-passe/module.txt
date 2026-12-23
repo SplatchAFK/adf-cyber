@@ -1,0 +1,9 @@
+id: mots-de-passe
+genre: cursus
+nom: Mots de passe et comptes
+description: La protection la plus simple, et la plus souvent ratée.
+version: 0.1.0
+base: 0.1.0
+groupe: choisir | Choisir
+groupe: renforcer | Renforcer
+groupe: comprendre | Comprendre comment on les vole

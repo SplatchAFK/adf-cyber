@@ -1,0 +1,10 @@
+titre: Lire et rejouer une requête
+genre: liens
+
+ressource: MDN, Un aperçu de HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Overview | français | cours | CC BY-SA
+ressource: MDN, Messages HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Messages | français | cours | CC BY-SA
+ressource: Everything curl, HTTP with curl | https://everything.curl.dev/http/index.html | anglais | cours | CC BY
+ressource: Everything curl, Verbose | https://everything.curl.dev/usingcurl/verbose/index.html | anglais | cours | CC BY
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: MDN, Méthodes de requête HTTP | https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Methods | français | référence | CC BY-SA
+ressource: OWASP, guide de test, Fingerprint Web Server | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server/ | anglais | référence | CC BY-SA

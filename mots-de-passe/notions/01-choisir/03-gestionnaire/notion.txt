@@ -1,0 +1,11 @@
+titre: Un coffre pour tous les autres
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Choisir un gestionnaire de mots de passe | https://ssd.eff.org/fr/module/choisir-le-gestionnaire-de-mots-de-passe-qui-vous-convient | français | cours | CC BY
+ressource: Security in a Box, Gérez vos mots de passe en toute sécurité | https://securityinabox.org/fr/passwords/password-managers | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Animated Overview: Using Password Managers to Stay Safe Online | https://ssd.eff.org/fr/module/animated-overview-using-password-managers-stay-safe-online | anglais | cours | CC BY
+ressource: Wikipédia, Gestionnaire de mots de passe | https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe | français | article | CC BY-SA
+ressource: Wikipédia, KeePass | https://fr.wikipedia.org/wiki/KeePass | français | article | CC BY-SA
+ressource: Wikipédia, Bitwarden | https://fr.wikipedia.org/wiki/Bitwarden | français | article | CC BY-SA
+ressource: ArchWiki, List of applications/Security | https://wiki.archlinux.org/title/List_of_applications/Security | anglais | référence | GNU FDL
+ressource: Privacy Guides, Gestionnaires de mots de passe | https://www.privacyguides.org/fr/passwords/ | français | outil | CC BY-SA

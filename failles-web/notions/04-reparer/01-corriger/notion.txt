@@ -1,0 +1,11 @@
+titre: Fermer les portes
+genre: liens
+
+ressource: MDN, Politique de même origine (Same-origin) | https://developer.mozilla.org/fr/docs/Web/Security/Defenses/Same-origin_policy | français | cours | CC BY-SA
+ressource: MDN, Practical security implementation guides | https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides | anglais | cours | CC BY-SA
+ressource: OWASP Top 10, A02:2025 Security Misconfiguration | https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/ | anglais | cours | CC BY
+ressource: Wikipédia, HTTP Strict Transport Security | https://fr.wikipedia.org/wiki/HTTP_Strict_Transport_Security | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Input Validation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Content Security Policy Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, HTTP Security Response Headers Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Error Handling Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html | anglais | référence | CC BY-SA

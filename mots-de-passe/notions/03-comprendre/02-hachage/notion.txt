@@ -1,0 +1,12 @@
+titre: Comment un site doit les garder
+genre: liens
+
+ressource: Linux Goffinet, Cryptologie | https://linux.goffinet.org/administration/confidentialite/cryptologie | français | cours | CC BY-SA
+ressource: School of SRE, Part I: Fundamentals | https://linkedin.github.io/school-of-sre/level101/security/fundamentals/ | anglais | cours | CC BY
+ressource: Wikipédia, Salage (cryptographie) | https://fr.wikipedia.org/wiki/Salage_(cryptographie) | français | article | CC BY-SA
+ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
+ressource: Wikipédia, Bcrypt | https://fr.wikipedia.org/wiki/Bcrypt | français | article | CC BY-SA
+ressource: Wikipédia, Argon2 | https://fr.wikipedia.org/wiki/Argon2 | français | article | CC BY-SA
+ressource: Wikipédia, Rainbow table | https://fr.wikipedia.org/wiki/Rainbow_table | français | article | CC BY-SA
+ressource: Documentation de Python, hashlib --- Algorithmes de hachage sécurisés et synthèse de messages | https://docs.python.org/fr/3.11/library/hashlib.html | français | référence | PSF
+ressource: OWASP Cheat Sheets, Password Storage Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html | anglais | référence | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Faire parler le serveur à ta place
+genre: liens
+
+ressource: MDN, Server Side Request Forgery (SSRF) | https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/SSRF | anglais | cours | CC BY-SA
+ressource: OWASP Top 10, A10:2021 – Server-Side Request Forgery (SSRF) | https://top10.owasp.org/2021/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/ | anglais | cours | CC BY
+ressource: Payloads All The Things, Server Side Request Forgery | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery | anglais | exemples | MIT
+ressource: Wikipedia, Server-side request forgery | https://en.wikipedia.org/wiki/Server-side_request_forgery | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Server-Side Request Forgery Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP, guide de test, Testing for Server-Side Request Forgery | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/07-Input_Validation_Testing/19-Testing_for_Server-Side_Request_Forgery/ | anglais | référence | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Une faille, c'est quoi ?
+genre: liens
+
+ressource: MDN, Sécurité | https://developer.mozilla.org/fr/docs/Web/Security | français | cours | CC BY-SA
+ressource: OWASP Top 10, OWASP Top 10:2025 | https://top10.owasp.org/2025/ | anglais | cours | CC BY
+ressource: School of SRE, Part III: Threats, Attacks & Defense | https://linkedin.github.io/school-of-sre/level101/security/threats_attacks_defences/ | anglais | cours | CC BY
+ressource: Wikipédia, Vulnérabilité (informatique) | https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Common Vulnerabilities and Exposures | https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | français | article | CC BY-SA
+ressource: Wikipédia, Exploit (informatique) | https://fr.wikipedia.org/wiki/Exploit_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Vulnérabilité zero-day | https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_zero-day | français | article | CC BY-SA
+ressource: Wikipédia, Dépassement de tampon | https://fr.wikipedia.org/wiki/D%C3%A9passement_de_tampon | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Vulnerable Dependency Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

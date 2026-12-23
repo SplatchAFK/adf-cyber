@@ -1,0 +1,11 @@
+titre: Ce que la loi permet
+genre: liens
+
+ressource: OWASP, guide de test, Introduction | https://wstg.owasp.org/v4.2/2-Introduction/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Loi Godfrain | https://fr.wikipedia.org/wiki/Loi_Godfrain | français | article | CC BY-SA
+ressource: Wikipédia, Test d'intrusion | https://fr.wikipedia.org/wiki/Test_d'intrusion | français | article | CC BY-SA
+ressource: Wikipédia, Divulgation responsable | https://fr.wikipedia.org/wiki/Divulgation_responsable | français | article | CC BY-SA
+ressource: Wikipédia, Prime aux bogues | https://fr.wikipedia.org/wiki/Prime_aux_bogues | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, White hat hacker | https://en.wikipedia.org/wiki/White_hat_hacker | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Vulnerability Disclosure Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html | anglais | référence | CC BY-SA

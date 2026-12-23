@@ -1,0 +1,11 @@
+titre: Un mot de passe qui tient
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Créer des mots de passe forts | https://ssd.eff.org/fr/module/cr%C3%A9er-des-mots-de-passe-robustes | français | cours | CC BY
+ressource: Security in a Box, Créer et maintenir des mots de passe forts | https://securityinabox.org/fr/passwords/passwords | français | cours | CC BY-SA
+ressource: Privacy Guides, Introduction aux mots de passe | https://www.privacyguides.org/fr/basics/passwords-overview/ | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, Pourquoi et comment bien gérer ses mots de passe ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/mots-de-passe | français | cours | Licence Ouverte
+ressource: Rosetta Code, Password generator | https://rosettacode.org/wiki/Password_generator | anglais | exemples | GNU FDL
+ressource: Wikipédia, Mot de passe | https://fr.wikipedia.org/wiki/Mot_de_passe | français | article | CC BY-SA
+ressource: Wikipédia, Robustesse d'un mot de passe | https://fr.wikipedia.org/wiki/Robustesse_d'un_mot_de_passe | français | article | CC BY-SA
+ressource: NIST, Digital Identity Guidelines, SP 800-63B | https://pages.nist.gov/800-63-4/sp800-63b.html | anglais | référence | domaine public

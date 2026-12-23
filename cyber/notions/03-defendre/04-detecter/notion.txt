@@ -1,0 +1,10 @@
+titre: Voir qu'on est attaqué
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, En cas de piratage | https://debian-handbook.info/browse/fr-FR/stable/sect.dealing-with-compromised-machine.html | français | cours | CC BY-SA
+ressource: Linux Goffinet, Audit Linux | https://linux.goffinet.org/administration/audit/ | français | cours | CC BY-SA
+ressource: Security in a Box, Récupération d'un compte possiblement compromis | https://securityinabox.org/fr/communication/account-compromise | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Supervision : prévention, détection, dissuasion | https://debian-handbook.info/browse/fr-FR/stable/sect.supervision.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Système de détection d'intrusion | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9tection_d'intrusion | français | article | CC BY-SA
+ressource: Wikipédia, Honeypot | https://fr.wikipedia.org/wiki/Honeypot | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Logging Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html | anglais | référence | CC BY-SA

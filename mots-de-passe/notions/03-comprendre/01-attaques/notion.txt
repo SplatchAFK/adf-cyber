@@ -1,0 +1,12 @@
+titre: Deviner, essayer, réutiliser
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Créer des mots de passe forts | https://ssd.eff.org/fr/module/cr%C3%A9er-des-mots-de-passe-robustes | français | cours | CC BY
+ressource: School of SRE, Part III: Threats, Attacks & Defense | https://linkedin.github.io/school-of-sre/level101/security/threats_attacks_defences/ | anglais | cours | CC BY
+ressource: Wikipédia, Attaque par force brute | https://fr.wikipedia.org/wiki/Attaque_par_force_brute | français | article | CC BY-SA
+ressource: Wikipédia, Attaque par dictionnaire | https://fr.wikipedia.org/wiki/Attaque_par_dictionnaire | français | article | CC BY-SA
+ressource: Wikipédia, Credential stuffing | https://fr.wikipedia.org/wiki/Credential_stuffing | français | article | CC BY-SA
+ressource: Wikipédia, Cassage de mot de passe | https://fr.wikipedia.org/wiki/Cassage_de_mot_de_passe | français | article | CC BY-SA
+ressource: Wikipédia, Enregistreur de frappe | https://fr.wikipedia.org/wiki/Enregistreur_de_frappe | français | article | CC BY-SA
+ressource: Wikipédia, John the Ripper | https://fr.wikipedia.org/wiki/John_the_Ripper | français | article | CC BY-SA
+ressource: OWASP, guide de test, Testing for Default Credentials | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/02-Testing_for_Default_Credentials/ | anglais | référence | CC BY-SA

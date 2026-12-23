@@ -1,0 +1,10 @@
+id: failles-web
+genre: cursus
+nom: Failles du web
+description: Les erreurs qui ouvrent un site à n'importe qui.
+version: 0.1.0
+base: 0.1.0
+groupe: avant | Avant de commencer
+groupe: injections | Quand le site croit tout ce qu'on lui dit
+groupe: droits | Quand le site oublie de vérifier
+groupe: reparer | Réparer

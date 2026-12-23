@@ -1,0 +1,11 @@
+titre: Le deuxième verrou
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : activer l’authentification à deux facteurs | https://ssd.eff.org/fr/module/guide-pratique-activer-l%E2%80%99authentification-%C3%A0-deux-facteurs | français | cours | CC BY
+ressource: Security in a Box, Utilisez l'authentification à deux facteurs | https://securityinabox.org/fr/passwords/2fa | français | cours | CC BY-SA
+ressource: Privacy Guides, Authentification Multi-Facteurs | https://www.privacyguides.org/fr/basics/multi-factor-authentication/ | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, Comment protéger ses comptes en ligne avec la double authentification ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/double-authentification | français | cours | Licence Ouverte
+ressource: Wikipédia, Double authentification | https://fr.wikipedia.org/wiki/Double_authentification | français | article | CC BY-SA
+ressource: Wikipédia, Mot de passe à usage unique basé sur le temps | https://fr.wikipedia.org/wiki/Mot_de_passe_%C3%A0_usage_unique_bas%C3%A9_sur_le_temps | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Multifactor Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: Privacy Guides, L'authentification multifactorielle | https://www.privacyguides.org/fr/multi-factor-authentication/ | français | outil | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Protéger sa machine
+genre: liens
+
+ressource: Security in a Box, Protégez votre ordinateur Windows | https://securityinabox.org/fr/phones-and-computers/windows | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Linux | https://securityinabox.org/fr/phones-and-computers/linux | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Mac | https://securityinabox.org/fr/phones-and-computers/mac | français | cours | CC BY-SA
+ressource: Linux Goffinet, Sécurités MAC SElinux et AppArmor | https://linux.goffinet.org/administration/gestion-securisee/securites-mac-selinux-apparmor/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Sécurité | https://debian-handbook.info/browse/fr-FR/stable/security.html | français | cours | CC BY-SA
+ressource: Wikipédia, Mise à jour (informatique) | https://fr.wikipedia.org/wiki/Mise_%C3%A0_jour_(informatique) | français | article | CC BY-SA
+ressource: ArchWiki, Security | https://wiki.archlinux.org/title/Security | anglais | référence | GNU FDL
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

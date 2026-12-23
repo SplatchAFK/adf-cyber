@@ -1,0 +1,12 @@
+titre: Chiffrer, signer, hacher
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Que dois-je savoir sur le chiffrement ? | https://ssd.eff.org/fr/module/que-devrais-je-savoir-au-sujet-du-chiffrement%E2%80%89 | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Les notions essentielles du chiffrement | https://ssd.eff.org/fr/module/les-notions-essentielles-du-chiffrement | français | cours | CC BY
+ressource: Linux Goffinet, Cryptologie | https://linux.goffinet.org/administration/confidentialite/cryptologie | français | cours | CC BY-SA
+ressource: Linux Goffinet, Algorithmes de cryptographie symétrique (à clé secrète) | https://linux.goffinet.org/administration/confidentialite/chiffrement-symetrique | français | cours | CC BY-SA
+ressource: Linux Goffinet, Cryptographie asymétrique | https://linux.goffinet.org/administration/confidentialite/chiffrement-asymetrique | français | cours | CC BY-SA
+ressource: Computer Networks, A Systems Approach, Cryptographic Building Blocks | https://book.systemsapproach.org/security/crypto.html | anglais | cours | CC BY
+ressource: Rosetta Code, SHA-256 | https://rosettacode.org/wiki/SHA-256 | anglais | exemples | GNU FDL
+ressource: Wikipédia, Chiffrement | https://fr.wikipedia.org/wiki/Chiffrement | français | article | CC BY-SA
+ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
