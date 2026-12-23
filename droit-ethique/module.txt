@@ -1,0 +1,8 @@
+id: droit-ethique
+genre: cursus
+nom: Droit et éthique
+description: Public ne veut pas dire permis.
+version: 0.1.0
+base: 0.1.0
+groupe: limites | Les limites
+groupe: proteger | Protéger

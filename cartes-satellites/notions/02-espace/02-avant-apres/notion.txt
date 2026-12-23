@@ -1,0 +1,11 @@
+titre: Comparer deux dates
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Investigating Climate Change Adaptation | https://kit.exposingtheinvisible.org/en/climate-change-adaptation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Télédétection | https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9d%C3%A9tection | français | article | CC BY-SA
+ressource: Wikipédia, Occupation des sols | https://fr.wikipedia.org/wiki/Occupation_des_sols | français | article | CC BY-SA
+ressource: Wikipedia, Change detection (GIS) | https://en.wikipedia.org/wiki/Change_detection_(GIS) | anglais | article | CC BY-SA
+ressource: Wikipedia, Remote sensing | https://en.wikipedia.org/wiki/Remote_sensing | anglais | article | CC BY-SA
+ressource: Wikipedia, Time-lapse photography | https://en.wikipedia.org/wiki/Time-lapse_photography | anglais | article | CC BY-SA
+ressource: Wikipedia, Land cover | https://en.wikipedia.org/wiki/Land_cover | anglais | article | CC BY-SA

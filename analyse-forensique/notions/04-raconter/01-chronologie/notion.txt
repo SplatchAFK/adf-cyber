@@ -1,0 +1,12 @@
+titre: Reconstituer l'histoire
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Programming Historian, Designing a Deck of Timeline Cards for Tabletops and Tabletop Simulator | https://programminghistorian.org/en/lessons/designing-a-timeline-tabletop-simulator | anglais | cours | CC BY
+ressource: Wikipédia, Frise chronologique | https://fr.wikipedia.org/wiki/Frise_chronologique | français | article | CC BY-SA
+ressource: Wikipédia, Temps universel coordonné | https://fr.wikipedia.org/wiki/Temps_universel_coordonn%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Timeline | https://en.wikipedia.org/wiki/Timeline | anglais | article | CC BY-SA
+ressource: Wikipedia, Event reconstruction | https://en.wikipedia.org/wiki/Event_reconstruction | anglais | article | CC BY-SA
+ressource: Wikipedia, Time zone | https://en.wikipedia.org/wiki/Time_zone | anglais | article | CC BY-SA
+ressource: Wikipedia, Unix time | https://en.wikipedia.org/wiki/Unix_time | anglais | article | CC BY-SA

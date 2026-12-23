@@ -1,0 +1,11 @@
+titre: Limiter les accès
+genre: liens
+
+ressource: Linux Goffinet, Partie 12. Secure Shell | https://linux.goffinet.org/administration/secure-shell/introduction/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Pluggable Authentication Modules (PAM) | https://linux.goffinet.org/administration/securite-locale/pluggable-authentication-modules-pam/ | français | cours | CC BY-SA
+ressource: Wikipédia, Principe de moindre privilège | https://fr.wikipedia.org/wiki/Principe_de_moindre_privil%C3%A8ge | français | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: Wikipedia, Linux PAM | https://en.wikipedia.org/wiki/Linux_PAM | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, SSH Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/SSH_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: ArchWiki, Sudo | https://wiki.archlinux.org/title/Sudo | anglais | référence | GNU FDL
+ressource: ArchWiki, Fail2ban | https://wiki.archlinux.org/title/Fail2ban | anglais | référence | GNU FDL

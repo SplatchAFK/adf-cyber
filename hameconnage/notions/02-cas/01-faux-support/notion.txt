@@ -1,0 +1,11 @@
+titre: Faux support, faux colis, faux conseiller
+genre: liens
+
+ressource: Security in a Box, Protégez votre appareil contre les logiciels malveillants | https://securityinabox.org/fr/phones-and-computers/malware | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Sept étapes vers la sécurité numérique | https://ssd.eff.org/fr/module/sept-%C3%A9tapes-vers-la-s%C3%A9curit%C3%A9-num%C3%A9rique | français | cours | CC BY
+ressource: Wikipédia, Faux ordres de virement international | https://fr.wikipedia.org/wiki/Faux_ordres_de_virement_international | français | article | CC BY-SA
+ressource: Wikipedia, Technical support scam | https://en.wikipedia.org/wiki/Technical_support_scam | anglais | article | CC BY-SA
+ressource: Wikipedia, Email spoofing | https://en.wikipedia.org/wiki/Email_spoofing | anglais | article | CC BY-SA
+ressource: Wikipedia, Voice phishing | https://en.wikipedia.org/wiki/Voice_phishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Phishing | https://en.wikipedia.org/wiki/Phishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Romance scam | https://en.wikipedia.org/wiki/Romance_scam | anglais | article | CC BY-SA

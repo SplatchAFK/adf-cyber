@@ -1,0 +1,11 @@
+titre: Un deuxième rempart
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : activer l’authentification à deux facteurs | https://ssd.eff.org/fr/module/guide-pratique-activer-l%E2%80%99authentification-%C3%A0-deux-facteurs | français | cours | CC BY
+ressource: Security in a Box, Utilisez l'authentification à deux facteurs | https://securityinabox.org/fr/passwords/2fa | français | cours | CC BY-SA
+ressource: Privacy Guides, Authentification Multi-Facteurs | https://www.privacyguides.org/fr/basics/multi-factor-authentication/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Introduction aux mots de passe | https://www.privacyguides.org/fr/basics/passwords-overview/ | français | cours | CC BY-SA
+ressource: Wikipédia, Double authentification | https://fr.wikipedia.org/wiki/Double_authentification | français | article | CC BY-SA
+ressource: Wikipedia, Multi-factor authentication | https://en.wikipedia.org/wiki/Multi-factor_authentication | anglais | article | CC BY-SA
+ressource: Wikipedia, WebAuthn | https://en.wikipedia.org/wiki/WebAuthn | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Multifactor Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA

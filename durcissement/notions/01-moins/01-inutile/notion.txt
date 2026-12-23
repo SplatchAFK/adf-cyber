@@ -1,0 +1,11 @@
+titre: Enlever ce qui ne sert pas
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Autres considérations sur la sécurité | https://debian-handbook.info/browse/fr-FR/stable/sect.other-security-considerations.html | français | cours | CC BY-SA
+ressource: Introduction to Linux, Remote execution of applications | https://tldp.org/LDP/intro-linux/html/sect_10_05.html | anglais | cours | BSD
+ressource: tldr, systemctl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/systemctl.md | français | exemples | CC BY
+ressource: tldr, ss | https://github.com/tldr-pages/tldr/blob/main/pages/linux/ss.md | anglais | exemples | CC BY
+ressource: Wikipédia, Durcissement (informatique) | https://fr.wikipedia.org/wiki/Durcissement_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Hardening (computing) | https://en.wikipedia.org/wiki/Hardening_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Attack surface | https://en.wikipedia.org/wiki/Attack_surface | anglais | article | CC BY-SA
+ressource: ArchWiki, Security | https://wiki.archlinux.org/title/Security | anglais | référence | GNU FDL

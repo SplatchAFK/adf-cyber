@@ -1,0 +1,11 @@
+titre: Dire son niveau de certitude
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Wikipédia, Doute | https://fr.wikipedia.org/wiki/Doute | français | article | CC BY-SA
+ressource: Wikipédia, Réfutabilité | https://fr.wikipedia.org/wiki/R%C3%A9futabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Words of estimative probability | https://en.wikipedia.org/wiki/Words_of_estimative_probability | anglais | article | CC BY-SA
+ressource: Wikipedia, Uncertainty | https://en.wikipedia.org/wiki/Uncertainty | anglais | article | CC BY-SA
+ressource: Wikipedia, Intelligence assessment | https://en.wikipedia.org/wiki/Intelligence_assessment | anglais | article | CC BY-SA
+ressource: Wikipedia, Falsifiability | https://en.wikipedia.org/wiki/Falsifiability | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Relief, plantes et climat
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Classification de Köppen | https://fr.wikipedia.org/wiki/Classification_de_K%C3%B6ppen | français | article | CC BY-SA
+ressource: Wikipédia, Relief (géomorphologie) | https://fr.wikipedia.org/wiki/Relief_(g%C3%A9omorphologie) | français | article | CC BY-SA
+ressource: Wikipédia, Biome | https://fr.wikipedia.org/wiki/Biome | français | article | CC BY-SA
+ressource: Wikipedia, Köppen climate classification | https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification | anglais | article | CC BY-SA
+ressource: Wikipedia, Terrain | https://en.wikipedia.org/wiki/Terrain | anglais | article | CC BY-SA
+ressource: Wikipedia, Biome | https://en.wikipedia.org/wiki/Biome | anglais | article | CC BY-SA

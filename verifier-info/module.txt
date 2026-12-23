@@ -1,0 +1,9 @@
+id: verifier-info
+genre: cursus
+nom: Vérifier une information
+description: Remonter à la source avant de partager.
+version: 0.1.0
+base: 0.1.0
+groupe: source | Remonter à la source
+groupe: pieges | Les pièges
+groupe: conclure | Conclure

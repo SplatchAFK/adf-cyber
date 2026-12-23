@@ -1,0 +1,11 @@
+titre: Corriger sans humilier
+genre: liens
+
+ressource: Exposing the Invisible, le kit, L'investigation c’est de la Collaboration: Comment faire pour que ça fonctionne | https://kit.exposingtheinvisible.org/fr/collaboration.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Zététique | https://fr.wikipedia.org/wiki/Z%C3%A9t%C3%A9tique | français | article | CC BY-SA
+ressource: Wikipédia, Éducation aux médias | https://fr.wikipedia.org/wiki/%C3%89ducation_aux_m%C3%A9dias | français | article | CC BY-SA
+ressource: Wikipedia, Debunker | https://en.wikipedia.org/wiki/Debunker | anglais | article | CC BY-SA
+ressource: Wikipedia, Correction (newspaper) | https://en.wikipedia.org/wiki/Correction_(newspaper) | anglais | article | CC BY-SA
+ressource: Wikipedia, Belief perseverance | https://en.wikipedia.org/wiki/Belief_perseverance | anglais | article | CC BY-SA
+ressource: Wikipedia, Media literacy | https://en.wikipedia.org/wiki/Media_literacy | anglais | article | CC BY-SA

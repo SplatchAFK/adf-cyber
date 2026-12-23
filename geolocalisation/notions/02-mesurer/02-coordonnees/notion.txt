@@ -1,0 +1,11 @@
+titre: Lire des coordonnées
+genre: liens
+
+ressource: Introduction aux SIG, QGIS, Systèmes de Coordonnées de Référence | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/coordinate_reference_systems.html | français | cours | GNU FDL
+ressource: Rosetta Code, Haversine formula | https://rosettacode.org/wiki/Haversine_formula | anglais | exemples | GNU FDL
+ressource: Wikipédia, Coordonnées géographiques | https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques | français | article | CC BY-SA
+ressource: Wikipédia, Latitude | https://fr.wikipedia.org/wiki/Latitude | français | article | CC BY-SA
+ressource: Wikipédia, Longitude | https://fr.wikipedia.org/wiki/Longitude | français | article | CC BY-SA
+ressource: Wikipédia, Système de positionnement par satellites | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_positionnement_par_satellites | français | article | CC BY-SA
+ressource: Wikipedia, Geographic coordinate system | https://en.wikipedia.org/wiki/Geographic_coordinate_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Universal Transverse Mercator coordinate system | https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system | anglais | article | CC BY-SA

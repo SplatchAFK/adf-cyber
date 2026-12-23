@@ -1,0 +1,9 @@
+id: methode-enquete
+genre: cursus
+nom: Mener une enquête
+description: Question, preuves, conclusion : une méthode avant les outils.
+version: 0.1.0
+base: 0.1.0
+groupe: partir | Partir d'une question
+groupe: chercher | Chercher
+groupe: finir | Finir

@@ -1,0 +1,11 @@
+titre: Un disque illisible sans toi
+genre: liens
+
+ressource: Security in a Box, Protégez vos informations sensibles | https://securityinabox.org/fr/files/secure-file-storage | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique: chiffrer votre ordinateur Windows, Mac ou Linux | https://ssd.eff.org/fr/module/guide-pratique-chiffrer-votre-appareil-windows | français | cours | CC BY
+ressource: tldr, cryptsetup | https://github.com/tldr-pages/tldr/blob/main/pages/linux/cryptsetup.md | anglais | exemples | CC BY
+ressource: Wikipédia, Chiffrement de disque | https://fr.wikipedia.org/wiki/Chiffrement_de_disque | français | article | CC BY-SA
+ressource: Wikipédia, LUKS | https://fr.wikipedia.org/wiki/LUKS | français | article | CC BY-SA
+ressource: Wikipedia, Disk encryption | https://en.wikipedia.org/wiki/Disk_encryption | anglais | article | CC BY-SA
+ressource: Wikipedia, Linux Unified Key Setup | https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup | anglais | article | CC BY-SA
+ressource: ArchWiki, Dm-crypt | https://wiki.archlinux.org/title/Dm-crypt | anglais | référence | GNU FDL

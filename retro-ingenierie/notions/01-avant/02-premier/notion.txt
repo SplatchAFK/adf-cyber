@@ -1,0 +1,10 @@
+titre: Premier coup d'œil
+genre: liens
+
+ressource: CTF Field Guide, Toolkit Creation | https://trailofbits.github.io/ctf/toolkits/index.html | anglais | cours | CC BY-SA
+ressource: tldr, file | https://github.com/tldr-pages/tldr/blob/main/pages/common/file.md | anglais | exemples | CC BY
+ressource: tldr, strings | https://github.com/tldr-pages/tldr/blob/main/pages/common/strings.md | anglais | exemples | CC BY
+ressource: tldr, objdump | https://github.com/tldr-pages/tldr/blob/main/pages/common/objdump.md | anglais | exemples | CC BY
+ressource: Wikipédia, Executable and Linkable Format | https://fr.wikipedia.org/wiki/Executable_and_Linkable_Format | français | article | CC BY-SA
+ressource: Wikipedia, Executable and Linkable Format | https://en.wikipedia.org/wiki/Executable_and_Linkable_Format | anglais | article | CC BY-SA
+ressource: Wikipedia, Portable Executable | https://en.wikipedia.org/wiki/Portable_Executable | anglais | article | CC BY-SA

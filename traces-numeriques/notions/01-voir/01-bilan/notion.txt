@@ -1,0 +1,9 @@
+titre: Faire le point
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : gérer votre empreinte numérique | https://ssd.eff.org/fr/module/guide-pratique-gerer-votre-empreinte-numerique | français | cours | CC BY
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Wikipédia, Identité numérique | https://fr.wikipedia.org/wiki/Identit%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Digital footprint | https://en.wikipedia.org/wiki/Digital_footprint | anglais | article | CC BY-SA
+ressource: Wikipedia, Self-disclosure | https://en.wikipedia.org/wiki/Self-disclosure | anglais | article | CC BY-SA

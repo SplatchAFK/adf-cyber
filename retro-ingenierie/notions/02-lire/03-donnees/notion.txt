@@ -1,0 +1,11 @@
+titre: Retrouver les données
+genre: liens
+
+ressource: Wikibooks, Variables | https://en.wikibooks.org/wiki/X86_Disassembly/Variables | anglais | cours | CC BY-SA
+ressource: Wikibooks, Data Structures | https://en.wikibooks.org/wiki/X86_Disassembly/Data_Structures | anglais | cours | CC BY-SA
+ressource: Wikibooks, Objects and Classes | https://en.wikibooks.org/wiki/X86_Disassembly/Objects_and_Classes | anglais | cours | CC BY-SA
+ressource: Reverse Engineering for Beginners, "Reverse Engineering for Beginners" book | https://beginners.re/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Boutisme | https://fr.wikipedia.org/wiki/Boutisme | français | article | CC BY-SA
+ressource: Wikipedia, Data structure alignment | https://en.wikipedia.org/wiki/Data_structure_alignment | anglais | article | CC BY-SA
+ressource: Wikipedia, Endianness | https://en.wikipedia.org/wiki/Endianness | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual method table | https://en.wikipedia.org/wiki/Virtual_method_table | anglais | article | CC BY-SA

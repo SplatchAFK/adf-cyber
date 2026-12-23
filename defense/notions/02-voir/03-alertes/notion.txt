@@ -1,0 +1,11 @@
+titre: Trier les alertes
+genre: liens
+
+ressource: School of SRE, Proactive monitoring using alerts | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/alerts/ | anglais | cours | CC BY
+ressource: School of SRE, Best practices for monitoring | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/best_practices/ | anglais | cours | CC BY
+ressource: Wikipédia, Faux positif | https://fr.wikipedia.org/wiki/Faux_positif | français | article | CC BY-SA
+ressource: Wikipedia, False positives and false negatives | https://en.wikipedia.org/wiki/False_positives_and_false_negatives | anglais | article | CC BY-SA
+ressource: Wikipedia, Alarm fatigue | https://en.wikipedia.org/wiki/Alarm_fatigue | anglais | article | CC BY-SA
+ressource: Wikipedia, Indicator of compromise | https://en.wikipedia.org/wiki/Indicator_of_compromise | anglais | article | CC BY-SA
+ressource: Wikipedia, Anomaly detection | https://en.wikipedia.org/wiki/Anomaly_detection | anglais | article | CC BY-SA
+ressource: Wikipedia, Security operations center | https://en.wikipedia.org/wiki/Security_operations_center | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Superposer des couches
+genre: liens
+
+ressource: Introduction aux SIG, QGIS, Données Vecteur | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/vector_data.html | français | cours | GNU FDL
+ressource: Introduction aux SIG, QGIS, Données raster | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/raster_data.html | français | cours | GNU FDL
+ressource: Introduction aux SIG, QGIS, Topologie | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/topology.html | français | cours | GNU FDL
+ressource: Programming Historian, Installing QGIS 2.0 and Adding Layers | https://programminghistorian.org/en/lessons/qgis-layers | anglais | cours | CC BY
+ressource: Programming Historian, Creating New Vector Layers in QGIS 2.0 | https://programminghistorian.org/en/lessons/vector-layers-qgis | anglais | cours | CC BY
+ressource: Wikipédia, Système d'information géographique | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'information_g%C3%A9ographique | français | article | CC BY-SA
+ressource: Wikipédia, QGIS | https://fr.wikipedia.org/wiki/QGIS | français | article | CC BY-SA
+ressource: Wikipedia, Geographic information system | https://en.wikipedia.org/wiki/Geographic_information_system | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Public ne veut pas dire permis
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Wikipédia, Vie privée | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Vie privée et informatique | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e_et_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Droit au respect de la vie privée | https://fr.wikipedia.org/wiki/Droit_au_respect_de_la_vie_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Privacy | https://en.wikipedia.org/wiki/Privacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Reasonable expectation of privacy | https://en.wikipedia.org/wiki/Reasonable_expectation_of_privacy | anglais | article | CC BY-SA

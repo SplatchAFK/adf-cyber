@@ -1,0 +1,11 @@
+titre: D'où vient un produit
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Investiguer des Chaînes d'Approvisionnement | https://kit.exposingtheinvisible.org/fr/supply-chain.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Supply Chain and Product Investigations | https://kit.exposingtheinvisible.org/en/supply-chain.html | anglais | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, OSINT : Diving into an ‘Ocean’ of Information | https://kit.exposingtheinvisible.org/en/osint-ocean.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Traçabilité | https://fr.wikipedia.org/wiki/Tra%C3%A7abilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Connaissement | https://fr.wikipedia.org/wiki/Connaissement | français | article | CC BY-SA
+ressource: Wikipedia, Traceability | https://en.wikipedia.org/wiki/Traceability | anglais | article | CC BY-SA
+ressource: Wikipedia, Bill of lading | https://en.wikipedia.org/wiki/Bill_of_lading | anglais | article | CC BY-SA
+ressource: Wikipedia, Global supply chain governance | https://en.wikipedia.org/wiki/Global_supply_chain_governance | anglais | article | CC BY-SA

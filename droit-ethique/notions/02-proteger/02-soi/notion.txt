@@ -1,0 +1,10 @@
+titre: Se protéger soi-même
+genre: liens
+
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Security in a Box, Anonymiser vos connexions et communications | https://securityinabox.org/fr/internet-connection/anonymity | français | cours | CC BY-SA
+ressource: Security in a Box, Se protéger et protéger ses données en utilisant les réseaux sociaux | https://securityinabox.org/fr/communication/social-media | français | cours | CC BY-SA
+ressource: Wikipedia, Operational security | https://en.wikipedia.org/wiki/Operational_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Vicarious traumatization | https://en.wikipedia.org/wiki/Vicarious_traumatization | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Relier les informations
+genre: liens
+
+ressource: Programming Historian, Analyse de réseau avec Python | https://programminghistorian.org/fr/lecons/analyse-reseau-python | français | cours | CC BY
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Programming Historian, From Hermeneutics to Data to Networks: Data Extraction and Network Visualization of Historical Sources | https://programminghistorian.org/en/lessons/creating-network-diagrams-from-historical-sources | anglais | cours | CC BY
+ressource: Wikipédia, Gephi | https://fr.wikipedia.org/wiki/Gephi | français | article | CC BY-SA
+ressource: Wikipédia, Analyse des réseaux sociaux | https://fr.wikipedia.org/wiki/Analyse_des_r%C3%A9seaux_sociaux | français | article | CC BY-SA
+ressource: Wikipedia, Link analysis | https://en.wikipedia.org/wiki/Link_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Gephi | https://en.wikipedia.org/wiki/Gephi | anglais | article | CC BY-SA
+ressource: Wikipedia, Social network analysis | https://en.wikipedia.org/wiki/Social_network_analysis | anglais | article | CC BY-SA

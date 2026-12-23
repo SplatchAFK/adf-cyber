@@ -1,0 +1,11 @@
+titre: Revenir vers le C
+genre: liens
+
+ressource: Wikibooks, Disassemblers and Decompilers | https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers | anglais | cours | CC BY-SA
+ressource: tldr, r2 | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/r2.md | français | exemples | CC BY
+ressource: Wikipédia, Décompilateur | https://fr.wikipedia.org/wiki/D%C3%A9compilateur | français | article | CC BY-SA
+ressource: Wikipédia, Ghidra | https://fr.wikipedia.org/wiki/Ghidra | français | article | CC BY-SA
+ressource: Wikipedia, Decompiler | https://en.wikipedia.org/wiki/Decompiler | anglais | article | CC BY-SA
+ressource: Wikipedia, Ghidra | https://en.wikipedia.org/wiki/Ghidra | anglais | article | CC BY-SA
+ressource: Wikipedia, Radare2 | https://en.wikipedia.org/wiki/Radare2 | anglais | article | CC BY-SA
+ressource: Wikipedia, Interactive Disassembler | https://en.wikipedia.org/wiki/Interactive_Disassembler | anglais | article | CC BY-SA

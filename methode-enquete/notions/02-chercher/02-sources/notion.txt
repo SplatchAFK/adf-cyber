@@ -1,0 +1,11 @@
+titre: Traiter avec des personnes
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Interviews : l'élément humain de votre investigation | https://kit.exposingtheinvisible.org/fr/interviews.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Comment Gérer Vos Sources | https://kit.exposingtheinvisible.org/fr/manage-sources.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Navigating Sensitive Stories: A Guide to Ethical Engagement with Vulnerable Sources | https://kit.exposingtheinvisible.org/en/vulnerable-sources.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Interview | https://fr.wikipedia.org/wiki/Interview | français | article | CC BY-SA
+ressource: Wikipédia, Protection des sources d'information des journalistes | https://fr.wikipedia.org/wiki/Protection_des_sources_d'information_des_journalistes | français | article | CC BY-SA
+ressource: Wikipedia, Interview | https://en.wikipedia.org/wiki/Interview | anglais | article | CC BY-SA
+ressource: Wikipedia, Source protection | https://en.wikipedia.org/wiki/Source_protection | anglais | article | CC BY-SA
+ressource: Wikipedia, Whistleblowing | https://en.wikipedia.org/wiki/Whistleblowing | anglais | article | CC BY-SA

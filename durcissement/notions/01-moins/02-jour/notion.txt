@@ -1,0 +1,10 @@
+titre: Rester à jour
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Maintenir un système à jour | https://debian-handbook.info/browse/fr-FR/stable/sect.regular-upgrades.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Mise à jour automatique | https://debian-handbook.info/browse/fr-FR/stable/sect.automatic-upgrades.html | français | cours | CC BY-SA
+ressource: tldr, apt | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/apt.md | français | exemples | CC BY
+ressource: Wikipédia, Vulnérabilité zero-day | https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_zero-day | français | article | CC BY-SA
+ressource: Wikipedia, Patch (computing) | https://en.wikipedia.org/wiki/Patch_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Zero-day vulnerability | https://en.wikipedia.org/wiki/Zero-day_vulnerability | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Vulnerable Dependency Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

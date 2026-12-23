@@ -1,0 +1,10 @@
+titre: Les données des autres
+genre: liens
+
+ressource: Security in a Box, Protégez vos informations sensibles | https://securityinabox.org/fr/files/secure-file-storage | français | cours | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Donnée personnelle | https://fr.wikipedia.org/wiki/Donn%C3%A9e_personnelle | français | article | CC BY-SA
+ressource: Wikipédia, Commission nationale de l'informatique et des libertés | https://fr.wikipedia.org/wiki/Commission_nationale_de_l'informatique_et_des_libert%C3%A9s | français | article | CC BY-SA
+ressource: Wikipédia, Loi informatique et libertés | https://fr.wikipedia.org/wiki/Loi_informatique_et_libert%C3%A9s | français | article | CC BY-SA
+ressource: Wikipedia, General Data Protection Regulation | https://en.wikipedia.org/wiki/General_Data_Protection_Regulation | anglais | article | CC BY-SA
+ressource: Wikipedia, Data minimization | https://en.wikipedia.org/wiki/Data_minimization | anglais | article | CC BY-SA

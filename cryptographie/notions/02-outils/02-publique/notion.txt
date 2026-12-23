@@ -1,0 +1,11 @@
+titre: Deux clés
+genre: liens
+
+ressource: Linux Goffinet, Cryptographie asymétrique | https://linux.goffinet.org/administration/confidentialite/chiffrement-asymetrique | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Une présentation approfondie du chiffrement de bout en bout : comment les systèmes de chiffrement à clé publique fonctionnent-ils ? | https://ssd.eff.org/fr/module/une-pr%C3%A9sentation-approfondie-du-chiffrement-de-bout-en-bout-comment-les-syst%C3%A8mes-de | français | cours | CC BY
+ressource: Practical Cryptography, Asymmetric Key Ciphers | https://cryptobook.nakov.com/asymmetric-key-ciphers | anglais | cours | MIT
+ressource: Rosetta Code, RSA code | https://rosettacode.org/wiki/RSA_code | anglais | exemples | GNU FDL
+ressource: Wikipédia, Cryptographie asymétrique | https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique | français | article | CC BY-SA
+ressource: Wikipédia, Chiffrement RSA | https://fr.wikipedia.org/wiki/Chiffrement_RSA | français | article | CC BY-SA
+ressource: Wikipedia, Public-key cryptography | https://en.wikipedia.org/wiki/Public-key_cryptography | anglais | article | CC BY-SA
+ressource: Wikipedia, Elliptic-curve cryptography | https://en.wikipedia.org/wiki/Elliptic-curve_cryptography | anglais | article | CC BY-SA

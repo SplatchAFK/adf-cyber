@@ -1,0 +1,9 @@
+titre: Croiser plusieurs sources
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Comment Gérer Vos Sources | https://kit.exposingtheinvisible.org/fr/manage-sources.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Get Your Facts Straight: The Basics of Fact-Checking | https://kit.exposingtheinvisible.org/en/fact-checking.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, Corroborating evidence | https://en.wikipedia.org/wiki/Corroborating_evidence | anglais | article | CC BY-SA
+ressource: Wikipedia, Triangulation (social science) | https://en.wikipedia.org/wiki/Triangulation_(social_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Journalistic objectivity | https://en.wikipedia.org/wiki/Journalistic_objectivity | anglais | article | CC BY-SA

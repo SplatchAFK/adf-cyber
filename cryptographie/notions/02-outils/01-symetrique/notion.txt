@@ -1,0 +1,10 @@
+titre: Une seule clé
+genre: liens
+
+ressource: Linux Goffinet, Algorithmes de cryptographie symétrique (à clé secrète) | https://linux.goffinet.org/administration/confidentialite/chiffrement-symetrique | français | cours | CC BY-SA
+ressource: Practical Cryptography, Symmetric Key Ciphers | https://cryptobook.nakov.com/symmetric-key-ciphers | anglais | cours | MIT
+ressource: Wikipédia, Cryptographie symétrique | https://fr.wikipedia.org/wiki/Cryptographie_sym%C3%A9trique | français | article | CC BY-SA
+ressource: Wikipédia, Advanced Encryption Standard | https://fr.wikipedia.org/wiki/Advanced_Encryption_Standard | français | article | CC BY-SA
+ressource: Wikipedia, Advanced Encryption Standard | https://en.wikipedia.org/wiki/Advanced_Encryption_Standard | anglais | article | CC BY-SA
+ressource: Wikipedia, Block cipher mode of operation | https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation | anglais | article | CC BY-SA
+ressource: Wikipedia, ChaCha20-Poly1305 | https://en.wikipedia.org/wiki/ChaCha20-Poly1305 | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Regarder le réseau
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Supervision : prévention, détection, dissuasion | https://debian-handbook.info/browse/fr-FR/stable/sect.supervision.html | français | cours | CC BY-SA
+ressource: School of SRE, Part II: Network Security | https://linkedin.github.io/school-of-sre/level101/security/network_security/ | anglais | cours | CC BY
+ressource: Wikipédia, Système de détection d'intrusion | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9tection_d'intrusion | français | article | CC BY-SA
+ressource: Wikipédia, Snort | https://fr.wikipedia.org/wiki/Snort | français | article | CC BY-SA
+ressource: Wikipedia, Intrusion detection system | https://en.wikipedia.org/wiki/Intrusion_detection_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Snort (software) | https://en.wikipedia.org/wiki/Snort_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Suricata (software) | https://en.wikipedia.org/wiki/Suricata_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Honeypot (computing) | https://en.wikipedia.org/wiki/Honeypot_(computing) | anglais | article | CC BY-SA

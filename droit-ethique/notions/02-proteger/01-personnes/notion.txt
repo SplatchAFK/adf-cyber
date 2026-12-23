@@ -1,0 +1,10 @@
+titre: Protéger les personnes citées
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Comment Gérer Vos Sources | https://kit.exposingtheinvisible.org/fr/manage-sources.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Navigating Sensitive Stories: A Guide to Ethical Engagement with Vulnerable Sources | https://kit.exposingtheinvisible.org/en/vulnerable-sources.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Anonymisation | https://fr.wikipedia.org/wiki/Anonymisation | français | article | CC BY-SA
+ressource: Wikipédia, Pseudonymisation | https://fr.wikipedia.org/wiki/Pseudonymisation | français | article | CC BY-SA
+ressource: Wikipédia, Présomption d'innocence | https://fr.wikipedia.org/wiki/Pr%C3%A9somption_d'innocence | français | article | CC BY-SA
+ressource: Wikipedia, Doxing | https://en.wikipedia.org/wiki/Doxing | anglais | article | CC BY-SA
+ressource: Wikipedia, Data anonymization | https://en.wikipedia.org/wiki/Data_anonymization | anglais | article | CC BY-SA

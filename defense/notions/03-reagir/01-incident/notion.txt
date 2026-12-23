@@ -1,0 +1,9 @@
+titre: Les premières heures
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, En cas de piratage | https://debian-handbook.info/browse/fr-FR/stable/sect.dealing-with-compromised-machine.html | français | cours | CC BY-SA
+ressource: Security in a Box, Récupération d'un compte possiblement compromis | https://securityinabox.org/fr/communication/account-compromise | français | cours | CC BY-SA
+ressource: Wikipédia, Computer emergency response team | https://fr.wikipedia.org/wiki/Computer_emergency_response_team | français | article | CC BY-SA
+ressource: Wikipedia, Computer security incident management | https://en.wikipedia.org/wiki/Computer_security_incident_management | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer emergency response team | https://en.wikipedia.org/wiki/Computer_emergency_response_team | anglais | article | CC BY-SA
+ressource: Wikipedia, Incident management | https://en.wikipedia.org/wiki/Incident_management | anglais | article | CC BY-SA

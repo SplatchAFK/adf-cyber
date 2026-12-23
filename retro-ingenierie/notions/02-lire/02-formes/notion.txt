@@ -1,0 +1,11 @@
+titre: Reconnaître des boucles et des choix
+genre: liens
+
+ressource: Wikilivres, X86/Les flags | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Les_flags | français | cours | CC BY-SA
+ressource: Wikibooks, Loops | https://en.wikibooks.org/wiki/X86_Disassembly/Loops | anglais | cours | CC BY-SA
+ressource: Wikibooks, Branches | https://en.wikibooks.org/wiki/X86_Disassembly/Branches | anglais | cours | CC BY-SA
+ressource: Wikibooks, Functions and Stack Frames | https://en.wikibooks.org/wiki/X86_Disassembly/Functions_and_Stack_Frames | anglais | cours | CC BY-SA
+ressource: Reverse Engineering for Beginners, "Reverse Engineering for Beginners" book | https://beginners.re/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Graphe de flot de contrôle | https://fr.wikipedia.org/wiki/Graphe_de_flot_de_contr%C3%B4le | français | article | CC BY-SA
+ressource: Wikipedia, Control-flow graph | https://en.wikipedia.org/wiki/Control-flow_graph | anglais | article | CC BY-SA
+ressource: Wikipedia, Disassembler | https://en.wikipedia.org/wiki/Disassembler | anglais | article | CC BY-SA

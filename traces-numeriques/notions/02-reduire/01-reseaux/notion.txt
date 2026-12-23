@@ -1,0 +1,10 @@
+titre: Régler ses réseaux sociaux
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Se protéger sur les réseaux sociaux | https://ssd.eff.org/fr/module/comment-vous-prot%C3%A9ger-sur-les-r%C3%A9seaux-sociaux | français | cours | CC BY
+ressource: Security in a Box, Se protéger et protéger ses données en utilisant les réseaux sociaux | https://securityinabox.org/fr/communication/social-media | français | cours | CC BY-SA
+ressource: Privacy Guides, Réseaux sociaux | https://www.privacyguides.org/fr/social-networks/ | français | cours | CC BY-SA
+ressource: Wikipédia, Vie privée et informatique | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e_et_informatique | français | article | CC BY-SA
+ressource: Wikipedia, Privacy concerns with social networking services | https://en.wikipedia.org/wiki/Privacy_concerns_with_social_networking_services | anglais | article | CC BY-SA
+ressource: Wikipedia, Social media | https://en.wikipedia.org/wiki/Social_media | anglais | article | CC BY-SA
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

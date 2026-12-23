@@ -1,0 +1,11 @@
+titre: De quand date-t-elle
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Signes, Symboles et Autres Indices Visuels | https://kit.exposingtheinvisible.org/fr/signs-symbols.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cadran solaire | https://fr.wikipedia.org/wiki/Cadran_solaire | français | article | CC BY-SA
+ressource: Wikipedia, Sun path | https://en.wikipedia.org/wiki/Sun_path | anglais | article | CC BY-SA
+ressource: Wikipedia, Photograph | https://en.wikipedia.org/wiki/Photograph | anglais | article | CC BY-SA
+ressource: Wikipedia, Position of the Sun | https://en.wikipedia.org/wiki/Position_of_the_Sun | anglais | article | CC BY-SA

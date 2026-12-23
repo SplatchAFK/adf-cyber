@@ -1,0 +1,11 @@
+titre: Copier un disque proprement
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, En cas de piratage | https://debian-handbook.info/browse/fr-FR/stable/sect.dealing-with-compromised-machine.html | français | cours | CC BY-SA
+ressource: tldr, dd | https://github.com/tldr-pages/tldr/blob/main/pages/common/dd.md | anglais | exemples | CC BY
+ressource: tldr, sha256sum | https://github.com/tldr-pages/tldr/blob/main/pages/common/sha256sum.md | anglais | exemples | CC BY
+ressource: Wikipédia, Dd (Unix) | https://fr.wikipedia.org/wiki/Dd_(Unix) | français | article | CC BY-SA
+ressource: Wikipedia, Forensic disk controller | https://en.wikipedia.org/wiki/Forensic_disk_controller | anglais | article | CC BY-SA
+ressource: Wikipedia, Disk image | https://en.wikipedia.org/wiki/Disk_image | anglais | article | CC BY-SA
+ressource: Wikipedia, Dd (Unix) | https://en.wikipedia.org/wiki/Dd_(Unix) | anglais | article | CC BY-SA
+ressource: ArchWiki, Disk cloning | https://wiki.archlinux.org/title/Disk_cloning | anglais | référence | GNU FDL

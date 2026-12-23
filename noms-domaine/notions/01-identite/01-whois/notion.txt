@@ -1,0 +1,11 @@
+titre: Qui l'a réservé
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/web.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: tldr, whois | https://github.com/tldr-pages/tldr/blob/main/pages/common/whois.md | anglais | exemples | CC BY
+ressource: Wikipédia, Whois | https://fr.wikipedia.org/wiki/Whois | français | article | CC BY-SA
+ressource: Wikipédia, Association française pour le nommage Internet en coopération | https://fr.wikipedia.org/wiki/Association_fran%C3%A7aise_pour_le_nommage_Internet_en_coop%C3%A9ration | français | article | CC BY-SA
+ressource: Wikipedia, WHOIS | https://en.wikipedia.org/wiki/WHOIS | anglais | article | CC BY-SA
+ressource: Wikipedia, Registration Data Access Protocol | https://en.wikipedia.org/wiki/Registration_Data_Access_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Domain name registrar | https://en.wikipedia.org/wiki/Domain_name_registrar | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Secret, identité, preuve
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Les notions essentielles du chiffrement | https://ssd.eff.org/fr/module/les-notions-essentielles-du-chiffrement | français | cours | CC BY
+ressource: Linux Goffinet, Cryptologie | https://linux.goffinet.org/administration/confidentialite/cryptologie | français | cours | CC BY-SA
+ressource: Practical Cryptography, Cryptography - Overview | https://cryptobook.nakov.com/cryptography-overview | anglais | cours | MIT
+ressource: Wikipédia, Cryptographie | https://fr.wikipedia.org/wiki/Cryptographie | français | article | CC BY-SA
+ressource: Wikipédia, Principe de Kerckhoffs | https://fr.wikipedia.org/wiki/Principe_de_Kerckhoffs | français | article | CC BY-SA
+ressource: Wikipedia, Cryptography | https://en.wikipedia.org/wiki/Cryptography | anglais | article | CC BY-SA
+ressource: Wikipedia, Information security | https://en.wikipedia.org/wiki/Information_security | anglais | article | CC BY-SA

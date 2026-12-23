@@ -1,0 +1,12 @@
+titre: Vraie image, fausse légende
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Désinformation | https://fr.wikipedia.org/wiki/D%C3%A9sinformation | français | article | CC BY-SA
+ressource: Wikipedia, Quoting out of context | https://en.wikipedia.org/wiki/Quoting_out_of_context | anglais | article | CC BY-SA
+ressource: Wikipedia, Photo op | https://en.wikipedia.org/wiki/Photo_op | anglais | article | CC BY-SA
+ressource: Wikipedia, Cropping (image) | https://en.wikipedia.org/wiki/Cropping_(image) | anglais | article | CC BY-SA
+ressource: Wikipedia, Misinformation | https://en.wikipedia.org/wiki/Misinformation | anglais | article | CC BY-SA
+ressource: Wikipedia, Fact-checking | https://en.wikipedia.org/wiki/Fact-checking | anglais | article | CC BY-SA

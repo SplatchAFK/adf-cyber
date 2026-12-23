@@ -1,0 +1,10 @@
+titre: Lire une adresse de site
+genre: liens
+
+ressource: MDN, Qu'est-ce qu'une URL ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL | français | cours | CC BY-SA
+ressource: MDN, Comprendre les noms de domaine | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Typosquattage | https://fr.wikipedia.org/wiki/Typosquattage | français | article | CC BY-SA
+ressource: Wikipédia, Uniform Resource Locator | https://fr.wikipedia.org/wiki/Uniform_Resource_Locator | français | article | CC BY-SA
+ressource: Wikipedia, IDN homograph attack | https://en.wikipedia.org/wiki/IDN_homograph_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Typosquatting | https://en.wikipedia.org/wiki/Typosquatting | anglais | article | CC BY-SA

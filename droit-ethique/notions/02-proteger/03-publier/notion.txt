@@ -1,0 +1,11 @@
+titre: Avant de publier
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Eight Breakable Rules of Investigative Writing | https://kit.exposingtheinvisible.org/en/investigative-storytelling.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Diffamation | https://fr.wikipedia.org/wiki/Diffamation | français | article | CC BY-SA
+ressource: Wikipédia, Droit de réponse | https://fr.wikipedia.org/wiki/Droit_de_r%C3%A9ponse | français | article | CC BY-SA
+ressource: Wikipédia, Déontologie du journalisme | https://fr.wikipedia.org/wiki/D%C3%A9ontologie_du_journalisme | français | article | CC BY-SA
+ressource: Wikipédia, Charte de Munich | https://fr.wikipedia.org/wiki/Charte_de_Munich | français | article | CC BY-SA
+ressource: Wikipedia, Defamation | https://en.wikipedia.org/wiki/Defamation | anglais | article | CC BY-SA
+ressource: Wikipedia, Journalism ethics and standards | https://en.wikipedia.org/wiki/Journalism_ethics_and_standards | anglais | article | CC BY-SA

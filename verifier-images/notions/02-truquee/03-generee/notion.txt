@@ -1,0 +1,11 @@
+titre: Images fabriquées par une machine
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Microsoft, Generative AI for Beginners, Building image applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/09-building-image-applications/README.md | anglais | cours | MIT
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipédia, Tatouage numérique | https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Deepfake | https://en.wikipedia.org/wiki/Deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Text-to-image model | https://en.wikipedia.org/wiki/Text-to-image_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Content Authenticity Initiative | https://en.wikipedia.org/wiki/Content_Authenticity_Initiative | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital watermarking | https://en.wikipedia.org/wiki/Digital_watermarking | anglais | article | CC BY-SA

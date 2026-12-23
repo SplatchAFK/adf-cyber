@@ -1,0 +1,8 @@
+id: registres
+genre: cursus
+nom: Registres publics
+description: Entreprises, marchés, associations : les données sont ouvertes.
+version: 0.1.0
+base: 0.1.0
+groupe: entreprises | Entreprises et argent
+groupe: personnes | Personnes et lois

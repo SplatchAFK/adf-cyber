@@ -1,0 +1,10 @@
+titre: La toute première source
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Wikipédia, Source d'information | https://fr.wikipedia.org/wiki/Source_d'information | français | article | CC BY-SA
+ressource: Wikipedia, Primary source | https://en.wikipedia.org/wiki/Primary_source | anglais | article | CC BY-SA
+ressource: Wikipedia, Circular reporting | https://en.wikipedia.org/wiki/Circular_reporting | anglais | article | CC BY-SA
+ressource: Wikipedia, Woozle effect | https://en.wikipedia.org/wiki/Woozle_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Citation | https://en.wikipedia.org/wiki/Citation | anglais | article | CC BY-SA

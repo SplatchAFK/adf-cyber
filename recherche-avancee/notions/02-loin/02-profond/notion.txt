@@ -1,0 +1,10 @@
+titre: Ce que les moteurs ne voient pas
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Navigating Libraries and Archives for Investigations | https://kit.exposingtheinvisible.org/en/navigating-libraries.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Web profond | https://fr.wikipedia.org/wiki/Web_profond | français | article | CC BY-SA
+ressource: Wikipédia, HAL (archive ouverte) | https://fr.wikipedia.org/wiki/HAL_(archive_ouverte) | français | article | CC BY-SA
+ressource: Wikipédia, Gallica | https://fr.wikipedia.org/wiki/Gallica | français | article | CC BY-SA
+ressource: Wikipedia, Deep web | https://en.wikipedia.org/wiki/Deep_web | anglais | article | CC BY-SA
+ressource: Wikipedia, Library catalog | https://en.wikipedia.org/wiki/Library_catalog | anglais | article | CC BY-SA
+ressource: Wikipedia, Bibliographic database | https://en.wikipedia.org/wiki/Bibliographic_database | anglais | article | CC BY-SA

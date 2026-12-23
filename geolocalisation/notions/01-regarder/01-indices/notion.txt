@@ -1,0 +1,11 @@
+titre: Tout est un indice
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Signes, Symboles et Autres Indices Visuels | https://kit.exposingtheinvisible.org/fr/signs-symbols.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Géolocalisation | https://fr.wikipedia.org/wiki/G%C3%A9olocalisation | français | article | CC BY-SA
+ressource: Wikipédia, GeoGuessr | https://fr.wikipedia.org/wiki/GeoGuessr | français | article | CC BY-SA
+ressource: Wikipedia, Geopositioning | https://en.wikipedia.org/wiki/Geopositioning | anglais | article | CC BY-SA
+ressource: Wikipedia, GeoGuessr | https://en.wikipedia.org/wiki/GeoGuessr | anglais | article | CC BY-SA
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

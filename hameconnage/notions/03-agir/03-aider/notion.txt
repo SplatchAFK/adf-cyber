@@ -1,0 +1,10 @@
+titre: Prévenir les autres
+genre: liens
+
+ressource: Security in a Box, Protégez votre appareil contre les logiciels malveillants | https://securityinabox.org/fr/phones-and-computers/malware | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Wikipédia, DMARC | https://fr.wikipedia.org/wiki/DMARC | français | article | CC BY-SA
+ressource: Wikipedia, Security awareness | https://en.wikipedia.org/wiki/Security_awareness | anglais | article | CC BY-SA
+ressource: Wikipedia, Anti-phishing software | https://en.wikipedia.org/wiki/Anti-phishing_software | anglais | article | CC BY-SA
+ressource: Wikipedia, DMARC | https://en.wikipedia.org/wiki/DMARC | anglais | article | CC BY-SA
+ressource: Wikipedia, Sender Policy Framework | https://en.wikipedia.org/wiki/Sender_Policy_Framework | anglais | article | CC BY-SA

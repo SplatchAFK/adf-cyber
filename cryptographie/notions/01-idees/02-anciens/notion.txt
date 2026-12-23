@@ -1,0 +1,13 @@
+titre: Les codes d'autrefois
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Que dois-je savoir sur le chiffrement ? | https://ssd.eff.org/fr/module/que-devrais-je-savoir-au-sujet-du-chiffrement%E2%80%89 | français | cours | CC BY
+ressource: Practical Cryptography, Cryptography - Overview | https://cryptobook.nakov.com/cryptography-overview | anglais | cours | MIT
+ressource: Exercism, Chiffre rotatif | https://exercism.org/fr/tracks/python/exercises/rotational-cipher | français | exercice | MIT
+ressource: Exercism, Chiffrement simple | https://exercism.org/fr/tracks/python/exercises/simple-cipher | français | exercice | MIT
+ressource: Rosetta Code, Caesar cipher | https://rosettacode.org/wiki/Caesar_cipher | anglais | exemples | GNU FDL
+ressource: Wikipédia, Chiffrement par décalage | https://fr.wikipedia.org/wiki/Chiffrement_par_d%C3%A9calage | français | article | CC BY-SA
+ressource: Wikipédia, Chiffre de Vigenère | https://fr.wikipedia.org/wiki/Chiffre_de_Vigen%C3%A8re | français | article | CC BY-SA
+ressource: Wikipédia, Enigma (machine) | https://fr.wikipedia.org/wiki/Enigma_(machine) | français | article | CC BY-SA
+ressource: Wikipédia, Analyse fréquentielle | https://fr.wikipedia.org/wiki/Analyse_fr%C3%A9quentielle | français | article | CC BY-SA
+ressource: Wikipedia, Caesar cipher | https://en.wikipedia.org/wiki/Caesar_cipher | anglais | article | CC BY-SA

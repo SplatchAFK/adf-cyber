@@ -1,0 +1,8 @@
+id: cartes-satellites
+genre: cursus
+nom: Cartes et images satellites
+description: Voir un endroit changer au fil des années.
+version: 0.1.0
+base: 0.1.0
+groupe: cartes | Les cartes
+groupe: espace | Vu de l'espace

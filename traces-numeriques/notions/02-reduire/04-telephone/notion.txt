@@ -1,0 +1,10 @@
+titre: Ton téléphone
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : découvrir les paramètres de confidentialité et de sécurité Android | https://ssd.eff.org/fr/module/guide-pratique-decouvrir-les-parametres-de-confidentialite-et-de-securite-android | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : découvrir les paramètres de confidentialité et de sécurité de l'iPhone | https://ssd.eff.org/fr/module/guide-pratique-decouvrir-les-parametres-de-confidentialite-et-de-securite-de-l-iphone | français | cours | CC BY
+ressource: Security in a Box, Protéger votre appareil Android | https://securityinabox.org/fr/phones-and-computers/android | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre appareil iOS | https://securityinabox.org/fr/phones-and-computers/ios | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, How to: Detect Bluetooth Trackers | https://ssd.eff.org/fr/module/how-to-detect-bluetooth-trackers | français | cours | CC BY
+ressource: Wikipedia, Mobile security | https://en.wikipedia.org/wiki/Mobile_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Cellphone surveillance | https://en.wikipedia.org/wiki/Cellphone_surveillance | anglais | article | CC BY-SA

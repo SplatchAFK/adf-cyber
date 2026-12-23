@@ -1,0 +1,9 @@
+id: cryptographie
+genre: cursus
+nom: La cryptographie
+description: Garder un secret, prouver une identité, vérifier un fichier.
+version: 0.1.0
+base: 0.1.0
+groupe: idees | Les idées
+groupe: outils | Les outils
+groupe: usage | S'en servir sans se tromper

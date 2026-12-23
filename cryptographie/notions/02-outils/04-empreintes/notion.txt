@@ -1,0 +1,11 @@
+titre: L'empreinte d'un fichier
+genre: liens
+
+ressource: Practical Cryptography, Hash Functions | https://cryptobook.nakov.com/cryptographic-hash-functions | anglais | cours | MIT
+ressource: Rosetta Code, SHA-256 | https://rosettacode.org/wiki/SHA-256 | anglais | exemples | GNU FDL
+ressource: tldr, sha256sum | https://github.com/tldr-pages/tldr/blob/main/pages/common/sha256sum.md | anglais | exemples | CC BY
+ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
+ressource: Wikipédia, SHA-2 | https://fr.wikipedia.org/wiki/SHA-2 | français | article | CC BY-SA
+ressource: Wikipédia, Attaque de collision | https://fr.wikipedia.org/wiki/Attaque_de_collision | français | article | CC BY-SA
+ressource: Wikipedia, Cryptographic hash function | https://en.wikipedia.org/wiki/Cryptographic_hash_function | anglais | article | CC BY-SA
+ressource: Documentation de Python, hashlib --- Algorithmes de hachage sécurisés et synthèse de messages | https://docs.python.org/fr/3.11/library/hashlib.html | français | référence | PSF

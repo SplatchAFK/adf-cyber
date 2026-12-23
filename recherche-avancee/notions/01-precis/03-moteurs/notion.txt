@@ -1,0 +1,10 @@
+titre: Plusieurs moteurs, plusieurs réponses
+genre: liens
+
+ressource: Privacy Guides, Moteurs de recherche | https://www.privacyguides.org/fr/search-engines/ | français | cours | CC BY-SA
+ressource: Wikipédia, Métamoteur | https://fr.wikipedia.org/wiki/M%C3%A9tamoteur | français | article | CC BY-SA
+ressource: Wikipédia, DuckDuckGo | https://fr.wikipedia.org/wiki/DuckDuckGo | français | article | CC BY-SA
+ressource: Wikipédia, Qwant | https://fr.wikipedia.org/wiki/Qwant | français | article | CC BY-SA
+ressource: Wikipédia, Bulle de filtres | https://fr.wikipedia.org/wiki/Bulle_de_filtres | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of search engines | https://en.wikipedia.org/wiki/Comparison_of_search_engines | anglais | article | CC BY-SA
+ressource: Wikipedia, Filter bubble | https://en.wikipedia.org/wiki/Filter_bubble | anglais | article | CC BY-SA

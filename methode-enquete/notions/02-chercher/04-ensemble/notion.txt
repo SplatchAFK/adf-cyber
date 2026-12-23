@@ -1,0 +1,10 @@
+titre: Enquêter à plusieurs
+genre: liens
+
+ressource: Exposing the Invisible, le kit, L'investigation c’est de la Collaboration: Comment faire pour que ça fonctionne | https://kit.exposingtheinvisible.org/fr/collaboration.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Crowdsourcing Evidence for Investigations | https://kit.exposingtheinvisible.org/en/crowdsourcing.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Consortium international des journalistes d'investigation | https://fr.wikipedia.org/wiki/Consortium_international_des_journalistes_d'investigation | français | article | CC BY-SA
+ressource: Wikipédia, Production participative | https://fr.wikipedia.org/wiki/Production_participative | français | article | CC BY-SA
+ressource: Wikipedia, Collaborative journalism | https://en.wikipedia.org/wiki/Collaborative_journalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Crowdsourcing | https://en.wikipedia.org/wiki/Crowdsourcing | anglais | article | CC BY-SA
+ressource: Wikipedia, International Consortium of Investigative Journalists | https://en.wikipedia.org/wiki/International_Consortium_of_Investigative_Journalists | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Voir l'invisible
+genre: liens
+
+ressource: Introduction aux SIG, QGIS, Données raster | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/raster_data.html | français | cours | GNU FDL
+ressource: Wikipédia, Fausse couleur | https://fr.wikipedia.org/wiki/Fausse_couleur | français | article | CC BY-SA
+ressource: Wikipedia, Multispectral imaging | https://en.wikipedia.org/wiki/Multispectral_imaging | anglais | article | CC BY-SA
+ressource: Wikipedia, False color | https://en.wikipedia.org/wiki/False_color | anglais | article | CC BY-SA
+ressource: Wikipedia, Normalized difference vegetation index | https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index | anglais | article | CC BY-SA
+ressource: Wikipedia, Infrared | https://en.wikipedia.org/wiki/Infrared | anglais | article | CC BY-SA

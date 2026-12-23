@@ -1,0 +1,9 @@
+titre: Repartir
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Sauvegarde | https://debian-handbook.info/browse/fr-FR/stable/sect.backup.html | français | cours | CC BY-SA
+ressource: Linux Goffinet, Logiciels de sauvegarde (Backup) | https://linux.goffinet.org/administration/gestion-securisee/logiciels-sauvegarde-backup/ | français | cours | CC BY-SA
+ressource: Wikipédia, Plan de reprise d'activité | https://fr.wikipedia.org/wiki/Plan_de_reprise_d'activit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Plan de continuité d'activité (informatique) | https://fr.wikipedia.org/wiki/Plan_de_continuit%C3%A9_d'activit%C3%A9_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Business continuity planning | https://en.wikipedia.org/wiki/Business_continuity_planning | anglais | article | CC BY-SA
+ressource: Wikipedia, Postmortem documentation | https://en.wikipedia.org/wiki/Postmortem_documentation | anglais | article | CC BY-SA

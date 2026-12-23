@@ -1,0 +1,9 @@
+id: geolocalisation
+genre: cursus
+nom: Retrouver un lieu
+description: Une ombre, un panneau, une montagne : tout est un indice.
+version: 0.1.0
+base: 0.1.0
+groupe: regarder | Regarder
+groupe: mesurer | Mesurer
+groupe: prouver | Prouver

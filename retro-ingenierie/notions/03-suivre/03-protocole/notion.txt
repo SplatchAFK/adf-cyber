@@ -1,0 +1,11 @@
+titre: Comprendre un format inconnu
+genre: liens
+
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: Programming Historian, Reverse Engineering Born-Digital Artefacts: A Beginner's Guide | https://programminghistorian.org/en/lessons/reverse-engineering-born-digital-artefacts | anglais | cours | CC BY
+ressource: tldr, xxd | https://github.com/tldr-pages/tldr/blob/main/pages/common/xxd.md | anglais | exemples | CC BY
+ressource: Wikipédia, Éditeur hexadécimal | https://fr.wikipedia.org/wiki/%C3%89diteur_hexad%C3%A9cimal | français | article | CC BY-SA
+ressource: Wikipedia, Hex editor | https://en.wikipedia.org/wiki/Hex_editor | anglais | article | CC BY-SA
+ressource: Wikipedia, Protocol analyzer | https://en.wikipedia.org/wiki/Protocol_analyzer | anglais | article | CC BY-SA
+ressource: Wikipedia, File format | https://en.wikipedia.org/wiki/File_format | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Working With Captured Packets | https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html | anglais | référence | GPL

@@ -1,0 +1,10 @@
+id: analyse-forensique
+genre: cursus
+nom: Enquêter après une attaque
+description: Retrouver ce qui s'est passé, sans abîmer les preuves.
+version: 0.1.0
+base: 0.1.0
+groupe: preuves | Les preuves
+groupe: fichiers | Les fichiers
+groupe: machine | La machine
+groupe: raconter | Raconter

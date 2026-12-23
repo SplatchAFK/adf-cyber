@@ -1,0 +1,10 @@
+titre: Le soleil et les ombres
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Horizontal sundial calculations | https://rosettacode.org/wiki/Horizontal_sundial_calculations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Azimut | https://fr.wikipedia.org/wiki/Azimut | français | article | CC BY-SA
+ressource: Wikipédia, Midi (culmination) | https://fr.wikipedia.org/wiki/Midi_(culmination) | français | article | CC BY-SA
+ressource: Wikipedia, Solar azimuth angle | https://en.wikipedia.org/wiki/Solar_azimuth_angle | anglais | article | CC BY-SA
+ressource: Wikipedia, Position of the Sun | https://en.wikipedia.org/wiki/Position_of_the_Sun | anglais | article | CC BY-SA
+ressource: Wikipedia, Sun path | https://en.wikipedia.org/wiki/Sun_path | anglais | article | CC BY-SA

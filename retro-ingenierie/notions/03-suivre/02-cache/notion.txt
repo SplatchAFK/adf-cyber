@@ -1,0 +1,10 @@
+titre: Quand le code se cache
+genre: liens
+
+ressource: Wikibooks, Code Obfuscation | https://en.wikibooks.org/wiki/X86_Disassembly/Code_Obfuscation | anglais | cours | CC BY-SA
+ressource: Wikibooks, Debugger Detectors | https://en.wikibooks.org/wiki/X86_Disassembly/Debugger_Detectors | anglais | cours | CC BY-SA
+ressource: Wikipédia, Offuscation | https://fr.wikipedia.org/wiki/Offuscation | français | article | CC BY-SA
+ressource: Wikipédia, UPX | https://fr.wikipedia.org/wiki/UPX | français | article | CC BY-SA
+ressource: Wikipedia, Obfuscation (software) | https://en.wikipedia.org/wiki/Obfuscation_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Executable compression | https://en.wikipedia.org/wiki/Executable_compression | anglais | article | CC BY-SA
+ressource: Wikipedia, Self-modifying code | https://en.wikipedia.org/wiki/Self-modifying_code | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Des chiffres qui trompent
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Microsoft, Data Science for Beginners, Meaningful visualizations | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/13-meaningful-visualizations/README.md | anglais | cours | MIT
+ressource: Wikipédia, Cherry picking | https://fr.wikipedia.org/wiki/Cherry_picking | français | article | CC BY-SA
+ressource: Wikipedia, Misleading graph | https://en.wikipedia.org/wiki/Misleading_graph | anglais | article | CC BY-SA
+ressource: Wikipedia, Misuse of statistics | https://en.wikipedia.org/wiki/Misuse_of_statistics | anglais | article | CC BY-SA
+ressource: Wikipedia, Correlation does not imply causation | https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation | anglais | article | CC BY-SA
+ressource: Wikipedia, Cherry picking | https://en.wikipedia.org/wiki/Cherry_picking | anglais | article | CC BY-SA

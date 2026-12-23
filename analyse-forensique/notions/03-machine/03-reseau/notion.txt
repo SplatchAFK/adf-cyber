@@ -1,0 +1,11 @@
+titre: Rejouer le trafic
+genre: liens
+
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: tldr, tcpdump | https://github.com/tldr-pages/tldr/blob/main/pages/common/tcpdump.md | anglais | exemples | CC BY
+ressource: Wikipédia, Wireshark | https://fr.wikipedia.org/wiki/Wireshark | français | article | CC BY-SA
+ressource: Wikipedia, Network forensics | https://en.wikipedia.org/wiki/Network_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Pcap | https://en.wikipedia.org/wiki/Pcap | anglais | article | CC BY-SA
+ressource: Guide de Wireshark, Following Protocol Streams | https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Exporting Data | https://www.wireshark.org/docs/wsug_html_chunked/ChIOExportSection.html | anglais | référence | GPL
+ressource: Guide de Wireshark, Conversations | https://www.wireshark.org/docs/wsug_html_chunked/ChStatConversations.html | anglais | référence | GPL

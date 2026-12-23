@@ -1,0 +1,10 @@
+titre: Marchés publics et subventions
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Investiguer des Chaînes d'Approvisionnement | https://kit.exposingtheinvisible.org/fr/supply-chain.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Data Acquisition for Beginners | https://kit.exposingtheinvisible.org/en/data-acquisition.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Droit des marchés publics en France | https://fr.wikipedia.org/wiki/Droit_des_march%C3%A9s_publics_en_France | français | article | CC BY-SA
+ressource: Wikipédia, Journal officiel de l'Union européenne | https://fr.wikipedia.org/wiki/Journal_officiel_de_l'Union_europ%C3%A9enne | français | article | CC BY-SA
+ressource: Wikipédia, Subvention | https://fr.wikipedia.org/wiki/Subvention | français | article | CC BY-SA
+ressource: Wikipedia, Government procurement | https://en.wikipedia.org/wiki/Government_procurement | anglais | article | CC BY-SA
+ressource: Wikipedia, Government procurement in the European Union | https://en.wikipedia.org/wiki/Government_procurement_in_the_European_Union | anglais | article | CC BY-SA

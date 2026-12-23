@@ -1,0 +1,8 @@
+id: traces-numeriques
+genre: cursus
+nom: Tes traces numériques
+description: Ce que tout le monde peut déjà savoir sur toi.
+version: 0.1.0
+base: 0.1.0
+groupe: voir | Ce qu'on voit de toi
+groupe: reduire | Réduire

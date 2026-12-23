@@ -1,0 +1,10 @@
+titre: Quand il ne faut pas publier
+genre: liens
+
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Exposing the Invisible, the kit, Navigating Sensitive Stories: A Guide to Ethical Engagement with Vulnerable Sources | https://kit.exposingtheinvisible.org/en/vulnerable-sources.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Divulgation de données personnelles | https://fr.wikipedia.org/wiki/Divulgation_de_donn%C3%A9es_personnelles | français | article | CC BY-SA
+ressource: Wikipedia, Doxing | https://en.wikipedia.org/wiki/Doxing | anglais | article | CC BY-SA
+ressource: Wikipedia, Location-based service | https://en.wikipedia.org/wiki/Location-based_service | anglais | article | CC BY-SA

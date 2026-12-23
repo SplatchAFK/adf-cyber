@@ -1,0 +1,11 @@
+titre: Faire le tour de sa machine
+genre: liens
+
+ressource: Linux Goffinet, Partie 16. Audit Linux | https://linux.goffinet.org/administration/audit/introduction/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Supervision : prévention, détection, dissuasion | https://debian-handbook.info/browse/fr-FR/stable/sect.supervision.html | français | cours | CC BY-SA
+ressource: tldr, lynis | https://github.com/tldr-pages/tldr/blob/main/pages/linux/lynis.md | anglais | exemples | CC BY
+ressource: tldr, nmap | https://github.com/tldr-pages/tldr/blob/main/pages/common/nmap.md | anglais | exemples | CC BY
+ressource: Wikipedia, Lynis | https://en.wikipedia.org/wiki/Lynis | anglais | article | CC BY-SA
+ressource: Wikipedia, Security Technical Implementation Guide | https://en.wikipedia.org/wiki/Security_Technical_Implementation_Guide | anglais | article | CC BY-SA
+ressource: Wikipedia, Vulnerability scanner | https://en.wikipedia.org/wiki/Vulnerability_scanner | anglais | article | CC BY-SA
+ressource: ArchWiki, Security | https://wiki.archlinux.org/title/Security | anglais | référence | GNU FDL

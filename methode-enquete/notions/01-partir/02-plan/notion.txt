@@ -1,0 +1,11 @@
+titre: Un plan avant les outils
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Wikipédia, Renseignement d'origine sources ouvertes | https://fr.wikipedia.org/wiki/Renseignement_d'origine_sources_ouvertes | français | article | CC BY-SA
+ressource: Wikipédia, Renseignement | https://fr.wikipedia.org/wiki/Renseignement | français | article | CC BY-SA
+ressource: Wikipedia, Open-source intelligence | https://en.wikipedia.org/wiki/Open-source_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Intelligence cycle | https://en.wikipedia.org/wiki/Intelligence_cycle | anglais | article | CC BY-SA
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

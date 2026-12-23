@@ -1,0 +1,11 @@
+titre: Dates et traces
+genre: liens
+
+ressource: Linux Goffinet, Recherche de fichiers | https://linux.goffinet.org/administration/arborescence-de-fichiers/recherche-de-fichiers/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Pourquoi les métadonnées de communication sont importantes | https://ssd.eff.org/fr/module/voici-pourquoi-les-m%C3%A9tadonn%C3%A9es-sont-importantes | français | cours | CC BY
+ressource: tldr, find | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/find.md | français | exemples | CC BY
+ressource: tldr, stat | https://github.com/tldr-pages/tldr/blob/main/pages/common/stat.md | anglais | exemples | CC BY
+ressource: Wikipédia, Horodatage | https://fr.wikipedia.org/wiki/Horodatage | français | article | CC BY-SA
+ressource: Wikipedia, MAC times | https://en.wikipedia.org/wiki/MAC_times | anglais | article | CC BY-SA
+ressource: Wikipedia, File system | https://en.wikipedia.org/wiki/File_system | anglais | article | CC BY-SA
+ressource: Wikipedia, NTFS, Master File Table | https://en.wikipedia.org/wiki/NTFS#Master_File_Table | anglais | article | CC BY-SA

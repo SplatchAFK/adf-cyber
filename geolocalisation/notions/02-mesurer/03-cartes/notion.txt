@@ -1,0 +1,12 @@
+titre: Retrouver l'endroit sur la carte
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: LearnOSM, Guide du débutant | https://learnosm.org/fr/beginner/ | français | cours | CC0
+ressource: Wikipédia, OpenStreetMap | https://fr.wikipedia.org/wiki/OpenStreetMap | français | article | CC BY-SA
+ressource: Wikipedia, OpenStreetMap | https://en.wikipedia.org/wiki/OpenStreetMap | anglais | article | CC BY-SA
+ressource: Wikipedia, Google Street View | https://en.wikipedia.org/wiki/Google_Street_View | anglais | article | CC BY-SA
+ressource: Wikipedia, Mapillary | https://en.wikipedia.org/wiki/Mapillary | anglais | article | CC BY-SA
+ressource: Wiki d'OpenStreetMap, FR:Page principale | https://wiki.openstreetmap.org/wiki/FR:Page_principale | français | référence | CC BY-SA
+ressource: Wiki d'OpenStreetMap, Overpass turbo | https://wiki.openstreetmap.org/wiki/Overpass_turbo | anglais | référence | CC BY-SA
+ressource: Wiki d'OpenStreetMap, Overpass API | https://wiki.openstreetmap.org/wiki/Overpass_API | anglais | référence | CC BY-SA

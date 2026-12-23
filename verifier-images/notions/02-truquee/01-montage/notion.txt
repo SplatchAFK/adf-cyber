@@ -1,0 +1,11 @@
+titre: Repérer un montage
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Retouche d'image | https://fr.wikipedia.org/wiki/Retouche_d'image | français | article | CC BY-SA
+ressource: Wikipédia, Photomontage | https://fr.wikipedia.org/wiki/Photomontage | français | article | CC BY-SA
+ressource: Wikipedia, Photograph manipulation | https://en.wikipedia.org/wiki/Photograph_manipulation | anglais | article | CC BY-SA
+ressource: Wikipedia, Error level analysis | https://en.wikipedia.org/wiki/Error_level_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Photomontage | https://en.wikipedia.org/wiki/Photomontage | anglais | article | CC BY-SA
+ressource: Wikipedia, Deepfake | https://en.wikipedia.org/wiki/Deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital forensics | https://en.wikipedia.org/wiki/Digital_forensics | anglais | article | CC BY-SA

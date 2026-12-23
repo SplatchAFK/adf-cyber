@@ -1,0 +1,11 @@
+titre: Des cartes anciennes
+genre: liens
+
+ressource: Programming Historian, Georeferencing in QGIS 2.0 | https://programminghistorian.org/en/lessons/georeferencing-qgis | anglais | cours | CC BY
+ressource: Programming Historian, Introduction to Map Warper | https://programminghistorian.org/en/lessons/introduction-map-warper | anglais | cours | CC BY
+ressource: Programming Historian, Geocoding Historical Data using QGIS | https://programminghistorian.org/en/lessons/geocoding-qgis | anglais | cours | CC BY
+ressource: Wikipédia, Géoréférencement | https://fr.wikipedia.org/wiki/G%C3%A9or%C3%A9f%C3%A9rencement | français | article | CC BY-SA
+ressource: Wikipédia, Carte d'état-major | https://fr.wikipedia.org/wiki/Carte_d'%C3%A9tat-major | français | article | CC BY-SA
+ressource: Wikipédia, Carte de Cassini | https://fr.wikipedia.org/wiki/Carte_de_Cassini | français | article | CC BY-SA
+ressource: Wikipedia, Georeferencing | https://en.wikipedia.org/wiki/Georeferencing | anglais | article | CC BY-SA
+ressource: Wikipedia, Early world maps | https://en.wikipedia.org/wiki/Early_world_maps | anglais | article | CC BY-SA

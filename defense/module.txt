@@ -1,0 +1,9 @@
+id: defense
+genre: cursus
+nom: Défendre un réseau
+description: Surveiller, repérer et réagir.
+version: 0.1.0
+base: 0.1.0
+groupe: preparer | Se préparer
+groupe: voir | Surveiller
+groupe: reagir | Réagir

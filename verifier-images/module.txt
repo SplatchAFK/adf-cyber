@@ -1,0 +1,8 @@
+id: verifier-images
+genre: cursus
+nom: Vérifier une image
+description: D'où vient cette photo, et de quand date-t-elle ?
+version: 0.1.0
+base: 0.1.0
+groupe: origine | D'où vient-elle
+groupe: truquee | A-t-elle été changée

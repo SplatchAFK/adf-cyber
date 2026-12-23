@@ -1,0 +1,11 @@
+titre: Ce que ton cerveau préfère croire
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipédia, Biais cognitif | https://fr.wikipedia.org/wiki/Biais_cognitif | français | article | CC BY-SA
+ressource: Wikipédia, Effet de halo | https://fr.wikipedia.org/wiki/Effet_de_halo | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Brandolini | https://fr.wikipedia.org/wiki/Loi_de_Brandolini | français | article | CC BY-SA
+ressource: Wikipedia, Confirmation bias | https://en.wikipedia.org/wiki/Confirmation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Illusory truth effect | https://en.wikipedia.org/wiki/Illusory_truth_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, List of cognitive biases | https://en.wikipedia.org/wiki/List_of_cognitive_biases | anglais | article | CC BY-SA

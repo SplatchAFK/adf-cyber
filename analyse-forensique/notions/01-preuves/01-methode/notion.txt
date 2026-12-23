@@ -1,0 +1,10 @@
+titre: Garder une preuve intacte
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Informatique légale | https://fr.wikipedia.org/wiki/Informatique_l%C3%A9gale | français | article | CC BY-SA
+ressource: Wikipedia, Digital forensics | https://en.wikipedia.org/wiki/Digital_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Chain of custody | https://en.wikipedia.org/wiki/Chain_of_custody | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital evidence | https://en.wikipedia.org/wiki/Digital_evidence | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital forensic process | https://en.wikipedia.org/wiki/Digital_forensic_process | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Repérer un site douteux
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : éviter les attaques de phishing ou hameçonnage | https://ssd.eff.org/fr/module/guide-pratique-%C3%A9viter-les-attaques-par-hame%C3%A7onnage | français | cours | CC BY
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/web.html | français | cours | CC BY-SA
+ressource: Wikipédia, Mentions légales | https://fr.wikipedia.org/wiki/Mentions_l%C3%A9gales | français | article | CC BY-SA
+ressource: Wikipedia, Typosquatting | https://en.wikipedia.org/wiki/Typosquatting | anglais | article | CC BY-SA
+ressource: Wikipedia, Fake news website | https://en.wikipedia.org/wiki/Fake_news_website | anglais | article | CC BY-SA
+ressource: Wikipedia, Scam baiting | https://en.wikipedia.org/wiki/Scam_baiting | anglais | article | CC BY-SA
+ressource: Wikipedia, Pink-slime journalism | https://en.wikipedia.org/wiki/Pink-slime_journalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Domain name scam | https://en.wikipedia.org/wiki/Domain_name_scam | anglais | article | CC BY-SA

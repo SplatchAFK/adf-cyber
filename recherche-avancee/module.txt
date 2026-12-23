@@ -1,0 +1,8 @@
+id: recherche-avancee
+genre: cursus
+nom: Chercher vraiment bien
+description: Trouver ce que la première page ne montre pas.
+version: 0.1.0
+base: 0.1.0
+groupe: precis | Chercher juste
+groupe: loin | Chercher plus loin

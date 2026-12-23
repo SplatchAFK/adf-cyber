@@ -1,0 +1,10 @@
+titre: Qui est derrière
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, Société écran | https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipédia, Panama Papers | https://fr.wikipedia.org/wiki/Panama_Papers | français | article | CC BY-SA
+ressource: Wikipedia, Beneficial ownership | https://en.wikipedia.org/wiki/Beneficial_ownership | anglais | article | CC BY-SA
+ressource: Wikipedia, Shell corporation | https://en.wikipedia.org/wiki/Shell_corporation | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenCorporates | https://en.wikipedia.org/wiki/OpenCorporates | anglais | article | CC BY-SA
+ressource: Wikipedia, Offshore Leaks | https://en.wikipedia.org/wiki/Offshore_Leaks | anglais | article | CC BY-SA

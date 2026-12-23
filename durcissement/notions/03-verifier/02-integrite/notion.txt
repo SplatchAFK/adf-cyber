@@ -1,0 +1,11 @@
+titre: Voir ce qui a changé
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Supervision : prévention, détection, dissuasion | https://debian-handbook.info/browse/fr-FR/stable/sect.supervision.html | français | cours | CC BY-SA
+ressource: tldr, aide | https://github.com/tldr-pages/tldr/blob/main/pages/linux/aide.md | anglais | exemples | CC BY
+ressource: Wikipédia, Rootkit | https://fr.wikipedia.org/wiki/Rootkit | français | article | CC BY-SA
+ressource: Wikipedia, Advanced Intrusion Detection Environment | https://en.wikipedia.org/wiki/Advanced_Intrusion_Detection_Environment | anglais | article | CC BY-SA
+ressource: Wikipedia, File integrity monitoring | https://en.wikipedia.org/wiki/File_integrity_monitoring | anglais | article | CC BY-SA
+ressource: Wikipedia, Open Source Tripwire | https://en.wikipedia.org/wiki/Open_Source_Tripwire | anglais | article | CC BY-SA
+ressource: Wikipedia, Rootkit | https://en.wikipedia.org/wiki/Rootkit | anglais | article | CC BY-SA
+ressource: ArchWiki, AIDE | https://wiki.archlinux.org/title/AIDE | anglais | référence | GNU FDL

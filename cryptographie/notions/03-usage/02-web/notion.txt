@@ -1,0 +1,10 @@
+titre: Le cadenas du navigateur
+genre: liens
+
+ressource: Linux Goffinet, Transport Layer Security (TLS) | https://linux.goffinet.org/administration/confidentialite/transport-layer-security-tls | français | cours | CC BY-SA
+ressource: Linux Goffinet, Infrastructure à clé publique | https://linux.goffinet.org/administration/confidentialite/infrastructure-a-cle-publique | français | cours | CC BY-SA
+ressource: tldr, openssl | https://github.com/tldr-pages/tldr/blob/main/pages/common/openssl.md | anglais | exemples | CC BY
+ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
+ressource: Wikipédia, Infrastructure à clés publiques | https://fr.wikipedia.org/wiki/Infrastructure_%C3%A0_cl%C3%A9s_publiques | français | article | CC BY-SA
+ressource: Wikipedia, Certificate authority | https://en.wikipedia.org/wiki/Certificate_authority | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Transport Layer Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

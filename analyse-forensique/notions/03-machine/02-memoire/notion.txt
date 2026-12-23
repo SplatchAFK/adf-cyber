@@ -1,0 +1,11 @@
+titre: Lire la mémoire vive
+genre: liens
+
+ressource: Wikilivres, L'abstraction mémoire et la mémoire virtuelle | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'abstraction_m%C3%A9moire_et_la_m%C3%A9moire_virtuelle | français | cours | CC BY-SA
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Core dump | https://fr.wikipedia.org/wiki/Core_dump | français | article | CC BY-SA
+ressource: Wikipedia, Memory forensics | https://en.wikipedia.org/wiki/Memory_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Volatility (software) | https://en.wikipedia.org/wiki/Volatility_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Core dump | https://en.wikipedia.org/wiki/Core_dump | anglais | article | CC BY-SA
+ressource: Wikipedia, Cold boot attack | https://en.wikipedia.org/wiki/Cold_boot_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Random-access memory | https://en.wikipedia.org/wiki/Random-access_memory | anglais | article | CC BY-SA

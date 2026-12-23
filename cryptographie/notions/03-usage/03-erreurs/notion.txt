@@ -1,0 +1,11 @@
+titre: Les erreurs classiques
+genre: liens
+
+ressource: Linux Goffinet, Algorithmes de chiffrement faible (facilement déchiffrables) | https://linux.goffinet.org/administration/confidentialite/chiffrement-faible | français | cours | CC BY-SA
+ressource: OWASP Top 10, A02:2021 : Cryptographic Failures | https://top10.owasp.org/2021/A02_2021-Cryptographic_Failures/ | anglais | cours | CC BY
+ressource: Wikipédia, Attaque temporelle | https://fr.wikipedia.org/wiki/Attaque_temporelle | français | article | CC BY-SA
+ressource: Wikipedia, Padding oracle attack | https://en.wikipedia.org/wiki/Padding_oracle_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Timing attack | https://en.wikipedia.org/wiki/Timing_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Security through obscurity | https://en.wikipedia.org/wiki/Security_through_obscurity | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Cryptographic Storage Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Key Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

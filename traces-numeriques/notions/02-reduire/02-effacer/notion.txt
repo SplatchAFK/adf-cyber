@@ -1,0 +1,9 @@
+titre: Faire effacer
+genre: liens
+
+ressource: Privacy Guides, Suppression de compte | https://www.privacyguides.org/fr/basics/account-deletion/ | français | cours | CC BY-SA
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Wikipédia, Droit à l'oubli | https://fr.wikipedia.org/wiki/Droit_%C3%A0_l'oubli | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Right to be forgotten | https://en.wikipedia.org/wiki/Right_to_be_forgotten | anglais | article | CC BY-SA
+ressource: Wikipedia, Right of access to personal data | https://en.wikipedia.org/wiki/Right_of_access_to_personal_data | anglais | article | CC BY-SA

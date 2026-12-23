@@ -1,0 +1,10 @@
+titre: Panneaux, langues et plaques
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Signes, Symboles et Autres Indices Visuels | https://kit.exposingtheinvisible.org/fr/signs-symbols.html | français | cours | CC BY-SA
+ressource: Wikipédia, Panneau de signalisation routière | https://fr.wikipedia.org/wiki/Panneau_de_signalisation_routi%C3%A8re | français | article | CC BY-SA
+ressource: Wikipédia, Plaque d'immatriculation | https://fr.wikipedia.org/wiki/Plaque_d'immatriculation | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of European road signs | https://en.wikipedia.org/wiki/Comparison_of_European_road_signs | anglais | article | CC BY-SA
+ressource: Wikipedia, Vehicle registration plate | https://en.wikipedia.org/wiki/Vehicle_registration_plate | anglais | article | CC BY-SA
+ressource: Wikipedia, Writing system | https://en.wikipedia.org/wiki/Writing_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Left- and right-hand traffic | https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic | anglais | article | CC BY-SA

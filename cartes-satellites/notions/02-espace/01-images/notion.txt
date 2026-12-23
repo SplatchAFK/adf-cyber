@@ -1,0 +1,12 @@
+titre: D'où viennent ces images
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Ocean Datasets for Investigations | https://kit.exposingtheinvisible.org/en/ocean-data.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Imagerie spatiale | https://fr.wikipedia.org/wiki/Imagerie_spatiale | français | article | CC BY-SA
+ressource: Wikipédia, Copernicus (programme) | https://fr.wikipedia.org/wiki/Copernicus_(programme) | français | article | CC BY-SA
+ressource: Wikipédia, Programme Landsat | https://fr.wikipedia.org/wiki/Programme_Landsat | français | article | CC BY-SA
+ressource: Wikipédia, Sentinel-2 | https://fr.wikipedia.org/wiki/Sentinel-2 | français | article | CC BY-SA
+ressource: Wikipedia, Satellite imagery | https://en.wikipedia.org/wiki/Satellite_imagery | anglais | article | CC BY-SA
+ressource: Wikipedia, Copernicus Programme | https://en.wikipedia.org/wiki/Copernicus_Programme | anglais | article | CC BY-SA
+ressource: Wikipedia, Landsat program | https://en.wikipedia.org/wiki/Landsat_program | anglais | article | CC BY-SA

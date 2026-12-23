@@ -1,0 +1,11 @@
+titre: Essayer d'avoir tort
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipédia, Rasoir d'Ockham | https://fr.wikipedia.org/wiki/Rasoir_d'Ockham | français | article | CC BY-SA
+ressource: Wikipedia, Analysis of competing hypotheses | https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses | anglais | article | CC BY-SA
+ressource: Wikipedia, Devil's advocate | https://en.wikipedia.org/wiki/Devil's_advocate | anglais | article | CC BY-SA
+ressource: Wikipedia, Red team | https://en.wikipedia.org/wiki/Red_team | anglais | article | CC BY-SA
+ressource: Wikipedia, Occam's razor | https://en.wikipedia.org/wiki/Occam's_razor | anglais | article | CC BY-SA

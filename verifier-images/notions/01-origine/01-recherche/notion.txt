@@ -1,0 +1,10 @@
+titre: Chercher par l'image
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Gathering Visual Evidence | https://kit.exposingtheinvisible.org/en/visual-evidence.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, TinEye | https://fr.wikipedia.org/wiki/TinEye | français | article | CC BY-SA
+ressource: Wikipedia, Reverse image search | https://en.wikipedia.org/wiki/Reverse_image_search | anglais | article | CC BY-SA
+ressource: Wikipedia, TinEye | https://en.wikipedia.org/wiki/TinEye | anglais | article | CC BY-SA
+ressource: Wikipedia, Google Lens | https://en.wikipedia.org/wiki/Google_Lens | anglais | article | CC BY-SA
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

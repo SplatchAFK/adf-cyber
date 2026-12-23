@@ -1,0 +1,9 @@
+id: noms-domaine
+genre: cursus
+nom: Enquêter sur un site
+description: Qui est derrière cette adresse, et depuis quand ?
+version: 0.1.0
+base: 0.1.0
+groupe: identite | L'identité d'un site
+groupe: histoire | Son histoire
+groupe: juger | Juger

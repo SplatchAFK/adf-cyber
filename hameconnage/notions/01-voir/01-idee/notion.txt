@@ -1,0 +1,11 @@
+titre: Comment on se fait avoir
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : éviter les attaques de phishing ou hameçonnage | https://ssd.eff.org/fr/module/guide-pratique-%C3%A9viter-les-attaques-par-hame%C3%A7onnage | français | cours | CC BY
+ressource: Security in a Box, Protégez votre appareil contre les logiciels malveillants | https://securityinabox.org/fr/phones-and-computers/malware | français | cours | CC BY-SA
+ressource: Privacy Guides, Menaces courantes | https://www.privacyguides.org/fr/basics/common-threats/ | français | cours | CC BY-SA
+ressource: Wikipédia, Hameçonnage | https://fr.wikipedia.org/wiki/Hame%C3%A7onnage | français | article | CC BY-SA
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l'information) | français | article | CC BY-SA
+ressource: Wikipedia, Phishing | https://en.wikipedia.org/wiki/Phishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Social engineering (security) | https://en.wikipedia.org/wiki/Social_engineering_(security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Scam | https://en.wikipedia.org/wiki/Scam | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Le vrai hasard
+genre: liens
+
+ressource: Practical Cryptography, Secure Random Generators | https://cryptobook.nakov.com/secure-random-generators | anglais | cours | MIT
+ressource: Wikipédia, Générateur de nombres pseudo-aléatoires | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9rateur_de_nombres_pseudo-al%C3%A9atoires | français | article | CC BY-SA
+ressource: Wikipédia, Entropie de Shannon | https://fr.wikipedia.org/wiki/Entropie_de_Shannon | français | article | CC BY-SA
+ressource: Wikipedia, Cryptographically secure pseudorandom number generator | https://en.wikipedia.org/wiki/Cryptographically_secure_pseudorandom_number_generator | anglais | article | CC BY-SA
+ressource: Wikipedia, Entropy (computing) | https://en.wikipedia.org/wiki/Entropy_(computing) | anglais | article | CC BY-SA
+ressource: Documentation de Python, secrets : Générer des nombres aléatoires de façon sécurisée pour la gestion des secrets | https://docs.python.org/fr/3.11/library/secrets.html | français | référence | PSF

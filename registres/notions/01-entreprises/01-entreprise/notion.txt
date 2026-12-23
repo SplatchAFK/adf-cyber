@@ -1,0 +1,11 @@
+titre: Lire la fiche d'une entreprise
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, What’s in a Company? | https://kit.exposingtheinvisible.org/en/companies.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Registre du commerce et des sociétés (France) | https://fr.wikipedia.org/wiki/Registre_du_commerce_et_des_soci%C3%A9t%C3%A9s_(France) | français | article | CC BY-SA
+ressource: Wikipédia, Système d'identification du répertoire des entreprises | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'identification_du_r%C3%A9pertoire_des_entreprises | français | article | CC BY-SA
+ressource: Wikipédia, Kbis | https://fr.wikipedia.org/wiki/Kbis | français | article | CC BY-SA
+ressource: Wikipédia, Système d'identification du répertoire des établissements | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'identification_du_r%C3%A9pertoire_des_%C3%A9tablissements | français | article | CC BY-SA
+ressource: Wikipedia, List of official business registers | https://en.wikipedia.org/wiki/List_of_official_business_registers | anglais | article | CC BY-SA
+ressource: Wikipedia, Company register | https://en.wikipedia.org/wiki/Company_register | anglais | article | CC BY-SA

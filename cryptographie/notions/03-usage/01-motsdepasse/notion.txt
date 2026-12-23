@@ -1,0 +1,11 @@
+titre: Garder des mots de passe
+genre: liens
+
+ressource: Practical Cryptography, MAC and Key Derivation | https://cryptobook.nakov.com/mac-and-key-derivation | anglais | cours | MIT
+ressource: Wikipédia, Salage (cryptographie) | https://fr.wikipedia.org/wiki/Salage_(cryptographie) | français | article | CC BY-SA
+ressource: Wikipédia, Bcrypt | https://fr.wikipedia.org/wiki/Bcrypt | français | article | CC BY-SA
+ressource: Wikipédia, Rainbow table | https://fr.wikipedia.org/wiki/Rainbow_table | français | article | CC BY-SA
+ressource: Wikipedia, Key derivation function | https://en.wikipedia.org/wiki/Key_derivation_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Argon2 | https://en.wikipedia.org/wiki/Argon2 | anglais | article | CC BY-SA
+ressource: Wikipedia, Rainbow table | https://en.wikipedia.org/wiki/Rainbow_table | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Password Storage Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html | anglais | référence | CC BY-SA

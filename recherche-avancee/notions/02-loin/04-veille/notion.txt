@@ -1,0 +1,11 @@
+titre: Être prévenu
+genre: liens
+
+ressource: Privacy Guides, Agrégateurs d'actualités | https://www.privacyguides.org/fr/news-aggregators/ | français | cours | CC BY-SA
+ressource: Wikipédia, Veille stratégique | https://fr.wikipedia.org/wiki/Veille_strat%C3%A9gique | français | article | CC BY-SA
+ressource: Wikipédia, RSS | https://fr.wikipedia.org/wiki/RSS | français | article | CC BY-SA
+ressource: Wikipédia, Agrégateur | https://fr.wikipedia.org/wiki/Agr%C3%A9gateur | français | article | CC BY-SA
+ressource: Wikipedia, RSS | https://en.wikipedia.org/wiki/RSS | anglais | article | CC BY-SA
+ressource: Wikipedia, News aggregator | https://en.wikipedia.org/wiki/News_aggregator | anglais | article | CC BY-SA
+ressource: Wikipedia, Google Alerts | https://en.wikipedia.org/wiki/Google_Alerts | anglais | article | CC BY-SA
+ressource: Wikipedia, Media monitoring service | https://en.wikipedia.org/wiki/Media_monitoring_service | anglais | article | CC BY-SA

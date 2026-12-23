@@ -1,0 +1,10 @@
+titre: Les bonnes questions
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Vérification des faits | https://fr.wikipedia.org/wiki/V%C3%A9rification_des_faits | français | article | CC BY-SA
+ressource: Wikipédia, Esprit critique | https://fr.wikipedia.org/wiki/Esprit_critique | français | article | CC BY-SA
+ressource: Wikipedia, Fact-checking | https://en.wikipedia.org/wiki/Fact-checking | anglais | article | CC BY-SA
+ressource: Wikipedia, Source criticism | https://en.wikipedia.org/wiki/Source_criticism | anglais | article | CC BY-SA

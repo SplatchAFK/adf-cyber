@@ -1,0 +1,11 @@
+titre: Aller sur place
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Loin de Votre Écran, Sur le Terrain | https://kit.exposingtheinvisible.org/fr/field-research.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Security in a Box, Se protéger contre les menaces physiques | https://securityinabox.org/fr/assess-plan/physical-security | français | cours | CC BY-SA
+ressource: Security in a Box, Protéger vos informations et vos appareils lors de vos voyages | https://securityinabox.org/fr/assess-plan/safer-travel | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Away From Your Screen, Out in the Field | https://kit.exposingtheinvisible.org/en/field-research.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Étude sur le terrain | https://fr.wikipedia.org/wiki/%C3%89tude_sur_le_terrain | français | article | CC BY-SA
+ressource: Wikipedia, Field research | https://en.wikipedia.org/wiki/Field_research | anglais | article | CC BY-SA
+ressource: Wikipedia, Participant observation | https://en.wikipedia.org/wiki/Participant_observation | anglais | article | CC BY-SA

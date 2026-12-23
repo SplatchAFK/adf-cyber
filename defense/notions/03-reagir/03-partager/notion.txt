@@ -1,0 +1,11 @@
+titre: Prévenir et partager
+genre: liens
+
+ressource: School of SRE, Part III: Threats, Attacks & Defense | https://linkedin.github.io/school-of-sre/level101/security/threats_attacks_defences/ | anglais | cours | CC BY
+ressource: Wikipédia, Threat Intelligence | https://fr.wikipedia.org/wiki/Threat_Intelligence | français | article | CC BY-SA
+ressource: Wikipédia, Common Vulnerabilities and Exposures | https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | français | article | CC BY-SA
+ressource: Wikipedia, Cyber threat intelligence | https://en.wikipedia.org/wiki/Cyber_threat_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Common Vulnerabilities and Exposures | https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | anglais | article | CC BY-SA
+ressource: Wikipedia, Traffic Light Protocol | https://en.wikipedia.org/wiki/Traffic_Light_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Information Sharing and Analysis Center | https://en.wikipedia.org/wiki/Information_Sharing_and_Analysis_Center | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Vulnerability Disclosure Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html | anglais | référence | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Une vraie question
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, What Makes an Investigation | https://kit.exposingtheinvisible.org/en/investigation-concepts.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Journalisme d'enquête | https://fr.wikipedia.org/wiki/Journalisme_d'enqu%C3%AAte | français | article | CC BY-SA
+ressource: Wikipédia, Méthode scientifique | https://fr.wikipedia.org/wiki/M%C3%A9thode_scientifique | français | article | CC BY-SA
+ressource: Wikipédia, Hypothèse | https://fr.wikipedia.org/wiki/Hypoth%C3%A8se | français | article | CC BY-SA
+ressource: Wikipedia, Investigative journalism | https://en.wikipedia.org/wiki/Investigative_journalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Research question | https://en.wikipedia.org/wiki/Research_question | anglais | article | CC BY-SA

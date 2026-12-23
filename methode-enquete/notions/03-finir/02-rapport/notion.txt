@@ -1,0 +1,9 @@
+titre: Écrire un rapport solide
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Eight Breakable Rules of Investigative Writing | https://kit.exposingtheinvisible.org/en/investigative-storytelling.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, Report | https://en.wikipedia.org/wiki/Report | anglais | article | CC BY-SA
+ressource: Wikipedia, Executive summary | https://en.wikipedia.org/wiki/Executive_summary | anglais | article | CC BY-SA
+ressource: Wikipedia, Inverted pyramid (journalism) | https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism) | anglais | article | CC BY-SA
+ressource: Wikipedia, Citation | https://en.wikipedia.org/wiki/Citation | anglais | article | CC BY-SA

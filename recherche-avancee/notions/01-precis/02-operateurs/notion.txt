@@ -1,0 +1,10 @@
+titre: Guillemets, site et autres signes
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Chercher plus Malin par Dorking | https://kit.exposingtheinvisible.org/fr/google-dorking.html | français | cours | CC BY-SA
+ressource: Programming Historian, Comprendre les expressions régulières | https://programminghistorian.org/fr/lecons/comprendre-les-expressions-regulieres | français | cours | CC BY
+ressource: Exposing the Invisible, the kit, Search Smarter by Dorking | https://kit.exposingtheinvisible.org/en/google-dorking.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Google hacking | https://fr.wikipedia.org/wiki/Google_hacking | français | article | CC BY-SA
+ressource: Wikipedia, Google hacking | https://en.wikipedia.org/wiki/Google_hacking | anglais | article | CC BY-SA
+ressource: Wikipedia, Wildcard character | https://en.wikipedia.org/wiki/Wildcard_character | anglais | article | CC BY-SA
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

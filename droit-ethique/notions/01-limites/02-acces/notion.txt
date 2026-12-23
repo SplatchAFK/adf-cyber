@@ -1,0 +1,9 @@
+titre: Ne pas forcer une porte
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Chercher plus Malin par Dorking | https://kit.exposingtheinvisible.org/fr/google-dorking.html | français | cours | CC BY-SA
+ressource: Wikipédia, Loi Godfrain | https://fr.wikipedia.org/wiki/Loi_Godfrain | français | article | CC BY-SA
+ressource: Wikipédia, Cybercrime | https://fr.wikipedia.org/wiki/Cybercrime | français | article | CC BY-SA
+ressource: Wikipédia, Web scraping | https://fr.wikipedia.org/wiki/Web_scraping | français | article | CC BY-SA
+ressource: Wikipedia, Computer trespass | https://en.wikipedia.org/wiki/Computer_trespass | anglais | article | CC BY-SA
+ressource: Wikipedia, Web scraping | https://en.wikipedia.org/wiki/Web_scraping | anglais | article | CC BY-SA

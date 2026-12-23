@@ -1,0 +1,10 @@
+titre: Demain, l'ordinateur quantique
+genre: liens
+
+ressource: Practical Cryptography, Quantum-Safe Cryptography | https://cryptobook.nakov.com/quantum-safe-cryptography | anglais | cours | MIT
+ressource: Wikipédia, Cryptographie post-quantique | https://fr.wikipedia.org/wiki/Cryptographie_post-quantique | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de Shor | https://fr.wikipedia.org/wiki/Algorithme_de_Shor | français | article | CC BY-SA
+ressource: Wikipédia, Ordinateur quantique | https://fr.wikipedia.org/wiki/Ordinateur_quantique | français | article | CC BY-SA
+ressource: Wikipedia, Post-quantum cryptography | https://en.wikipedia.org/wiki/Post-quantum_cryptography | anglais | article | CC BY-SA
+ressource: Wikipedia, Shor's algorithm | https://en.wikipedia.org/wiki/Shor's_algorithm | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Post-Quantum Cryptography Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Post_Quantum_Cryptography_Cheat_Sheet.html | anglais | référence | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Photos, voix et droit d'auteur
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Droit à l'image | https://fr.wikipedia.org/wiki/Droit_%C3%A0_l'image | français | article | CC BY-SA
+ressource: Wikipédia, Droit à l'image des personnes en France | https://fr.wikipedia.org/wiki/Droit_%C3%A0_l'image_des_personnes_en_France | français | article | CC BY-SA
+ressource: Wikipédia, Droit d'auteur | https://fr.wikipedia.org/wiki/Droit_d'auteur | français | article | CC BY-SA
+ressource: Wikipédia, Droit de courte citation | https://fr.wikipedia.org/wiki/Droit_de_courte_citation | français | article | CC BY-SA
+ressource: Wikipédia, Creative Commons | https://fr.wikipedia.org/wiki/Creative_Commons | français | article | CC BY-SA
+ressource: Wikipedia, Creative Commons license | https://en.wikipedia.org/wiki/Creative_Commons_license | anglais | article | CC BY-SA
+ressource: Wikipedia, Fair use | https://en.wikipedia.org/wiki/Fair_use | anglais | article | CC BY-SA
