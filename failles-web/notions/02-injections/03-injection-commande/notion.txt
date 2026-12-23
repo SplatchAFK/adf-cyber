@@ -1,7 +1,7 @@
 titre: L'injection de commande
 genre: liens
 
-ressource: OWASP Top 10, A03:2021 – Injection | https://top10.owasp.org/2021/A03_2021-Injection/ | anglais | cours | CC BY
+ressource: OWASP Top 10, A03:2021 : Injection | https://top10.owasp.org/2021/A03_2021-Injection/ | anglais | cours | CC BY
 ressource: Payloads All The Things, Command Injection | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection | anglais | exemples | MIT
 ressource: Wikipédia, Injection de code | https://fr.wikipedia.org/wiki/Injection_de_code | français | article | CC BY-SA
 ressource: Wikipedia, Code injection | https://en.wikipedia.org/wiki/Code_injection | anglais | article | CC BY-SA
