@@ -5,6 +5,6 @@ ressource: Practical Cryptography, Key Exchange and DHKE | https://cryptobook.na
 ressource: Exercism, Diffie-Hellman | https://exercism.org/fr/tracks/python/exercises/diffie-hellman | français | exercice | MIT
 ressource: Wikipédia, Échange de clés Diffie-Hellman | https://fr.wikipedia.org/wiki/%C3%89change_de_cl%C3%A9s_Diffie-Hellman | français | article | CC BY-SA
 ressource: Wikipédia, Confidentialité persistante | https://fr.wikipedia.org/wiki/Confidentialit%C3%A9_persistante | français | article | CC BY-SA
-ressource: Wikipedia, Diffie–Hellman key exchange | https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange | anglais | article | CC BY-SA
+ressource: Wikipedia, Diffie-Hellman key exchange | https://en.wikipedia.org/wiki/Diffie-Hellman_key_exchange | anglais | article | CC BY-SA
 ressource: Wikipedia, Forward secrecy | https://en.wikipedia.org/wiki/Forward_secrecy | anglais | article | CC BY-SA
 ressource: Wikipedia, Key exchange | https://en.wikipedia.org/wiki/Key_exchange | anglais | article | CC BY-SA

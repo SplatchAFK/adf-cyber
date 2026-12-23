@@ -1,4 +1,4 @@
-titre: Ce que disent ses certificats
+titre: Ce que dit le cadenas du site
 genre: liens
 
 ressource: Linux Goffinet, Infrastructure à clé publique | https://linux.goffinet.org/administration/confidentialite/infrastructure-a-cle-publique | français | cours | CC BY-SA
