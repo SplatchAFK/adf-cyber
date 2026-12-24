@@ -1,0 +1,9 @@
+id: enquete-protegee
+genre: cursus
+nom: Se protéger quand on enquête
+description: Chercher sans te montrer, et sans t'abîmer.
+version: 0.1.0
+base: 0.1.0
+groupe: penser | Penser d'abord
+groupe: outils | Les outils
+groupe: humain | L'humain

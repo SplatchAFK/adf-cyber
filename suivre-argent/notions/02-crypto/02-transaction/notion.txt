@@ -1,0 +1,10 @@
+titre: Suivre une transaction
+genre: liens
+
+ressource: Ethereum.org, Transactions | https://ethereum.org/fr/developers/docs/transactions/ | français | cours | MIT
+ressource: Bitcoin.org, Quelques mots que vous pourriez entendre | https://bitcoin.org/fr/vocabulaire | français | cours | MIT
+ressource: Bitcoin, guides pour développeurs, Transactions | https://developer.bitcoin.org/devguide/transactions.html | anglais | cours | MIT
+ressource: Wikipédia, Bitcoin | https://fr.wikipedia.org/wiki/Bitcoin | français | article | CC BY-SA
+ressource: Wikipedia, Unspent transaction output | https://en.wikipedia.org/wiki/Unspent_transaction_output | anglais | article | CC BY-SA
+ressource: Wikipedia, Bitcoin | https://en.wikipedia.org/wiki/Bitcoin | anglais | article | CC BY-SA
+ressource: Esplora, un explorateur de blocs libre | https://github.com/Blockstream/esplora | anglais | outil | MIT

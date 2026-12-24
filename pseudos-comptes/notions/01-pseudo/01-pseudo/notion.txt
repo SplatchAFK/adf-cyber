@@ -1,0 +1,11 @@
+titre: D'un pseudo à des comptes
+genre: liens
+
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Wikipédia, Pseudonyme | https://fr.wikipedia.org/wiki/Pseudonyme | français | article | CC BY-SA
+ressource: Wikipédia, Identité numérique | https://fr.wikipedia.org/wiki/Identit%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Pseudonym | https://en.wikipedia.org/wiki/Pseudonym | anglais | article | CC BY-SA
+ressource: Wikipedia, User (computing) | https://en.wikipedia.org/wiki/User_(computing) | anglais | article | CC BY-SA
+ressource: Sherlock, chercher un pseudo sur des centaines de sites | https://github.com/sherlock-project/sherlock | anglais | outil | MIT
+ressource: Maigret, un dossier à partir d'un pseudo | https://github.com/soxoj/maigret | anglais | outil | MIT
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

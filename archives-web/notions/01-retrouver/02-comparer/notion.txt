@@ -1,0 +1,11 @@
+titre: Comparer deux versions
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Programming Historian, Detecting Text Reuse with Passim | https://programminghistorian.org/en/lessons/detecting-text-reuse-with-passim | anglais | cours | CC BY
+ressource: tldr, diff | https://github.com/tldr-pages/tldr/blob/main/pages/common/diff.md | anglais | exemples | CC BY
+ressource: Wikipédia, Diff | https://fr.wikipedia.org/wiki/Diff | français | article | CC BY-SA
+ressource: Wikipédia, Distance de Levenshtein | https://fr.wikipedia.org/wiki/Distance_de_Levenshtein | français | article | CC BY-SA
+ressource: Wikipedia, Diff | https://en.wikipedia.org/wiki/Diff | anglais | article | CC BY-SA
+ressource: Wikipedia, File comparison | https://en.wikipedia.org/wiki/File_comparison | anglais | article | CC BY-SA
+ressource: Wikipedia, Edit distance | https://en.wikipedia.org/wiki/Edit_distance | anglais | article | CC BY-SA

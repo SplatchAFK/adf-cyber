@@ -1,0 +1,10 @@
+titre: Suivre une menace
+genre: liens
+
+ressource: Livre de MISP, General Concepts | https://www.circl.lu/doc/misp/general-concepts/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cyberattaque | https://fr.wikipedia.org/wiki/Cyberattaque | français | article | CC BY-SA
+ressource: Wikipedia, Cyber threat intelligence | https://en.wikipedia.org/wiki/Cyber_threat_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Threat actor | https://en.wikipedia.org/wiki/Threat_actor | anglais | article | CC BY-SA
+ressource: Wikipedia, Cyberattack | https://en.wikipedia.org/wiki/Cyberattack | anglais | article | CC BY-SA
+ressource: Awesome Threat Intelligence, sources et outils | https://github.com/hslatman/awesome-threat-intelligence | anglais | outil | Apache 2.0
+ressource: OpenCTI, ranger ce qu'on sait d'une menace | https://github.com/OpenCTI-Platform/opencti | anglais | outil | Apache 2.0

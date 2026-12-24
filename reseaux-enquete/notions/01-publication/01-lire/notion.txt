@@ -1,0 +1,11 @@
+titre: Lire une publication
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Heure Unix | https://fr.wikipedia.org/wiki/Heure_Unix | français | article | CC BY-SA
+ressource: Wikipédia, Fuseau horaire | https://fr.wikipedia.org/wiki/Fuseau_horaire | français | article | CC BY-SA
+ressource: Wikipédia, Permalien | https://fr.wikipedia.org/wiki/Permalien | français | article | CC BY-SA
+ressource: Wikipedia, Snowflake ID | https://en.wikipedia.org/wiki/Snowflake_ID | anglais | article | CC BY-SA
+ressource: Wikipedia, Unix time | https://en.wikipedia.org/wiki/Unix_time | anglais | article | CC BY-SA
+ressource: Wikipedia, Permalink | https://en.wikipedia.org/wiki/Permalink | anglais | article | CC BY-SA
+ressource: Wikipedia, Timestamp | https://en.wikipedia.org/wiki/Timestamp | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Lire une immatriculation
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Signes, Symboles et Autres Indices Visuels | https://kit.exposingtheinvisible.org/fr/signs-symbols.html | français | cours | CC BY-SA
+ressource: Wikipédia, Immatriculation des aéronefs | https://fr.wikipedia.org/wiki/Immatriculation_des_a%C3%A9ronefs | français | article | CC BY-SA
+ressource: Wikipedia, Aircraft registration | https://en.wikipedia.org/wiki/Aircraft_registration | anglais | article | CC BY-SA
+ressource: Wikipedia, List of aircraft registration prefixes | https://en.wikipedia.org/wiki/List_of_aircraft_registration_prefixes | anglais | article | CC BY-SA
+ressource: Wikipedia, Airline codes | https://en.wikipedia.org/wiki/Airline_codes | anglais | article | CC BY-SA
+ressource: Wikipedia, Aircraft livery | https://en.wikipedia.org/wiki/Aircraft_livery | anglais | article | CC BY-SA

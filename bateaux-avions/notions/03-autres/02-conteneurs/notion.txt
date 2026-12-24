@@ -1,0 +1,10 @@
+titre: Conteneurs et trains
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Investiguer des Chaînes d'Approvisionnement | https://kit.exposingtheinvisible.org/fr/supply-chain.html | français | cours | CC BY-SA
+ressource: Wikipédia, Conteneur | https://fr.wikipedia.org/wiki/Conteneur | français | article | CC BY-SA
+ressource: Wikipédia, Connaissement | https://fr.wikipedia.org/wiki/Connaissement | français | article | CC BY-SA
+ressource: Wikipedia, Shipping container | https://en.wikipedia.org/wiki/Shipping_container | anglais | article | CC BY-SA
+ressource: Wikipedia, ISO 6346 | https://en.wikipedia.org/wiki/ISO_6346 | anglais | article | CC BY-SA
+ressource: Wikipedia, Bill of lading | https://en.wikipedia.org/wiki/Bill_of_lading | anglais | article | CC BY-SA
+ressource: Wikipedia, UIC wagon numbers | https://en.wikipedia.org/wiki/UIC_wagon_numbers | anglais | article | CC BY-SA

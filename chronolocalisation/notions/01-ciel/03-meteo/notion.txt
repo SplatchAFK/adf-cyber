@@ -1,0 +1,11 @@
+titre: Le temps qu'il faisait
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Station météorologique | https://fr.wikipedia.org/wiki/Station_m%C3%A9t%C3%A9orologique | français | article | CC BY-SA
+ressource: Wikipédia, Satellite météorologique | https://fr.wikipedia.org/wiki/Satellite_m%C3%A9t%C3%A9orologique | français | article | CC BY-SA
+ressource: Wikipédia, Nuage | https://fr.wikipedia.org/wiki/Nuage | français | article | CC BY-SA
+ressource: Wikipedia, Weather station | https://en.wikipedia.org/wiki/Weather_station | anglais | article | CC BY-SA
+ressource: Wikipedia, Weather satellite | https://en.wikipedia.org/wiki/Weather_satellite | anglais | article | CC BY-SA
+ressource: Wikipedia, List of cloud types | https://en.wikipedia.org/wiki/List_of_cloud_types | anglais | article | CC BY-SA
+ressource: Wikipedia, Surface weather analysis | https://en.wikipedia.org/wiki/Surface_weather_analysis | anglais | article | CC BY-SA

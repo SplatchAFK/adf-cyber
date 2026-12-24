@@ -1,0 +1,10 @@
+titre: Les enlever avant de publier
+genre: liens
+
+ressource: Privacy Guides, Caviardage de données et de métadonnées | https://www.privacyguides.org/fr/data-redaction/ | français | cours | CC BY-SA
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Pourquoi les métadonnées de communication sont importantes | https://ssd.eff.org/fr/module/voici-pourquoi-les-m%C3%A9tadonn%C3%A9es-sont-importantes | français | cours | CC BY
+ressource: Wikipedia, Metadata removal tool | https://en.wikipedia.org/wiki/Metadata_removal_tool | anglais | article | CC BY-SA
+ressource: Wikipedia, Redaction | https://en.wikipedia.org/wiki/Redaction | anglais | article | CC BY-SA
+ressource: Wikipedia, Data anonymization | https://en.wikipedia.org/wiki/Data_anonymization | anglais | article | CC BY-SA
+ressource: ExifTool, lire toutes les métadonnées | https://github.com/exiftool/exiftool | anglais | outil | GPL

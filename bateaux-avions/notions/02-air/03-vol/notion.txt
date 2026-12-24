@@ -1,0 +1,11 @@
+titre: Suivre un vol
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/data-acquisition.html | français | cours | CC BY-SA
+ressource: Wikipédia, Plan de vol | https://fr.wikipedia.org/wiki/Plan_de_vol | français | article | CC BY-SA
+ressource: Wikipédia, Numéro de vol | https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_vol | français | article | CC BY-SA
+ressource: Wikipedia, Flight plan | https://en.wikipedia.org/wiki/Flight_plan | anglais | article | CC BY-SA
+ressource: Wikipedia, Flight number | https://en.wikipedia.org/wiki/Flight_number | anglais | article | CC BY-SA
+ressource: Wikipedia, ICAO airport code | https://en.wikipedia.org/wiki/ICAO_airport_code | anglais | article | CC BY-SA
+ressource: Wikipedia, Flightradar24 | https://en.wikipedia.org/wiki/Flightradar24 | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenSky Network | https://en.wikipedia.org/wiki/OpenSky_Network | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Un navigateur à part
+genre: liens
+
+ressource: Privacy Guides, Navigateurs de Bureau | https://www.privacyguides.org/fr/desktop-browsers/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Extensions de navigateur | https://www.privacyguides.org/fr/browser-extensions/ | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Qu’est-ce que la prise d’empreintes digitales ? | https://ssd.eff.org/fr/module/qu-est-ce-que-la-prise-d-empreintes-digitales | français | cours | CC BY
+ressource: Wikipédia, Navigation privée | https://fr.wikipedia.org/wiki/Navigation_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Device fingerprint | https://en.wikipedia.org/wiki/Device_fingerprint | anglais | article | CC BY-SA
+ressource: Wikipedia, Private browsing | https://en.wikipedia.org/wiki/Private_browsing | anglais | article | CC BY-SA

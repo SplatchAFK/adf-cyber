@@ -1,0 +1,10 @@
+titre: Écrire ce qui est dit
+genre: liens
+
+ressource: Cours audio de Hugging Face, Modèles pré-entraînés pour la reconnaissance automatique de la parole | https://huggingface.co/learn/audio-course/fr/chapter5/asr_models | français | cours | Apache 2.0
+ressource: Cours audio de Hugging Face, Ce que vous allez apprendre et construire | https://huggingface.co/learn/audio-course/fr/chapter5/introduction | français | cours | Apache 2.0
+ressource: Wikipédia, Reconnaissance automatique de la parole | https://fr.wikipedia.org/wiki/Reconnaissance_automatique_de_la_parole | français | article | CC BY-SA
+ressource: Wikipedia, Speech recognition | https://en.wikipedia.org/wiki/Speech_recognition | anglais | article | CC BY-SA
+ressource: Wikipedia, Transcription (linguistics) | https://en.wikipedia.org/wiki/Transcription_(linguistics) | anglais | article | CC BY-SA
+ressource: Whisper, transcrire une voix | https://github.com/openai/whisper | anglais | outil | MIT
+ressource: Whisper.cpp, transcrire sur son ordinateur | https://github.com/ggml-org/whisper.cpp | anglais | outil | MIT

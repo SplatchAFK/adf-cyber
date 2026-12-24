@@ -1,0 +1,9 @@
+id: analyser-enquete
+genre: cursus
+nom: Analyser sans se tromper
+description: Trouver ne suffit pas : il faut conclure juste.
+version: 0.1.0
+base: 0.1.0
+groupe: trier | Trier
+groupe: penser | Réfléchir
+groupe: dire | Le dire

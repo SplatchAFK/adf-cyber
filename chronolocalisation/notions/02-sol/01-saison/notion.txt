@@ -1,0 +1,11 @@
+titre: Plantes, neige et lumière
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Bio-investigations in the field | https://kit.exposingtheinvisible.org/en/bio-investigation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Phénologie | https://fr.wikipedia.org/wiki/Ph%C3%A9nologie | français | article | CC BY-SA
+ressource: Wikipédia, Saison | https://fr.wikipedia.org/wiki/Saison | français | article | CC BY-SA
+ressource: Wikipédia, Équinoxe | https://fr.wikipedia.org/wiki/%C3%89quinoxe | français | article | CC BY-SA
+ressource: Wikipédia, Solstice | https://fr.wikipedia.org/wiki/Solstice | français | article | CC BY-SA
+ressource: Wikipedia, Phenology | https://en.wikipedia.org/wiki/Phenology | anglais | article | CC BY-SA
+ressource: Wikipedia, Deciduous | https://en.wikipedia.org/wiki/Deciduous | anglais | article | CC BY-SA
+ressource: Wikipedia, Snow line | https://en.wikipedia.org/wiki/Snow_line | anglais | article | CC BY-SA

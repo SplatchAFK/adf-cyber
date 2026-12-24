@@ -1,0 +1,9 @@
+id: menaces-ouvertes
+genre: cursus
+nom: Suivre les menaces
+description: Qui attaque, comment, et avec quelles traces.
+version: 0.1.0
+base: 0.1.0
+groupe: bases | Les bases
+groupe: outils | Les outils
+groupe: suivre | Rester au courant

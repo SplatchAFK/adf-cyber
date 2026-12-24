@@ -1,0 +1,11 @@
+titre: Partager sans fuite
+genre: liens
+
+ressource: Exposing the Invisible, le kit, L'investigation c’est de la Collaboration: Comment faire pour que ça fonctionne | https://kit.exposingtheinvisible.org/fr/collaboration.html | français | cours | CC BY-SA
+ressource: Security in a Box, Utilisez les applications de messagerie de façon plus sécurisée | https://securityinabox.org/fr/communication/secure-chat | français | cours | CC BY-SA
+ressource: Privacy Guides, Partage et synchronisation de fichiers | https://www.privacyguides.org/fr/file-sharing/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Documents Collaboratifs | https://www.privacyguides.org/fr/document-collaboration/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Communiquer avec les autres | https://ssd.eff.org/fr/module/communiquer-avec-autrui | français | cours | CC BY
+ressource: Wikipédia, Chiffrement de bout en bout | https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout | français | article | CC BY-SA
+ressource: Wikipedia, Traffic Light Protocol | https://en.wikipedia.org/wiki/Traffic_Light_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Need to know | https://en.wikipedia.org/wiki/Need_to_know | anglais | article | CC BY-SA

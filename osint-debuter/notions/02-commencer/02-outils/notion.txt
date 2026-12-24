@@ -1,0 +1,11 @@
+titre: Choisir ses outils
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/data-acquisition.html | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA
+ressource: OSINT stuff, une grande collection d'outils | https://github.com/cipher387/osint_stuff_tool_collection | anglais | outil | GPL
+ressource: SpiderFoot, automatiser la collecte | https://github.com/smicallef/spiderfoot | anglais | outil | MIT
+ressource: Awesome Web Archiving, les outils d'archivage | https://github.com/iipc/awesome-web-archiving | anglais | outil | CC0
+ressource: ExifTool, lire toutes les métadonnées | https://github.com/exiftool/exiftool | anglais | outil | GPL
+ressource: Sherlock, chercher un pseudo sur des centaines de sites | https://github.com/sherlock-project/sherlock | anglais | outil | MIT

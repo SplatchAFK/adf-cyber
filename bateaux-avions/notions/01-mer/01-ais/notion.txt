@@ -1,0 +1,10 @@
+titre: Ce que dit un bateau
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Ocean Datasets for Investigations | https://kit.exposingtheinvisible.org/en/ocean-data.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Système d'identification automatique | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'identification_automatique | français | article | CC BY-SA
+ressource: Wikipédia, Radio maritime | https://fr.wikipedia.org/wiki/Radio_maritime | français | article | CC BY-SA
+ressource: Wikipedia, Automatic identification system | https://en.wikipedia.org/wiki/Automatic_identification_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Marine VHF radio | https://en.wikipedia.org/wiki/Marine_VHF_radio | anglais | article | CC BY-SA
+ressource: Wikipedia, Vessel traffic service | https://en.wikipedia.org/wiki/Vessel_traffic_service | anglais | article | CC BY-SA
+ressource: AIS-catcher, écouter les bateaux | https://github.com/jvde-github/AIS-catcher | anglais | outil | GPL

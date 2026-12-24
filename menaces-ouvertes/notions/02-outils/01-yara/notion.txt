@@ -1,0 +1,10 @@
+titre: Décrire un fichier avec YARA
+genre: liens
+
+ressource: Documentation de YARA, Getting started | https://yara.readthedocs.io/en/stable/gettingstarted.html | anglais | cours | BSD
+ressource: Documentation de YARA, Writing YARA rules | https://yara.readthedocs.io/en/stable/writingrules.html | anglais | cours | BSD
+ressource: Documentation de YARA, Using YARA from Python | https://yara.readthedocs.io/en/stable/yarapython.html | anglais | cours | BSD
+ressource: Wikipedia, YARA | https://en.wikipedia.org/wiki/YARA | anglais | article | CC BY-SA
+ressource: Wikipedia, Antivirus software | https://en.wikipedia.org/wiki/Antivirus_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Malware analysis | https://en.wikipedia.org/wiki/Malware_analysis | anglais | article | CC BY-SA
+ressource: YARA, décrire un fichier malveillant | https://github.com/VirusTotal/yara | anglais | outil | BSD

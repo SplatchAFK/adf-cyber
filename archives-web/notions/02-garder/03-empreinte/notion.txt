@@ -1,0 +1,11 @@
+titre: Prouver que rien n'a changé
+genre: liens
+
+ressource: Security in a Box, Protégez vos informations sensibles | https://securityinabox.org/fr/files/secure-file-storage | français | cours | CC BY-SA
+ressource: tldr, sha256sum | https://github.com/tldr-pages/tldr/blob/main/pages/common/sha256sum.md | anglais | exemples | CC BY
+ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
+ressource: Wikipédia, Preuve numérique | https://fr.wikipedia.org/wiki/Preuve_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Cryptographic hash function | https://en.wikipedia.org/wiki/Cryptographic_hash_function | anglais | article | CC BY-SA
+ressource: Wikipedia, SHA-2 | https://en.wikipedia.org/wiki/SHA-2 | anglais | article | CC BY-SA
+ressource: Wikipedia, Chain of custody | https://en.wikipedia.org/wiki/Chain_of_custody | anglais | article | CC BY-SA
+ressource: Wikipedia, File verification | https://en.wikipedia.org/wiki/File_verification | anglais | article | CC BY-SA

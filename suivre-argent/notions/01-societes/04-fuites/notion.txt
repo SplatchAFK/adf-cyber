@@ -1,0 +1,11 @@
+titre: Les grandes fuites
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, Panama Papers | https://fr.wikipedia.org/wiki/Panama_Papers | français | article | CC BY-SA
+ressource: Wikipédia, Paradise Papers | https://fr.wikipedia.org/wiki/Paradise_Papers | français | article | CC BY-SA
+ressource: Wikipédia, Pandora Papers | https://fr.wikipedia.org/wiki/Pandora_Papers | français | article | CC BY-SA
+ressource: Wikipedia, Pandora Papers | https://en.wikipedia.org/wiki/Pandora_Papers | anglais | article | CC BY-SA
+ressource: Wikipedia, International Consortium of Investigative Journalists | https://en.wikipedia.org/wiki/International_Consortium_of_Investigative_Journalists | anglais | article | CC BY-SA
+ressource: Wikipedia, Offshore Leaks | https://en.wikipedia.org/wiki/Offshore_Leaks | anglais | article | CC BY-SA
+ressource: Aleph, fouiller des milliers de documents | https://github.com/alephdata/aleph | anglais | outil | MIT

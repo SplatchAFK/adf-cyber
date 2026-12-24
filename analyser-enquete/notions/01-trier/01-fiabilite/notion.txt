@@ -1,0 +1,11 @@
+titre: Noter une source
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Comment Gérer Vos Sources | https://kit.exposingtheinvisible.org/fr/manage-sources.html | français | cours | CC BY-SA
+ressource: Livre de MISP, Taxonomies | https://www.circl.lu/doc/misp/taxonomy/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Méthodologie historique | https://fr.wikipedia.org/wiki/M%C3%A9thodologie_historique | français | article | CC BY-SA
+ressource: Wikipedia, Admiralty code | https://en.wikipedia.org/wiki/Admiralty_code | anglais | article | CC BY-SA
+ressource: Wikipedia, Intelligence source and information reliability | https://en.wikipedia.org/wiki/Intelligence_source_and_information_reliability | anglais | article | CC BY-SA
+ressource: Wikipedia, Source criticism | https://en.wikipedia.org/wiki/Source_criticism | anglais | article | CC BY-SA
+ressource: Wikipedia, Reliability of Wikipedia | https://en.wikipedia.org/wiki/Reliability_of_Wikipedia | anglais | article | CC BY-SA

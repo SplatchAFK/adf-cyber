@@ -1,0 +1,10 @@
+titre: Des informations en plus
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Pourquoi les métadonnées de communication sont importantes | https://ssd.eff.org/fr/module/voici-pourquoi-les-m%C3%A9tadonn%C3%A9es-sont-importantes | français | cours | CC BY
+ressource: Privacy Guides, Caviardage de données et de métadonnées | https://www.privacyguides.org/fr/data-redaction/ | français | cours | CC BY-SA
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Wikipédia, Métadonnée | https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Dublin Core | https://fr.wikipedia.org/wiki/Dublin_Core | français | article | CC BY-SA
+ressource: Wikipedia, Metadata | https://en.wikipedia.org/wiki/Metadata | anglais | article | CC BY-SA
+ressource: Wikipedia, Dublin Core | https://en.wikipedia.org/wiki/Dublin_Core | anglais | article | CC BY-SA

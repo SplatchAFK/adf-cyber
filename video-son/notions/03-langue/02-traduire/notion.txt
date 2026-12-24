@@ -1,0 +1,11 @@
+titre: Traduire sans trahir
+genre: liens
+
+ressource: Cours de Hugging Face, Traduction | https://huggingface.co/learn/llm-course/fr/chapter7/4 | français | cours | Apache 2.0
+ressource: Privacy Guides, Outils linguistiques | https://www.privacyguides.org/fr/language-tools/ | français | cours | CC BY-SA
+ressource: Programming Historian, Transliterating non-ASCII characters with Python | https://programminghistorian.org/en/lessons/transliterating | anglais | cours | CC BY
+ressource: Wikipédia, Traduction automatique | https://fr.wikipedia.org/wiki/Traduction_automatique | français | article | CC BY-SA
+ressource: Wikipédia, Faux-ami | https://fr.wikipedia.org/wiki/Faux-ami | français | article | CC BY-SA
+ressource: Wikipedia, Machine translation | https://en.wikipedia.org/wiki/Machine_translation | anglais | article | CC BY-SA
+ressource: Wikipedia, Transliteration | https://en.wikipedia.org/wiki/Transliteration | anglais | article | CC BY-SA
+ressource: Argos Translate, traduire sans envoyer le texte | https://github.com/argosopentech/argos-translate | anglais | outil | MIT

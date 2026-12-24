@@ -1,0 +1,11 @@
+titre: À qui est cette adresse ?
+genre: liens
+
+ressource: Security in a Box, Comment fonctionne internet et comment il peut être censuré | https://securityinabox.org/fr/internet-connection/how-the-internet-works | français | cours | CC BY-SA
+ressource: tldr, whois | https://github.com/tldr-pages/tldr/blob/main/pages/common/whois.md | anglais | exemples | CC BY
+ressource: Wikipédia, Autonomous System | https://fr.wikipedia.org/wiki/Autonomous_System | français | article | CC BY-SA
+ressource: Wikipédia, Registre Internet régional | https://fr.wikipedia.org/wiki/Registre_Internet_r%C3%A9gional | français | article | CC BY-SA
+ressource: Wikipédia, Whois | https://fr.wikipedia.org/wiki/Whois | français | article | CC BY-SA
+ressource: Wikipedia, Autonomous system (Internet) | https://en.wikipedia.org/wiki/Autonomous_system_(Internet) | anglais | article | CC BY-SA
+ressource: Wikipedia, Regional internet registry | https://en.wikipedia.org/wiki/Regional_internet_registry | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet geolocation | https://en.wikipedia.org/wiki/Internet_geolocation | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Les images difficiles
+genre: liens
+
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Wikipédia, Trouble de stress post-traumatique | https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique | français | article | CC BY-SA
+ressource: Wikipédia, Résilience (psychologie) | https://fr.wikipedia.org/wiki/R%C3%A9silience_(psychologie) | français | article | CC BY-SA
+ressource: Wikipedia, Vicarious traumatization | https://en.wikipedia.org/wiki/Vicarious_traumatization | anglais | article | CC BY-SA
+ressource: Wikipedia, Compassion fatigue | https://en.wikipedia.org/wiki/Compassion_fatigue | anglais | article | CC BY-SA
+ressource: Wikipedia, Secondary trauma | https://en.wikipedia.org/wiki/Secondary_trauma | anglais | article | CC BY-SA
+ressource: Wikipedia, Psychological resilience | https://en.wikipedia.org/wiki/Psychological_resilience | anglais | article | CC BY-SA

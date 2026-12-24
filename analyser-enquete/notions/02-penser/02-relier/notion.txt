@@ -1,0 +1,11 @@
+titre: Relier personnes, lieux et faits
+genre: liens
+
+ressource: Programming Historian, Analyse de réseau avec Python | https://programminghistorian.org/fr/lecons/analyse-reseau-python | français | cours | CC BY
+ressource: Programming Historian, From Hermeneutics to Data to Networks: Data Extraction and Network Visualization of Historical Sources | https://programminghistorian.org/en/lessons/creating-network-diagrams-from-historical-sources | anglais | cours | CC BY
+ressource: Wikipédia, Théorie des graphes | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes | français | article | CC BY-SA
+ressource: Wikipedia, Link analysis | https://en.wikipedia.org/wiki/Link_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Social network analysis | https://en.wikipedia.org/wiki/Social_network_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Knowledge graph | https://en.wikipedia.org/wiki/Knowledge_graph | anglais | article | CC BY-SA
+ressource: Gephi, dessiner un réseau | https://github.com/gephi/gephi | anglais | outil | GPL
+ressource: FollowTheMoney, décrire qui possède quoi | https://github.com/opensanctions/followthemoney | anglais | outil | MIT

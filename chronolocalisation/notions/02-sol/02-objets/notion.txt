@@ -1,0 +1,11 @@
+titre: Affiches, voitures et chantiers
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Signes, Symboles et Autres Indices Visuels | https://kit.exposingtheinvisible.org/fr/signs-symbols.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: Wikipédia, Plaque d'immatriculation | https://fr.wikipedia.org/wiki/Plaque_d'immatriculation | français | article | CC BY-SA
+ressource: Wikipedia, Google Street View | https://en.wikipedia.org/wiki/Google_Street_View | anglais | article | CC BY-SA
+ressource: Wikipedia, Vehicle registration plate | https://en.wikipedia.org/wiki/Vehicle_registration_plate | anglais | article | CC BY-SA
+ressource: Wikipedia, Model year | https://en.wikipedia.org/wiki/Model_year | anglais | article | CC BY-SA
+ressource: Wikipedia, Mapillary | https://en.wikipedia.org/wiki/Mapillary | anglais | article | CC BY-SA
+ressource: OpenStreetMap search, chercher un lieu par ses objets | https://github.com/bellingcat/osm-search | anglais | outil | MIT

@@ -1,0 +1,11 @@
+titre: Comparer plusieurs hypothèses
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipédia, Réfutabilité | https://fr.wikipedia.org/wiki/R%C3%A9futabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Rasoir d'Ockham | https://fr.wikipedia.org/wiki/Rasoir_d'Ockham | français | article | CC BY-SA
+ressource: Wikipedia, Analysis of competing hypotheses | https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses | anglais | article | CC BY-SA
+ressource: Wikipedia, Confirmation bias | https://en.wikipedia.org/wiki/Confirmation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Falsifiability | https://en.wikipedia.org/wiki/Falsifiability | anglais | article | CC BY-SA
+ressource: Wikipedia, Occam's razor | https://en.wikipedia.org/wiki/Occam's_razor | anglais | article | CC BY-SA

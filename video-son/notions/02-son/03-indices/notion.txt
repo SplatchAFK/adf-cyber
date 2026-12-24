@@ -1,0 +1,11 @@
+titre: Ce qu'on entend derrière
+genre: liens
+
+ressource: Manuel d'Audacity, Spectrogram View | https://manual.audacityteam.org/man/spectrogram_view.html | anglais | cours | CC BY
+ressource: Wikipédia, Effet Doppler | https://fr.wikipedia.org/wiki/Effet_Doppler | français | article | CC BY-SA
+ressource: Wikipédia, Paysage sonore | https://fr.wikipedia.org/wiki/Paysage_sonore | français | article | CC BY-SA
+ressource: Wikipedia, Electrical network frequency analysis | https://en.wikipedia.org/wiki/Electrical_network_frequency_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio forensics | https://en.wikipedia.org/wiki/Audio_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Acoustic location | https://en.wikipedia.org/wiki/Acoustic_location | anglais | article | CC BY-SA
+ressource: Wikipedia, Soundscape | https://en.wikipedia.org/wiki/Soundscape | anglais | article | CC BY-SA
+ressource: Wikipedia, Acoustic fingerprint | https://en.wikipedia.org/wiki/Acoustic_fingerprint | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Les dates d'un fichier
+genre: liens
+
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: tldr, stat | https://github.com/tldr-pages/tldr/blob/main/pages/common/stat.md | anglais | exemples | CC BY
+ressource: tldr, touch | https://github.com/tldr-pages/tldr/blob/main/pages/common/touch.md | anglais | exemples | CC BY
+ressource: Wikipédia, ISO 8601 | https://fr.wikipedia.org/wiki/ISO_8601 | français | article | CC BY-SA
+ressource: Wikipédia, Heure Unix | https://fr.wikipedia.org/wiki/Heure_Unix | français | article | CC BY-SA
+ressource: Wikipedia, MAC times | https://en.wikipedia.org/wiki/MAC_times | anglais | article | CC BY-SA
+ressource: Wikipedia, ISO 8601 | https://en.wikipedia.org/wiki/ISO_8601 | anglais | article | CC BY-SA
+ressource: Wikipedia, System time | https://en.wikipedia.org/wiki/System_time | anglais | article | CC BY-SA

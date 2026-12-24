@@ -1,0 +1,11 @@
+titre: Les listes de sanctions
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, Sanction économique | https://fr.wikipedia.org/wiki/Sanction_%C3%A9conomique | français | article | CC BY-SA
+ressource: Wikipédia, Personne politiquement exposée | https://fr.wikipedia.org/wiki/Personne_politiquement_expos%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Economic sanctions | https://en.wikipedia.org/wiki/Economic_sanctions | anglais | article | CC BY-SA
+ressource: Wikipedia, Office of Foreign Assets Control | https://en.wikipedia.org/wiki/Office_of_Foreign_Assets_Control | anglais | article | CC BY-SA
+ressource: Wikipedia, Politically exposed person | https://en.wikipedia.org/wiki/Politically_exposed_person | anglais | article | CC BY-SA
+ressource: OpenSanctions, le code des listes de sanctions | https://github.com/opensanctions/opensanctions | anglais | outil | MIT
+ressource: FollowTheMoney, décrire qui possède quoi | https://github.com/opensanctions/followthemoney | anglais | outil | MIT

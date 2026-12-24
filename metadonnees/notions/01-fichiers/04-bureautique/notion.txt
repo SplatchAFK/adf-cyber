@@ -1,0 +1,11 @@
+titre: Dans un document de bureau
+genre: liens
+
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: tldr, unzip | https://github.com/tldr-pages/tldr/blob/main/pages/common/unzip.md | anglais | exemples | CC BY
+ressource: Wikipédia, Office Open XML | https://fr.wikipedia.org/wiki/Office_Open_XML | français | article | CC BY-SA
+ressource: Wikipédia, OpenDocument | https://fr.wikipedia.org/wiki/OpenDocument | français | article | CC BY-SA
+ressource: Wikipedia, Office Open XML | https://en.wikipedia.org/wiki/Office_Open_XML | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenDocument | https://en.wikipedia.org/wiki/OpenDocument | anglais | article | CC BY-SA
+ressource: Wikipedia, Macro virus | https://en.wikipedia.org/wiki/Macro_virus | anglais | article | CC BY-SA
+ressource: Oletools, regarder dans un document Office | https://github.com/decalage2/oletools | anglais | outil | BSD

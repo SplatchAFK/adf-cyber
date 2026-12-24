@@ -1,0 +1,9 @@
+id: chronolocalisation
+genre: cursus
+nom: Dater une scène
+description: Une ombre, une lune ou une affiche donnent l'heure.
+version: 0.1.0
+base: 0.1.0
+groupe: ciel | Le ciel
+groupe: sol | Le sol
+groupe: assembler | Assembler

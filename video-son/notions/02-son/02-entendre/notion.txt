@@ -1,0 +1,9 @@
+titre: Mieux entendre
+genre: liens
+
+ressource: Manuel d'Audacity, Noise Reduction | https://manual.audacityteam.org/man/noise_reduction.html | anglais | cours | CC BY
+ressource: Programming Historian, Editing Audio with Audacity | https://programminghistorian.org/en/lessons/editing-audio-with-audacity | anglais | cours | CC BY
+ressource: Manuel d'Audacity, Amplify | https://manual.audacityteam.org/man/amplify.html | anglais | cours | CC BY
+ressource: Wikipedia, Noise reduction | https://en.wikipedia.org/wiki/Noise_reduction | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio forensics | https://en.wikipedia.org/wiki/Audio_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio equalization | https://en.wikipedia.org/wiki/Audio_equalization | anglais | article | CC BY-SA

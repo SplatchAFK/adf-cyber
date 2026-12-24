@@ -1,0 +1,10 @@
+titre: Les sociétés écrans
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, Société écran | https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipédia, Paradis fiscal | https://fr.wikipedia.org/wiki/Paradis_fiscal | français | article | CC BY-SA
+ressource: Wikipedia, Shell corporation | https://en.wikipedia.org/wiki/Shell_corporation | anglais | article | CC BY-SA
+ressource: Wikipedia, Tax haven | https://en.wikipedia.org/wiki/Tax_haven | anglais | article | CC BY-SA
+ressource: Wikipedia, Beneficial ownership | https://en.wikipedia.org/wiki/Beneficial_ownership | anglais | article | CC BY-SA
+ressource: FollowTheMoney, décrire qui possède quoi | https://github.com/opensanctions/followthemoney | anglais | outil | MIT

@@ -1,0 +1,11 @@
+titre: Forums et canaux publics
+genre: liens
+
+ressource: Security in a Box, Utilisez les applications de messagerie de façon plus sécurisée | https://securityinabox.org/fr/communication/secure-chat | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Crowdsourcing Evidence for Investigations | https://kit.exposingtheinvisible.org/en/crowdsourcing.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Telegram (application) | https://fr.wikipedia.org/wiki/Telegram_(application) | français | article | CC BY-SA
+ressource: Wikipédia, Forum (espace virtuel) | https://fr.wikipedia.org/wiki/Forum_(espace_virtuel) | français | article | CC BY-SA
+ressource: Wikipedia, Telegram (software) | https://en.wikipedia.org/wiki/Telegram_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet forum | https://en.wikipedia.org/wiki/Internet_forum | anglais | article | CC BY-SA
+ressource: Wikipedia, Discord | https://en.wikipedia.org/wiki/Discord | anglais | article | CC BY-SA
+ressource: Wikipedia, Imageboard | https://en.wikipedia.org/wiki/Imageboard | anglais | article | CC BY-SA

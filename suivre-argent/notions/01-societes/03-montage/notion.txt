@@ -1,0 +1,11 @@
+titre: Reconnaître un montage
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Investiguer des Chaînes d'Approvisionnement | https://kit.exposingtheinvisible.org/fr/supply-chain.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, Blanchiment d'argent | https://fr.wikipedia.org/wiki/Blanchiment_d'argent | français | article | CC BY-SA
+ressource: Wikipédia, Tracfin | https://fr.wikipedia.org/wiki/Tracfin | français | article | CC BY-SA
+ressource: Wikipédia, Groupe d'action financière | https://fr.wikipedia.org/wiki/Groupe_d'action_financi%C3%A8re | français | article | CC BY-SA
+ressource: Wikipedia, Money laundering | https://en.wikipedia.org/wiki/Money_laundering | anglais | article | CC BY-SA
+ressource: Wikipedia, Structuring | https://en.wikipedia.org/wiki/Structuring | anglais | article | CC BY-SA
+ressource: Wikipedia, Layering (finance) | https://en.wikipedia.org/wiki/Layering_(finance) | anglais | article | CC BY-SA

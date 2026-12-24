@@ -1,0 +1,11 @@
+titre: Garder l'originale
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: tldr, yt dlp | https://github.com/tldr-pages/tldr/blob/main/pages/common/yt-dlp.md | anglais | exemples | CC BY
+ressource: tldr, ffprobe | https://github.com/tldr-pages/tldr/blob/main/pages/common/ffprobe.md | anglais | exemples | CC BY
+ressource: Wikipédia, Compression vidéo | https://fr.wikipedia.org/wiki/Compression_vid%C3%A9o | français | article | CC BY-SA
+ressource: Wikipedia, Video file format | https://en.wikipedia.org/wiki/Video_file_format | anglais | article | CC BY-SA
+ressource: Wikipedia, Data compression | https://en.wikipedia.org/wiki/Data_compression | anglais | article | CC BY-SA
+ressource: Yt-dlp, garder une copie d'une vidéo | https://github.com/yt-dlp/yt-dlp | anglais | outil | domaine public
+ressource: Auto Archiver, sauver des publications en série | https://github.com/bellingcat/auto-archiver | anglais | outil | MIT

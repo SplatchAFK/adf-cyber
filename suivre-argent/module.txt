@@ -1,0 +1,8 @@
+id: suivre-argent
+genre: cursus
+nom: Suivre l'argent
+description: Sociétés écrans, sanctions et cryptomonnaies.
+version: 0.1.0
+base: 0.1.0
+groupe: societes | Les sociétés
+groupe: crypto | Les cryptomonnaies

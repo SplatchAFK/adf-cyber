@@ -1,0 +1,11 @@
+titre: L'ombre donne l'heure
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Horizontal sundial calculations | https://rosettacode.org/wiki/Horizontal_sundial_calculations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Cadran solaire | https://fr.wikipedia.org/wiki/Cadran_solaire | français | article | CC BY-SA
+ressource: Wikipédia, Azimut | https://fr.wikipedia.org/wiki/Azimut | français | article | CC BY-SA
+ressource: Wikipedia, Position of the Sun | https://en.wikipedia.org/wiki/Position_of_the_Sun | anglais | article | CC BY-SA
+ressource: Wikipedia, Sundial | https://en.wikipedia.org/wiki/Sundial | anglais | article | CC BY-SA
+ressource: SunCalc, la position du soleil | https://github.com/mourner/suncalc | anglais | outil | BSD
+ressource: ShadowFinder, où une ombre est-elle possible | https://github.com/bellingcat/ShadowFinder | anglais | outil | MIT

@@ -1,0 +1,9 @@
+titre: Trouver les sous-domaines
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, Subdomain | https://en.wikipedia.org/wiki/Subdomain | anglais | article | CC BY-SA
+ressource: Wikipedia, Certificate Transparency | https://en.wikipedia.org/wiki/Certificate_Transparency | anglais | article | CC BY-SA
+ressource: OWASP, guide de test, Enumerate Applications on Webserver | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/04-Enumerate_Applications_on_Webserver | anglais | référence | CC BY-SA
+ressource: Subfinder, trouver les sous-domaines | https://github.com/projectdiscovery/subfinder | anglais | outil | MIT
+ressource: Amass, cartographier un domaine | https://github.com/owasp-amass/amass | anglais | outil | Apache 2.0

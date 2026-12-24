@@ -1,0 +1,11 @@
+titre: Repérer une vidéo truquée
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipedia, Deepfake | https://en.wikipedia.org/wiki/Deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio deepfake | https://en.wikipedia.org/wiki/Audio_deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Video manipulation | https://en.wikipedia.org/wiki/Video_manipulation | anglais | article | CC BY-SA
+ressource: Wikipedia, Content Authenticity Initiative | https://en.wikipedia.org/wiki/Content_Authenticity_Initiative | anglais | article | CC BY-SA
+ressource: Wikipedia, Lip sync | https://en.wikipedia.org/wiki/Lip_sync | anglais | article | CC BY-SA
+ressource: Sherloq, examiner une photo | https://github.com/GuidoBartoli/sherloq | anglais | outil | GPL

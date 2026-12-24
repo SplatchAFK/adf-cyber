@@ -1,0 +1,10 @@
+titre: Regrouper des adresses
+genre: liens
+
+ressource: Bitcoin.org, Protéger votre confidentialité | https://bitcoin.org/fr/proteger-votre-vie-privee | français | cours | MIT
+ressource: Privacy Guides, Crypto-monnaie | https://www.privacyguides.org/fr/cryptocurrency/ | français | cours | CC BY-SA
+ressource: Wikipedia, Blockchain analysis | https://en.wikipedia.org/wiki/Blockchain_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Cryptocurrency tumbler | https://en.wikipedia.org/wiki/Cryptocurrency_tumbler | anglais | article | CC BY-SA
+ressource: Wikipedia, Cryptocurrency and crime | https://en.wikipedia.org/wiki/Cryptocurrency_and_crime | anglais | article | CC BY-SA
+ressource: Wikipedia, Fungibility | https://en.wikipedia.org/wiki/Fungibility | anglais | article | CC BY-SA
+ressource: GraphSense, analyser des transactions | https://github.com/graphsense/graphsense-lib | anglais | outil | MIT

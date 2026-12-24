@@ -1,0 +1,10 @@
+titre: S'entraîner et rencontrer du monde
+genre: liens
+
+ressource: Exposing the Invisible, le kit, L'investigation c’est de la Collaboration: Comment faire pour que ça fonctionne | https://kit.exposingtheinvisible.org/fr/collaboration.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Crowdsourcing Evidence for Investigations | https://kit.exposingtheinvisible.org/en/crowdsourcing.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Bellingcat | https://fr.wikipedia.org/wiki/Bellingcat | français | article | CC BY-SA
+ressource: Wikipedia, Bellingcat | https://en.wikipedia.org/wiki/Bellingcat | anglais | article | CC BY-SA
+ressource: Wikipedia, Capture the flag (cybersecurity) | https://en.wikipedia.org/wiki/Capture_the_flag_(cybersecurity) | anglais | article | CC BY-SA
+ressource: Wikipedia, GeoGuessr | https://en.wikipedia.org/wiki/GeoGuessr | anglais | article | CC BY-SA
+ressource: Awesome OSINT | https://github.com/jivoi/awesome-osint | anglais | outil | CC BY-SA

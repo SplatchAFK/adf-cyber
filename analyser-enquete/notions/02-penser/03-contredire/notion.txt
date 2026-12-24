@@ -1,0 +1,11 @@
+titre: Se faire contredire
+genre: liens
+
+ressource: Exposing the Invisible, le kit, L'investigation c’est de la Collaboration: Comment faire pour que ça fonctionne | https://kit.exposingtheinvisible.org/fr/collaboration.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Wikipédia, Avocat du diable | https://fr.wikipedia.org/wiki/Avocat_du_diable | français | article | CC BY-SA
+ressource: Wikipédia, Pensée de groupe | https://fr.wikipedia.org/wiki/Pens%C3%A9e_de_groupe | français | article | CC BY-SA
+ressource: Wikipedia, Red team | https://en.wikipedia.org/wiki/Red_team | anglais | article | CC BY-SA
+ressource: Wikipedia, Devil's advocate | https://en.wikipedia.org/wiki/Devil's_advocate | anglais | article | CC BY-SA
+ressource: Wikipedia, Groupthink | https://en.wikipedia.org/wiki/Groupthink | anglais | article | CC BY-SA
+ressource: Wikipedia, Pre-mortem | https://en.wikipedia.org/wiki/Pre-mortem | anglais | article | CC BY-SA

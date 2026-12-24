@@ -1,0 +1,11 @@
+titre: De qui te protéger ?
+genre: liens
+
+ressource: Privacy Guides, Modélisation des menaces | https://www.privacyguides.org/fr/basics/threat-modeling/ | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Privacy Guides, Menaces courantes | https://www.privacyguides.org/fr/basics/common-threats/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Wikipédia, Modèle de menace | https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_menace | français | article | CC BY-SA
+ressource: Wikipedia, Operational security | https://en.wikipedia.org/wiki/Operational_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Threat model | https://en.wikipedia.org/wiki/Threat_model | anglais | article | CC BY-SA
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

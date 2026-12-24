@@ -1,0 +1,9 @@
+titre: Les mots de la certitude
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Probabilité | https://fr.wikipedia.org/wiki/Probabilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Words of estimative probability | https://en.wikipedia.org/wiki/Words_of_estimative_probability | anglais | article | CC BY-SA
+ressource: Wikipedia, Analytic confidence | https://en.wikipedia.org/wiki/Analytic_confidence | anglais | article | CC BY-SA
+ressource: Wikipedia, Probability interpretations | https://en.wikipedia.org/wiki/Probability_interpretations | anglais | article | CC BY-SA
+ressource: Wikipedia, Uncertainty | https://en.wikipedia.org/wiki/Uncertainty | anglais | article | CC BY-SA

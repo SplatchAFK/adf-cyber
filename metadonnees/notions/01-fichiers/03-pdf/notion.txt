@@ -1,0 +1,10 @@
+titre: Dans un PDF
+genre: liens
+
+ressource: Programming Historian, Working with batches of PDF files | https://programminghistorian.org/en/lessons/working-with-batches-of-pdf-files | anglais | cours | CC BY
+ressource: tldr, pdfinfo | https://github.com/tldr-pages/tldr/blob/main/pages/common/pdfinfo.md | anglais | exemples | CC BY
+ressource: Wikipédia, Portable Document Format | https://fr.wikipedia.org/wiki/Portable_Document_Format | français | article | CC BY-SA
+ressource: Wikipedia, PDF | https://en.wikipedia.org/wiki/PDF | anglais | article | CC BY-SA
+ressource: Wikipedia, Redaction | https://en.wikipedia.org/wiki/Redaction | anglais | article | CC BY-SA
+ressource: Pypdf, lire un PDF en Python | https://github.com/py-pdf/pypdf | anglais | outil | BSD
+ressource: Pdfminer.six, sortir le texte d'un PDF | https://github.com/pdfminer/pdfminer.six | anglais | outil | MIT

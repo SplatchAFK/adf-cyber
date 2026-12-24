@@ -1,0 +1,11 @@
+titre: Te chercher toi-même
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : gérer votre empreinte numérique | https://ssd.eff.org/fr/module/guide-pratique-gerer-votre-empreinte-numerique | français | cours | CC BY
+ressource: Privacy Guides, Services de suppression de données | https://www.privacyguides.org/fr/data-broker-removals/ | français | cours | CC BY-SA
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, La sécurité sur les réseaux sociaux | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/reseaux-sociaux | français | cours | Licence Ouverte
+ressource: Wikipédia, Identité numérique | https://fr.wikipedia.org/wiki/Identit%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Digital footprint | https://en.wikipedia.org/wiki/Digital_footprint | anglais | article | CC BY-SA
+ressource: Wikipedia, Data broker | https://en.wikipedia.org/wiki/Data_broker | anglais | article | CC BY-SA
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

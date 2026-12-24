@@ -1,0 +1,11 @@
+titre: Faire sa veille
+genre: liens
+
+ressource: Privacy Guides, Agrégateurs d'actualités | https://www.privacyguides.org/fr/news-aggregators/ | français | cours | CC BY-SA
+ressource: Wikipédia, Veille technologique | https://fr.wikipedia.org/wiki/Veille_technologique | français | article | CC BY-SA
+ressource: Wikipédia, RSS | https://fr.wikipedia.org/wiki/RSS | français | article | CC BY-SA
+ressource: Wikipédia, Common Vulnerabilities and Exposures | https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | français | article | CC BY-SA
+ressource: Wikipedia, RSS | https://en.wikipedia.org/wiki/RSS | anglais | article | CC BY-SA
+ressource: Wikipedia, Common Vulnerabilities and Exposures | https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures | anglais | article | CC BY-SA
+ressource: Wikipedia, Vulnerability database | https://en.wikipedia.org/wiki/Vulnerability_database | anglais | article | CC BY-SA
+ressource: Awesome Threat Intelligence, sources et outils | https://github.com/hslatman/awesome-threat-intelligence | anglais | outil | Apache 2.0

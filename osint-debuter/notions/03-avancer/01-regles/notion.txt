@@ -1,0 +1,10 @@
+titre: Les règles avant de chercher
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/vulnerable-sources.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Wikipédia, Divulgation de données personnelles | https://fr.wikipedia.org/wiki/Divulgation_de_donn%C3%A9es_personnelles | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Vie privée | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Loi Godfrain | https://fr.wikipedia.org/wiki/Loi_Godfrain | français | article | CC BY-SA
+ressource: Wikipedia, Doxing | https://en.wikipedia.org/wiki/Doxing | anglais | article | CC BY-SA

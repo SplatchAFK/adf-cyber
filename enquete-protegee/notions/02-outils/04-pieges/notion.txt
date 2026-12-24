@@ -1,0 +1,11 @@
+titre: Les liens qui te surveillent
+genre: liens
+
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Pixel espion | https://fr.wikipedia.org/wiki/Pixel_espion | français | article | CC BY-SA
+ressource: Wikipédia, Référent (informatique) | https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rent_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Web beacon | https://en.wikipedia.org/wiki/Web_beacon | anglais | article | CC BY-SA
+ressource: Wikipedia, HTTP referer | https://en.wikipedia.org/wiki/HTTP_referer | anglais | article | CC BY-SA
+ressource: Wikipedia, Canary trap | https://en.wikipedia.org/wiki/Canary_trap | anglais | article | CC BY-SA
+ressource: Wikipedia, Honeypot (computing) | https://en.wikipedia.org/wiki/Honeypot_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, URL redirection | https://en.wikipedia.org/wiki/URL_redirection | anglais | article | CC BY-SA

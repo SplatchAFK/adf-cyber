@@ -1,0 +1,11 @@
+titre: Découper en images
+genre: liens
+
+ressource: Programming Historian, Introduction to Audiovisual Transcoding, Editing, and Color Analysis with FFmpeg | https://programminghistorian.org/en/lessons/introduction-to-ffmpeg | anglais | cours | CC BY
+ressource: tldr, ffmpeg | https://github.com/tldr-pages/tldr/blob/main/pages/common/ffmpeg.md | anglais | exemples | CC BY
+ressource: Documentation d'OpenCV, Goal | https://docs.opencv.org/4.x/dd/d43/tutorial_py_video_display.html | anglais | exemples | Apache 2.0
+ressource: Wikipédia, FFmpeg | https://fr.wikipedia.org/wiki/FFmpeg | français | article | CC BY-SA
+ressource: Wikipédia, Images par seconde | https://fr.wikipedia.org/wiki/Images_par_seconde | français | article | CC BY-SA
+ressource: Wikipedia, Key frame | https://en.wikipedia.org/wiki/Key_frame | anglais | article | CC BY-SA
+ressource: Wikipedia, Video compression picture types | https://en.wikipedia.org/wiki/Video_compression_picture_types | anglais | article | CC BY-SA
+ressource: Wikipedia, Frame rate | https://en.wikipedia.org/wiki/Frame_rate | anglais | article | CC BY-SA

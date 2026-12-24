@@ -1,0 +1,10 @@
+titre: Ce que dit un numéro
+genre: liens
+
+ressource: Security in a Box, Protéger votre appareil Android | https://securityinabox.org/fr/phones-and-computers/android | français | cours | CC BY-SA
+ressource: Wikipédia, Numéro de téléphone | https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_t%C3%A9l%C3%A9phone | français | article | CC BY-SA
+ressource: Wikipédia, Liste des indicatifs téléphoniques internationaux | https://fr.wikipedia.org/wiki/Liste_des_indicatifs_t%C3%A9l%C3%A9phoniques_internationaux | français | article | CC BY-SA
+ressource: Wikipedia, Telephone numbering plan | https://en.wikipedia.org/wiki/Telephone_numbering_plan | anglais | article | CC BY-SA
+ressource: Wikipedia, E.164 | https://en.wikipedia.org/wiki/E.164 | anglais | article | CC BY-SA
+ressource: Wikipedia, Caller ID spoofing | https://en.wikipedia.org/wiki/Caller_ID_spoofing | anglais | article | CC BY-SA
+ressource: Wikipedia, Local number portability | https://en.wikipedia.org/wiki/Local_number_portability | anglais | article | CC BY-SA

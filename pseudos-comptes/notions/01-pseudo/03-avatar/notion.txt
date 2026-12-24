@@ -1,0 +1,11 @@
+titre: La photo de profil
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Gravatar | https://fr.wikipedia.org/wiki/Gravatar | français | article | CC BY-SA
+ressource: Wikipédia, Avatar (informatique) | https://fr.wikipedia.org/wiki/Avatar_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Système de reconnaissance faciale | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_reconnaissance_faciale | français | article | CC BY-SA
+ressource: Wikipedia, Image retrieval | https://en.wikipedia.org/wiki/Image_retrieval | anglais | article | CC BY-SA
+ressource: Wikipedia, Reverse image search | https://en.wikipedia.org/wiki/Reverse_image_search | anglais | article | CC BY-SA
+ressource: Wikipedia, Gravatar | https://en.wikipedia.org/wiki/Gravatar | anglais | article | CC BY-SA
+ressource: Wikipedia, Avatar (computing) | https://en.wikipedia.org/wiki/Avatar_(computing) | anglais | article | CC BY-SA

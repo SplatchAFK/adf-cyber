@@ -1,0 +1,11 @@
+titre: Les moteurs qui regardent tout
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Shodan (site web) | https://fr.wikipedia.org/wiki/Shodan_(site_web) | français | article | CC BY-SA
+ressource: Wikipédia, Balayage de ports | https://fr.wikipedia.org/wiki/Balayage_de_ports | français | article | CC BY-SA
+ressource: Wikipedia, Shodan (website) | https://en.wikipedia.org/wiki/Shodan_(website) | anglais | article | CC BY-SA
+ressource: Wikipedia, Port scanner | https://en.wikipedia.org/wiki/Port_scanner | anglais | article | CC BY-SA
+ressource: Wikipedia, Banner grabbing | https://en.wikipedia.org/wiki/Banner_grabbing | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet background noise | https://en.wikipedia.org/wiki/Internet_background_noise | anglais | article | CC BY-SA
+ressource: OWASP, guide de test, Fingerprint Web Server | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server | anglais | référence | CC BY-SA

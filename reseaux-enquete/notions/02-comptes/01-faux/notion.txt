@@ -1,0 +1,11 @@
+titre: Reconnaître un faux compte
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Faux-nez | https://fr.wikipedia.org/wiki/Faux-nez | français | article | CC BY-SA
+ressource: Wikipédia, Bot informatique | https://fr.wikipedia.org/wiki/Bot_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Usine à trolls | https://fr.wikipedia.org/wiki/Usine_%C3%A0_trolls | français | article | CC BY-SA
+ressource: Wikipedia, Sock puppet account | https://en.wikipedia.org/wiki/Sock_puppet_account | anglais | article | CC BY-SA
+ressource: Wikipedia, Social bot | https://en.wikipedia.org/wiki/Social_bot | anglais | article | CC BY-SA
+ressource: Wikipedia, Troll farm | https://en.wikipedia.org/wiki/Troll_farm | anglais | article | CC BY-SA
+ressource: Wikipedia, Bots on X | https://en.wikipedia.org/wiki/Bots_on_X | anglais | article | CC BY-SA

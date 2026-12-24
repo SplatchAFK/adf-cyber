@@ -1,0 +1,10 @@
+titre: Séparer enquête et vie privée
+genre: liens
+
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Privacy Guides, Alias de courrier électronique | https://www.privacyguides.org/fr/email-aliasing/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Création de compte | https://www.privacyguides.org/fr/basics/account-creation/ | français | cours | CC BY-SA
+ressource: Wikipédia, Faux-nez | https://fr.wikipedia.org/wiki/Faux-nez | français | article | CC BY-SA
+ressource: Wikipedia, Compartmentalization (information security) | https://en.wikipedia.org/wiki/Compartmentalization_(information_security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Sock puppet account | https://en.wikipedia.org/wiki/Sock_puppet_account | anglais | article | CC BY-SA
+ressource: Wikipedia, Pseudonym | https://en.wikipedia.org/wiki/Pseudonym | anglais | article | CC BY-SA

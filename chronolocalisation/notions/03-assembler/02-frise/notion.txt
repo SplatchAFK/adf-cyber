@@ -1,0 +1,10 @@
+titre: Construire une frise
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Markdown Guide, Extended Syntax | https://www.markdownguide.org/extended-syntax/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Frise chronologique | https://fr.wikipedia.org/wiki/Frise_chronologique | français | article | CC BY-SA
+ressource: Wikipédia, Chronologie | https://fr.wikipedia.org/wiki/Chronologie | français | article | CC BY-SA
+ressource: Wikipedia, Timeline | https://en.wikipedia.org/wiki/Timeline | anglais | article | CC BY-SA
+ressource: Wikipedia, Chronology | https://en.wikipedia.org/wiki/Chronology | anglais | article | CC BY-SA
+ressource: Wikipedia, Synchronoptic view | https://en.wikipedia.org/wiki/Synchronoptic_view | anglais | article | CC BY-SA

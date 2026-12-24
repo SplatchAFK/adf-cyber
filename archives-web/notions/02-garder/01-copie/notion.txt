@@ -1,0 +1,11 @@
+titre: Faire une copie fidèle
+genre: liens
+
+ressource: Programming Historian, Automated Downloading with Wget | https://programminghistorian.org/en/lessons/automated-downloading-with-wget | anglais | cours | CC BY
+ressource: Programming Historian, Applied Archival Downloading with Wget | https://programminghistorian.org/en/lessons/applied-archival-downloading-with-wget | anglais | cours | CC BY
+ressource: tldr, wget | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/wget.md | français | exemples | CC BY
+ressource: Wikipédia, GNU Wget | https://fr.wikipedia.org/wiki/GNU_Wget | français | article | CC BY-SA
+ressource: Wikipedia, WARC (file format) | https://en.wikipedia.org/wiki/WARC_(file_format) | anglais | article | CC BY-SA
+ressource: Wikipedia, Web archiving | https://en.wikipedia.org/wiki/Web_archiving | anglais | article | CC BY-SA
+ressource: ArchiveBox, garder ses propres archives du web | https://github.com/ArchiveBox/ArchiveBox | anglais | outil | MIT
+ressource: Awesome Web Archiving, les outils d'archivage | https://github.com/iipc/awesome-web-archiving | anglais | outil | CC0

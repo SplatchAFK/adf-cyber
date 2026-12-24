@@ -1,0 +1,10 @@
+titre: La lune et les étoiles
+genre: liens
+
+ressource: Wikibooks, Phases of the Moon | https://en.wikibooks.org/wiki/General_Astronomy/Phases_of_the_Moon | anglais | cours | CC BY-SA
+ressource: Wikipédia, Phase de la Lune | https://fr.wikipedia.org/wiki/Phase_de_la_Lune | français | article | CC BY-SA
+ressource: Wikipédia, Stellarium | https://fr.wikipedia.org/wiki/Stellarium | français | article | CC BY-SA
+ressource: Wikipedia, Lunar phase | https://en.wikipedia.org/wiki/Lunar_phase | anglais | article | CC BY-SA
+ressource: Wikipedia, Star chart | https://en.wikipedia.org/wiki/Star_chart | anglais | article | CC BY-SA
+ressource: Wikipedia, Diurnal motion | https://en.wikipedia.org/wiki/Diurnal_motion | anglais | article | CC BY-SA
+ressource: Stellarium, le ciel à une date donnée | https://github.com/Stellarium/stellarium | anglais | outil | GPL

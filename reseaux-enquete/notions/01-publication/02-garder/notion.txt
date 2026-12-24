@@ -1,0 +1,11 @@
+titre: La garder avant qu'elle disparaisse
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Wikipédia, Capture d'écran | https://fr.wikipedia.org/wiki/Capture_d'%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipédia, Internet Archive | https://fr.wikipedia.org/wiki/Internet_Archive | français | article | CC BY-SA
+ressource: Wikipedia, Screenshot | https://en.wikipedia.org/wiki/Screenshot | anglais | article | CC BY-SA
+ressource: Wikipedia, Link rot | https://en.wikipedia.org/wiki/Link_rot | anglais | article | CC BY-SA
+ressource: Auto Archiver, sauver des publications en série | https://github.com/bellingcat/auto-archiver | anglais | outil | MIT
+ressource: Shot-scraper, des captures d'écran datées | https://github.com/simonw/shot-scraper | anglais | outil | Apache 2.0
+ressource: ArchiveBox, garder ses propres archives du web | https://github.com/ArchiveBox/ArchiveBox | anglais | outil | MIT

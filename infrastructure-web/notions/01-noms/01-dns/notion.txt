@@ -1,0 +1,11 @@
+titre: Tout ce que dit le DNS
+genre: liens
+
+ressource: Privacy Guides, Introduction aux DNS | https://www.privacyguides.org/fr/advanced/dns-overview/ | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: Wikipédia, Domain Name System | https://fr.wikipedia.org/wiki/Domain_Name_System | français | article | CC BY-SA
+ressource: Wikipédia, Liste des enregistrements DNS | https://fr.wikipedia.org/wiki/Liste_des_enregistrements_DNS | français | article | CC BY-SA
+ressource: Wikipedia, List of DNS record types | https://en.wikipedia.org/wiki/List_of_DNS_record_types | anglais | article | CC BY-SA
+ressource: Wikipedia, Reverse DNS lookup | https://en.wikipedia.org/wiki/Reverse_DNS_lookup | anglais | article | CC BY-SA
+ressource: Dnsx, interroger beaucoup de noms | https://github.com/projectdiscovery/dnsx | anglais | outil | MIT

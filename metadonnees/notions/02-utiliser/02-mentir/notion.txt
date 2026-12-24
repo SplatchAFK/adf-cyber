@@ -1,0 +1,11 @@
+titre: Quand elles mentent
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: CTF Field Guide, Forensics | https://trailofbits.github.io/ctf/forensics/index.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Stéganographie | https://fr.wikipedia.org/wiki/St%C3%A9ganographie | français | article | CC BY-SA
+ressource: Wikipedia, Anti–computer forensics | https://en.wikipedia.org/wiki/Anti%E2%80%93computer_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital watermarking | https://en.wikipedia.org/wiki/Digital_watermarking | anglais | article | CC BY-SA
+ressource: Wikipedia, Content Authenticity Initiative | https://en.wikipedia.org/wiki/Content_Authenticity_Initiative | anglais | article | CC BY-SA
+ressource: Wikipedia, Photograph manipulation | https://en.wikipedia.org/wiki/Photograph_manipulation | anglais | article | CC BY-SA
+ressource: ExifTool, lire toutes les métadonnées | https://github.com/exiftool/exiftool | anglais | outil | GPL

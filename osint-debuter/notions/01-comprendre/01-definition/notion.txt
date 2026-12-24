@@ -1,0 +1,11 @@
+titre: Ce que veut dire OSINT
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Les Ingrédients d'une Investigation | https://kit.exposingtheinvisible.org/fr/investigation-concepts.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, OSINT - Diving into an ‘Ocean’ of Information | https://kit.exposingtheinvisible.org/en/osint-ocean.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Renseignement d'origine sources ouvertes | https://fr.wikipedia.org/wiki/Renseignement_d'origine_sources_ouvertes | français | article | CC BY-SA
+ressource: Wikipédia, Source d'information | https://fr.wikipedia.org/wiki/Source_d'information | français | article | CC BY-SA
+ressource: Wikipedia, Open-source intelligence | https://en.wikipedia.org/wiki/Open-source_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Public records | https://en.wikipedia.org/wiki/Public_records | anglais | article | CC BY-SA
+ressource: Wikipedia, Grey literature | https://en.wikipedia.org/wiki/Grey_literature | anglais | article | CC BY-SA

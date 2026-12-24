@@ -1,0 +1,10 @@
+titre: Les arnaques à l'argent
+genre: liens
+
+ressource: Ethereum.org, Sécurité | https://ethereum.org/fr/security/ | français | cours | MIT
+ressource: Wikipédia, Escroquerie | https://fr.wikipedia.org/wiki/Escroquerie | français | article | CC BY-SA
+ressource: Wikipédia, Système de Ponzi | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_Ponzi | français | article | CC BY-SA
+ressource: Wikipedia, Ponzi scheme | https://en.wikipedia.org/wiki/Ponzi_scheme | anglais | article | CC BY-SA
+ressource: Wikipedia, Pig butchering scam | https://en.wikipedia.org/wiki/Pig_butchering_scam | anglais | article | CC BY-SA
+ressource: Wikipedia, Romance scam | https://en.wikipedia.org/wiki/Romance_scam | anglais | article | CC BY-SA
+ressource: Wikipedia, Exit scam | https://en.wikipedia.org/wiki/Exit_scam | anglais | article | CC BY-SA

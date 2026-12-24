@@ -1,0 +1,9 @@
+id: video-son
+genre: cursus
+nom: Faire parler une vidéo
+description: Image par image, son par son, mot par mot.
+version: 0.1.0
+base: 0.1.0
+groupe: video | La vidéo
+groupe: son | Le son
+groupe: langue | La langue

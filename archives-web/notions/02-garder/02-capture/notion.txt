@@ -1,0 +1,11 @@
+titre: Une capture d'écran qui tient la route
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Capture d'écran | https://fr.wikipedia.org/wiki/Capture_d'%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipédia, Horodatage | https://fr.wikipedia.org/wiki/Horodatage | français | article | CC BY-SA
+ressource: Wikipedia, Screenshot | https://en.wikipedia.org/wiki/Screenshot | anglais | article | CC BY-SA
+ressource: Wikipedia, Trusted timestamping | https://en.wikipedia.org/wiki/Trusted_timestamping | anglais | article | CC BY-SA
+ressource: Wikipedia, Timestamp | https://en.wikipedia.org/wiki/Timestamp | anglais | article | CC BY-SA
+ressource: Shot-scraper, des captures d'écran datées | https://github.com/simonw/shot-scraper | anglais | outil | Apache 2.0
+ressource: Auto Archiver, sauver des publications en série | https://github.com/bellingcat/auto-archiver | anglais | outil | MIT

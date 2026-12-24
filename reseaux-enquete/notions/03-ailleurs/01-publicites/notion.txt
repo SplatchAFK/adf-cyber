@@ -1,0 +1,10 @@
+titre: Lire les publicités politiques
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Ad.watch: Investiguer sur les Publicités Politiques sur Facebook | https://kit.exposingtheinvisible.org/fr/ad-watch.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Exploring Connections Between Political Parties and Personal Data Brokers in the UK | https://kit.exposingtheinvisible.org/en/elections.html | anglais | cours | CC BY-SA
+ressource: EFF, Online Behavioral Tracking | https://www.eff.org/issues/online-behavioral-tracking | anglais | cours | CC BY
+ressource: Wikipédia, Ciblage | https://fr.wikipedia.org/wiki/Ciblage | français | article | CC BY-SA
+ressource: Wikipédia, Propagande | https://fr.wikipedia.org/wiki/Propagande | français | article | CC BY-SA
+ressource: Wikipedia, Targeted advertising | https://en.wikipedia.org/wiki/Targeted_advertising | anglais | article | CC BY-SA
+ressource: Wikipedia, Microtargeting | https://en.wikipedia.org/wiki/Microtargeting | anglais | article | CC BY-SA

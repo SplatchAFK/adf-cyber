@@ -1,0 +1,11 @@
+titre: Dans une photo
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Collecter des Éléments de Preuves Visuelles | https://kit.exposingtheinvisible.org/fr/visual-evidence.html | français | cours | CC BY-SA
+ressource: tldr, exiftool | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/exiftool.md | français | exemples | CC BY
+ressource: Wikipédia, Exchangeable image file format | https://fr.wikipedia.org/wiki/Exchangeable_image_file_format | français | article | CC BY-SA
+ressource: Wikipedia, Exif | https://en.wikipedia.org/wiki/Exif | anglais | article | CC BY-SA
+ressource: Wikipedia, Extensible Metadata Platform | https://en.wikipedia.org/wiki/Extensible_Metadata_Platform | anglais | article | CC BY-SA
+ressource: Wikipedia, Geotagging | https://en.wikipedia.org/wiki/Geotagging | anglais | article | CC BY-SA
+ressource: ExifTool, lire toutes les métadonnées | https://github.com/exiftool/exiftool | anglais | outil | GPL
+ressource: Sherloq, examiner une photo | https://github.com/GuidoBartoli/sherloq | anglais | outil | GPL

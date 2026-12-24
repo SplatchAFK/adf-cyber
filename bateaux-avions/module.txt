@@ -1,0 +1,9 @@
+id: bateaux-avions
+genre: cursus
+nom: Suivre bateaux et avions
+description: Ils disent où ils sont, sauf quand ils se taisent.
+version: 0.1.0
+base: 0.1.0
+groupe: mer | La mer
+groupe: air | Le ciel
+groupe: autres | Le reste

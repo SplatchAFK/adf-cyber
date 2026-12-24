@@ -1,0 +1,9 @@
+id: infrastructure-web
+genre: cursus
+nom: Cartographier un réseau de loin
+description: Noms, adresses et certificats, sans rien toucher.
+version: 0.1.0
+base: 0.1.0
+groupe: noms | Les noms
+groupe: machines | Les machines
+groupe: ensemble | Tout ensemble

@@ -1,0 +1,11 @@
+titre: Ce que racontent les certificats
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: MDN, Certificate Transparency | https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Certificate_Transparency | anglais | cours | CC BY-SA
+ressource: tldr, openssl x509 | https://github.com/tldr-pages/tldr/blob/main/pages/common/openssl-x509.md | anglais | exemples | CC BY
+ressource: Wikipédia, Certificat électronique | https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, X.509 | https://fr.wikipedia.org/wiki/X.509 | français | article | CC BY-SA
+ressource: Wikipedia, Certificate Transparency | https://en.wikipedia.org/wiki/Certificate_Transparency | anglais | article | CC BY-SA
+ressource: Wikipedia, X.509 | https://en.wikipedia.org/wiki/X.509 | anglais | article | CC BY-SA
+ressource: Wikipedia, Public key certificate | https://en.wikipedia.org/wiki/Public_key_certificate | anglais | article | CC BY-SA

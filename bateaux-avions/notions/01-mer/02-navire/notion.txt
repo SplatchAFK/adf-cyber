@@ -1,0 +1,10 @@
+titre: Nom, pavillon et numéro
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Ocean Datasets for Investigations | https://kit.exposingtheinvisible.org/en/ocean-data.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Pavillon de complaisance | https://fr.wikipedia.org/wiki/Pavillon_de_complaisance | français | article | CC BY-SA
+ressource: Wikipedia, IMO number | https://en.wikipedia.org/wiki/IMO_number | anglais | article | CC BY-SA
+ressource: Wikipedia, Maritime Mobile Service Identity | https://en.wikipedia.org/wiki/Maritime_Mobile_Service_Identity | anglais | article | CC BY-SA
+ressource: Wikipedia, Flag of convenience | https://en.wikipedia.org/wiki/Flag_of_convenience | anglais | article | CC BY-SA
+ressource: Wikipedia, Ship registration | https://en.wikipedia.org/wiki/Ship_registration | anglais | article | CC BY-SA
+ressource: Wikipedia, Call sign | https://en.wikipedia.org/wiki/Call_sign | anglais | article | CC BY-SA

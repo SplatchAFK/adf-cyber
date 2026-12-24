@@ -1,0 +1,8 @@
+id: metadonnees
+genre: cursus
+nom: Ce que cachent les fichiers
+description: Date, lieu, auteur : les fichiers parlent beaucoup.
+version: 0.1.0
+base: 0.1.0
+groupe: fichiers | Dans les fichiers
+groupe: utiliser | S'en servir

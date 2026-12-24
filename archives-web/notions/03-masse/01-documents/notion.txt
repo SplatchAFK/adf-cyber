@@ -1,0 +1,11 @@
+titre: Fouiller un tas de documents
+genre: liens
+
+ressource: Programming Historian, Générer un jeu de données structuré à partir d’un texte océrisé | https://programminghistorian.org/fr/lecons/generer-jeu-donnees-texte-ocr | français | cours | CC BY
+ressource: Programming Historian, Working with batches of PDF files | https://programminghistorian.org/en/lessons/working-with-batches-of-pdf-files | anglais | cours | CC BY
+ressource: Wikipédia, Reconnaissance optique de caractères | https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res | français | article | CC BY-SA
+ressource: Wikipédia, Panama Papers | https://fr.wikipedia.org/wiki/Panama_Papers | français | article | CC BY-SA
+ressource: Wikipedia, Optical character recognition | https://en.wikipedia.org/wiki/Optical_character_recognition | anglais | article | CC BY-SA
+ressource: Wikipedia, Panama Papers | https://en.wikipedia.org/wiki/Panama_Papers | anglais | article | CC BY-SA
+ressource: Aleph, fouiller des milliers de documents | https://github.com/alephdata/aleph | anglais | outil | MIT
+ressource: Tesseract, lire le texte d'une image | https://github.com/tesseract-ocr/tesseract | anglais | outil | Apache 2.0

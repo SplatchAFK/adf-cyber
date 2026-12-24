@@ -1,0 +1,9 @@
+titre: Lire une chaîne de blocs
+genre: liens
+
+ressource: Bitcoin.org, Comment fonctionne Bitcoin ? | https://bitcoin.org/fr/comment-ca-marche | français | cours | MIT
+ressource: Ethereum.org, Explorateurs de blocs | https://ethereum.org/fr/developers/docs/data-and-analytics/block-explorers/ | français | cours | MIT
+ressource: Bitcoin, guides pour développeurs, Block Chain | https://developer.bitcoin.org/devguide/block_chain.html | anglais | cours | MIT
+ressource: Wikipédia, Blockchain | https://fr.wikipedia.org/wiki/Blockchain | français | article | CC BY-SA
+ressource: Wikipedia, Blockchain | https://en.wikipedia.org/wiki/Blockchain | anglais | article | CC BY-SA
+ressource: Esplora, un explorateur de blocs libre | https://github.com/Blockstream/esplora | anglais | outil | MIT

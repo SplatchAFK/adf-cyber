@@ -1,0 +1,10 @@
+titre: Tout ranger dans un tableau
+genre: liens
+
+ressource: Programming Historian, Nettoyer ses données avec OpenRefine | https://programminghistorian.org/fr/lecons/nettoyer-ses-donnees-avec-openrefine | français | cours | CC BY
+ressource: Programming Historian, Des sources aux données, concevoir une base de données en sciences humaines et sociales avec nodegoat | https://programminghistorian.org/fr/lecons/concevoir-base-donnees-nodegoat | français | cours | CC BY
+ressource: Wikipédia, OpenRefine | https://fr.wikipedia.org/wiki/OpenRefine | français | article | CC BY-SA
+ressource: Wikipédia, Nettoyage de données | https://fr.wikipedia.org/wiki/Nettoyage_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Data cleansing | https://en.wikipedia.org/wiki/Data_cleansing | anglais | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Cell editing | https://openrefine.org/docs/manual/cellediting | anglais | référence | CC BY
+ressource: FollowTheMoney, décrire qui possède quoi | https://github.com/opensanctions/followthemoney | anglais | outil | MIT

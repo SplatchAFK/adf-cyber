@@ -1,0 +1,11 @@
+titre: Une machine à part
+genre: liens
+
+ressource: Documentation de Tails, Documentation | https://tails.net/doc/index.fr.html | français | cours | GPL
+ressource: Documentation de Tails, Avertissements : Tails est sûr mais pas magique ! | https://tails.net/doc/about/warnings/index.fr.html | français | cours | GPL
+ressource: Privacy Guides, Bureau/PC | https://www.privacyguides.org/fr/desktop/ | français | cours | CC BY-SA
+ressource: Wikipédia, Machine virtuelle | https://fr.wikipedia.org/wiki/Machine_virtuelle | français | article | CC BY-SA
+ressource: Wikipédia, Tails (système d'exploitation) | https://fr.wikipedia.org/wiki/Tails_(syst%C3%A8me_d'exploitation) | français | article | CC BY-SA
+ressource: Wikipédia, Oracle VM VirtualBox | https://fr.wikipedia.org/wiki/Oracle_VM_VirtualBox | français | article | CC BY-SA
+ressource: Wikipedia, Virtual machine | https://en.wikipedia.org/wiki/Virtual_machine | anglais | article | CC BY-SA
+ressource: Wikipedia, Qubes OS | https://en.wikipedia.org/wiki/Qubes_OS | anglais | article | CC BY-SA

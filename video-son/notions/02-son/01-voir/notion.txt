@@ -1,0 +1,10 @@
+titre: Regarder un son
+genre: liens
+
+ressource: Cours audio de Hugging Face, Introduction aux données audio | https://huggingface.co/learn/audio-course/fr/chapter1/audio_data | français | cours | Apache 2.0
+ressource: Manuel d'Audacity, Spectrogram View | https://manual.audacityteam.org/man/spectrogram_view.html | anglais | cours | CC BY
+ressource: Programming Historian, Editing Audio with Audacity | https://programminghistorian.org/en/lessons/editing-audio-with-audacity | anglais | cours | CC BY
+ressource: Wikipédia, Sonagramme | https://fr.wikipedia.org/wiki/Sonagramme | français | article | CC BY-SA
+ressource: Wikipédia, Audacity | https://fr.wikipedia.org/wiki/Audacity | français | article | CC BY-SA
+ressource: Wikipedia, Spectrogram | https://en.wikipedia.org/wiki/Spectrogram | anglais | article | CC BY-SA
+ressource: Wikipedia, Waveform | https://en.wikipedia.org/wiki/Waveform | anglais | article | CC BY-SA

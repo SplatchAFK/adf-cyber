@@ -1,0 +1,12 @@
+titre: SOCMINT, GEOINT et les autres
+genre: liens
+
+ressource: Exposing the Invisible, the kit, OSINT - Diving into an ‘Ocean’ of Information | https://kit.exposingtheinvisible.org/en/osint-ocean.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Renseignement d'origine humaine | https://fr.wikipedia.org/wiki/Renseignement_d'origine_humaine | français | article | CC BY-SA
+ressource: Wikipédia, Renseignement | https://fr.wikipedia.org/wiki/Renseignement | français | article | CC BY-SA
+ressource: Wikipedia, Social media intelligence | https://en.wikipedia.org/wiki/Social_media_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Geospatial intelligence | https://en.wikipedia.org/wiki/Geospatial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Human intelligence (intelligence gathering) | https://en.wikipedia.org/wiki/Human_intelligence_(intelligence_gathering) | anglais | article | CC BY-SA
+ressource: Wikipedia, Financial intelligence | https://en.wikipedia.org/wiki/Financial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Imagery intelligence | https://en.wikipedia.org/wiki/Imagery_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, List of intelligence gathering disciplines | https://en.wikipedia.org/wiki/List_of_intelligence_gathering_disciplines | anglais | article | CC BY-SA

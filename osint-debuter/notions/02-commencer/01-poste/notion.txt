@@ -1,0 +1,10 @@
+titre: Préparer son ordinateur
+genre: liens
+
+ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Privacy Guides, Navigateurs de Bureau | https://www.privacyguides.org/fr/desktop-browsers/ | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Documentation de Tails, Documentation | https://tails.net/doc/index.fr.html | français | cours | GPL
+ressource: Privacy Guides, Modélisation des menaces | https://www.privacyguides.org/fr/basics/threat-modeling/ | français | cours | CC BY-SA
+ressource: Wikipédia, Machine virtuelle | https://fr.wikipedia.org/wiki/Machine_virtuelle | français | article | CC BY-SA

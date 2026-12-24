@@ -1,0 +1,11 @@
+titre: Écouter soi-même
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Ocean Datasets for Investigations | https://kit.exposingtheinvisible.org/en/ocean-data.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Radio logicielle | https://fr.wikipedia.org/wiki/Radio_logicielle | français | article | CC BY-SA
+ressource: Wikipédia, Antenne radioélectrique | https://fr.wikipedia.org/wiki/Antenne_radio%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipedia, Software-defined radio | https://en.wikipedia.org/wiki/Software-defined_radio | anglais | article | CC BY-SA
+ressource: Wikipedia, Radio receiver | https://en.wikipedia.org/wiki/Radio_receiver | anglais | article | CC BY-SA
+ressource: Readsb, écouter les avions | https://github.com/wiedehopf/readsb | anglais | outil | GPL
+ressource: AIS-catcher, écouter les bateaux | https://github.com/jvde-github/AIS-catcher | anglais | outil | GPL
+ressource: Tar1090, la carte des avions reçus | https://github.com/wiedehopf/tar1090 | anglais | outil | GPL

@@ -1,0 +1,11 @@
+titre: Repérer les sites jumeaux
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : éviter les attaques de phishing ou hameçonnage | https://ssd.eff.org/fr/module/guide-pratique-%C3%A9viter-les-attaques-par-hame%C3%A7onnage | français | cours | CC BY
+ressource: Wikipédia, Typosquattage | https://fr.wikipedia.org/wiki/Typosquattage | français | article | CC BY-SA
+ressource: Wikipédia, Punycode | https://fr.wikipedia.org/wiki/Punycode | français | article | CC BY-SA
+ressource: Wikipedia, Typosquatting | https://en.wikipedia.org/wiki/Typosquatting | anglais | article | CC BY-SA
+ressource: Wikipedia, IDN homograph attack | https://en.wikipedia.org/wiki/IDN_homograph_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Punycode | https://en.wikipedia.org/wiki/Punycode | anglais | article | CC BY-SA
+ressource: Wikipedia, Favicon | https://en.wikipedia.org/wiki/Favicon | anglais | article | CC BY-SA
+ressource: Dnstwist, repérer les faux noms de domaine | https://github.com/elceef/dnstwist | anglais | outil | Apache 2.0

@@ -1,0 +1,10 @@
+titre: Ta première enquête
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/data-acquisition.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Search Smarter by Dorking | https://kit.exposingtheinvisible.org/en/google-dorking.html | anglais | cours | CC BY-SA
+ressource: SQL Murder Mystery, une enquête à résoudre en SQL | https://github.com/NUKnightLab/sql-mysteries | anglais | exercice | MIT
+ressource: Wikipédia, GeoGuessr | https://fr.wikipedia.org/wiki/GeoGuessr | français | article | CC BY-SA
+ressource: Wikipedia, GeoGuessr | https://en.wikipedia.org/wiki/GeoGuessr | anglais | article | CC BY-SA

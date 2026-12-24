@@ -1,0 +1,12 @@
+titre: En collecter beaucoup, proprement
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/data-acquisition.html | français | cours | CC BY-SA
+ressource: Programming Historian, Télécharger des pages web avec Python | https://programminghistorian.org/fr/lecons/telecharger-des-pages-web-avec-python | français | cours | CC BY
+ressource: Programming Historian, Beginner's Guide to Twitter Data | https://programminghistorian.org/en/lessons/beginners-guide-to-twitter-data | anglais | cours | CC BY
+ressource: Programming Historian, Introduction to Populating a Website with API Data | https://programminghistorian.org/en/lessons/introduction-to-populating-a-website-with-api-data | anglais | cours | CC BY
+ressource: Wikipédia, Web scraping | https://fr.wikipedia.org/wiki/Web_scraping | français | article | CC BY-SA
+ressource: Wikipédia, Protocole d'exclusion des robots | https://fr.wikipedia.org/wiki/Protocole_d'exclusion_des_robots | français | article | CC BY-SA
+ressource: Wikipedia, Web scraping | https://en.wikipedia.org/wiki/Web_scraping | anglais | article | CC BY-SA
+ressource: Minet, collecter des pages depuis le terminal | https://github.com/medialab/minet | anglais | outil | GPL
+ressource: Scrapy, collecter un site proprement | https://github.com/scrapy/scrapy | anglais | outil | BSD

@@ -1,0 +1,10 @@
+titre: Ranger ses preuves
+genre: liens
+
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Security in a Box, Sauvegarder et se remettre de la perte d’informations | https://securityinabox.org/fr/files/backup | français | cours | CC BY-SA
+ressource: Programming Historian, Preserving Your Research Data | https://programminghistorian.org/en/lessons/preserving-your-research-data | anglais | cours | CC BY
+ressource: Markdown Guide, Basic Syntax | https://www.markdownguide.org/basic-syntax/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Archivage électronique | https://fr.wikipedia.org/wiki/Archivage_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipedia, Digital preservation | https://en.wikipedia.org/wiki/Digital_preservation | anglais | article | CC BY-SA

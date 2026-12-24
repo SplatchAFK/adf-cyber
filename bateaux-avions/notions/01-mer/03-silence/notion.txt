@@ -1,0 +1,10 @@
+titre: Un bateau qui se tait
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Ocean Datasets for Investigations | https://kit.exposingtheinvisible.org/en/ocean-data.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, Shadow fleet | https://en.wikipedia.org/wiki/Shadow_fleet | anglais | article | CC BY-SA
+ressource: Wikipedia, Ship-to-ship cargo transfer | https://en.wikipedia.org/wiki/Ship-to-ship_cargo_transfer | anglais | article | CC BY-SA
+ressource: Wikipedia, Spoofing attack | https://en.wikipedia.org/wiki/Spoofing_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, Illegal, unreported and unregulated fishing | https://en.wikipedia.org/wiki/Illegal,_unreported_and_unregulated_fishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Global Fishing Watch | https://en.wikipedia.org/wiki/Global_Fishing_Watch | anglais | article | CC BY-SA
+ressource: Wikipedia, GNSS jamming | https://en.wikipedia.org/wiki/GNSS_jamming | anglais | article | CC BY-SA

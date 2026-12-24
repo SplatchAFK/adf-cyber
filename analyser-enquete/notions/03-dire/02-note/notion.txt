@@ -1,0 +1,9 @@
+titre: Écrire une note courte
+genre: liens
+
+ressource: Programming Historian, Rédaction durable avec Pandoc et Markdown | https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown | français | cours | CC BY
+ressource: Programming Historian, Débuter avec Markdown | https://programminghistorian.org/fr/lecons/debuter-avec-markdown | français | cours | CC BY
+ressource: Exposing the Invisible, the kit, Eight Breakable Rules of Investigative Writing | https://kit.exposingtheinvisible.org/en/investigative-storytelling.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, BLUF (communication) | https://en.wikipedia.org/wiki/BLUF_(communication) | anglais | article | CC BY-SA
+ressource: Wikipedia, Inverted pyramid (journalism) | https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism) | anglais | article | CC BY-SA
+ressource: Wikipedia, Executive summary | https://en.wikipedia.org/wiki/Executive_summary | anglais | article | CC BY-SA
