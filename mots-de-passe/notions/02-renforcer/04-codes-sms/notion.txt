@@ -1,0 +1,11 @@
+titre: Pourquoi le SMS est le verrou le plus faible
+genre: liens
+
+ressource: Privacy Guides, Authentification Multi-Facteurs | https://www.privacyguides.org/fr/basics/multi-factor-authentication/ | français | cours | CC BY-SA
+ressource: Security in a Box, Utilisez l'authentification à deux facteurs | https://securityinabox.org/fr/passwords/2fa | français | cours | CC BY-SA
+ressource: Wikipédia, Carte SIM | https://fr.wikipedia.org/wiki/Carte_SIM | français | article | CC BY-SA
+ressource: Wikipédia, Système de signalisation no 7 | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_signalisation_no_7 | français | article | CC BY-SA
+ressource: Wikipédia, Mot de passe à usage unique | https://fr.wikipedia.org/wiki/Mot_de_passe_%C3%A0_usage_unique | français | article | CC BY-SA
+ressource: Wikipedia, SIM swap attack | https://en.wikipedia.org/wiki/SIM_swap_attack | anglais | article | CC BY-SA
+ressource: Wikipedia, One-time password | https://en.wikipedia.org/wiki/One-time_password | anglais | article | CC BY-SA
+ressource: NIST, Digital Identity Guidelines, SP 800-63B | https://pages.nist.gov/800-63-4/sp800-63b.html | anglais | référence | domaine public

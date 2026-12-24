@@ -1,0 +1,10 @@
+titre: Comment on imite un expéditeur
+genre: liens
+
+ressource: Privacy Guides, Sécurité des e-mails | https://www.privacyguides.org/fr/basics/email-security/ | français | cours | CC BY-SA
+ressource: Wikipédia, Usurpation d'adresse électronique | https://fr.wikipedia.org/wiki/Usurpation_d%27adresse_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, Sender Policy Framework | https://fr.wikipedia.org/wiki/Sender_Policy_Framework | français | article | CC BY-SA
+ressource: Wikipédia, DomainKeys Identified Mail | https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail | français | article | CC BY-SA
+ressource: Wikipédia, DMARC | https://fr.wikipedia.org/wiki/DMARC | français | article | CC BY-SA
+ressource: Wikipedia, Email authentication | https://en.wikipedia.org/wiki/Email_authentication | anglais | article | CC BY-SA
+ressource: Wikipedia, Email spoofing | https://en.wikipedia.org/wiki/Email_spoofing | anglais | article | CC BY-SA

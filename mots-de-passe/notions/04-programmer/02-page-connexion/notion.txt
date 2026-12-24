@@ -1,0 +1,12 @@
+titre: Programmer une connexion sans danger
+genre: liens
+
+ressource: Manuel PHP, Hachage de mots de passe | https://www.php.net/manual/fr/faq.passwords.php | français | cours | CC BY
+ressource: OWASP Juice Shop, un faux magasin à attaquer chez toi | https://github.com/juice-shop/juice-shop | anglais | exercice | MIT
+ressource: Manuel PHP, password_hash | https://www.php.net/manual/fr/function.password-hash.php | français | exemples | CC BY
+ressource: Wikipédia, Attaque temporelle | https://fr.wikipedia.org/wiki/Attaque_temporelle | français | article | CC BY-SA
+ressource: Wikipédia, PBKDF2 | https://fr.wikipedia.org/wiki/PBKDF2 | français | article | CC BY-SA
+ressource: Documentation de Django, Gestion des mots de passe dans Django | https://docs.djangoproject.com/fr/5.2/topics/auth/passwords/ | français | référence | BSD
+ressource: Documentation de Python, hmac.compare_digest | https://docs.python.org/fr/3.11/library/hmac.html#hmac.compare_digest | français | référence | PSF
+ressource: OWASP Cheat Sheets, Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Password Storage Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html | anglais | référence | CC BY-SA

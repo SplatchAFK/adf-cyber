@@ -7,9 +7,11 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Site | Licence |
 |---|---|
 | Autodéfense contre la surveillance | CC BY |
+| Cybermalveillance.gouv.fr | Licence Ouverte |
 | MDN | CC BY-SA |
 | OWASP Cheat Sheets | CC BY-SA |
 | Privacy Guides | CC BY-SA |
 | Security in a Box | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |
+| dnstwist | Apache 2.0 |

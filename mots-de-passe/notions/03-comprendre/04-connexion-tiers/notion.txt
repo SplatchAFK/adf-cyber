@@ -1,0 +1,12 @@
+titre: « Se connecter avec... »
+genre: liens
+
+ressource: GitHub Docs, Autorisation des applications OAuth | https://docs.github.com/fr/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps | français | cours | CC BY
+ressource: PayloadsAllTheThings, OAuth Misconfiguration | https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/OAuth%20Misconfiguration | anglais | exemples | MIT
+ressource: Wikipédia, Authentification unique | https://fr.wikipedia.org/wiki/Authentification_unique | français | article | CC BY-SA
+ressource: Wikipédia, OAuth | https://fr.wikipedia.org/wiki/OAuth | français | article | CC BY-SA
+ressource: Wikipédia, OpenID Connect | https://fr.wikipedia.org/wiki/OpenID_Connect | français | article | CC BY-SA
+ressource: Wikipédia, FranceConnect | https://fr.wikipedia.org/wiki/FranceConnect | français | article | CC BY-SA
+ressource: Wikipédia, Fournisseur d'identité | https://fr.wikipedia.org/wiki/Fournisseur_d%27identit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Single sign-on | https://en.wikipedia.org/wiki/Single_sign-on | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, OAuth 2.0 Protocol Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html | anglais | référence | CC BY-SA

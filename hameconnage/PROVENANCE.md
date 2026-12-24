@@ -9,4 +9,6 @@ Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
 - https://www.privacyguides.org/fr/ : CC BY-SA, https://github.com/privacyguides/privacyguides.org
 - https://developer.mozilla.org/fr/docs/ : CC BY-SA, https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
 - https://cheatsheetseries.owasp.org/cheatsheets/ : CC BY-SA, https://cheatsheetseries.owasp.org/
+- https://www.cybermalveillance.gouv.fr/tous-nos-contenus/ : Licence Ouverte, https://www.cybermalveillance.gouv.fr/tous-nos-contenus/mentions-legales
+- https://github.com/elceef/dnstwist : Apache 2.0, https://github.com/elceef/dnstwist/blob/HEAD/LICENSE
 - Wikipédia, Wikilivres, Wikiversité, Stack Overflow, Learn X in Y minutes : CC BY-SA. Rosetta Code : GNU FDL.

@@ -1,0 +1,10 @@
+titre: Les boutons qu'on appuie dans ta tête
+genre: liens
+
+ressource: Privacy Guides, Modélisation des menaces | https://www.privacyguides.org/fr/basics/threat-modeling/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Comment éviter les attaques par hameçonnage | https://ssd.eff.org/fr/module/guide-pratique-%C3%A9viter-les-attaques-par-hame%C3%A7onnage | français | cours | CC BY
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l%27information) | français | article | CC BY-SA
+ressource: Wikipédia, Preuve sociale | https://fr.wikipedia.org/wiki/Preuve_sociale | français | article | CC BY-SA
+ressource: Wikipédia, Dark pattern | https://fr.wikipedia.org/wiki/Dark_pattern | français | article | CC BY-SA
+ressource: Wikipedia, Social engineering (security) | https://en.wikipedia.org/wiki/Social_engineering_(security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Social proof | https://en.wikipedia.org/wiki/Social_proof | anglais | article | CC BY-SA

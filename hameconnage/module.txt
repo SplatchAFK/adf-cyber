@@ -2,8 +2,9 @@ id: hameconnage
 genre: cursus
 nom: Reconnaître une arnaque
 description: Faux messages, fausses pages : apprendre à voir les signes.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: voir | Voir les signes
 groupe: cas | Les cas courants
 groupe: agir | Réagir
+groupe: coulisses | Dans les coulisses

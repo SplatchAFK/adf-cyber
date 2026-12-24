@@ -1,0 +1,9 @@
+titre: L'arnaque aux sentiments
+genre: liens
+
+ressource: Cybermalveillance.gouv.fr, Les 10 cybermalveillances les plus fréquentes | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cybersecurite-les-cybermalveillances-les-plus-frequentes | français | cours | Licence Ouverte
+ressource: Wikipédia, Escroquerie sentimentale | https://fr.wikipedia.org/wiki/Escroquerie_sentimentale | français | article | CC BY-SA
+ressource: Wikipédia, Fraude 4-1-9 | https://fr.wikipedia.org/wiki/Fraude_4-1-9 | français | article | CC BY-SA
+ressource: Wikipédia, Usurpation d'identité | https://fr.wikipedia.org/wiki/Usurpation_d%27identit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Romance scam | https://en.wikipedia.org/wiki/Romance_scam | anglais | article | CC BY-SA
+ressource: Wikipedia, Advance-fee scam | https://en.wikipedia.org/wiki/Advance-fee_scam | anglais | article | CC BY-SA

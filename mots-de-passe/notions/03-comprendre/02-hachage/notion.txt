@@ -3,6 +3,7 @@ genre: liens
 
 ressource: Linux Goffinet, Cryptologie | https://linux.goffinet.org/administration/confidentialite/cryptologie | français | cours | CC BY-SA
 ressource: School of SRE, Part I: Fundamentals | https://linkedin.github.io/school-of-sre/level101/security/fundamentals/ | anglais | cours | CC BY
+ressource: Rosetta Code, SHA-256 | https://rosettacode.org/wiki/SHA-256 | anglais | exemples | GNU FDL
 ressource: Wikipédia, Salage (cryptographie) | https://fr.wikipedia.org/wiki/Salage_(cryptographie) | français | article | CC BY-SA
 ressource: Wikipédia, Fonction de hachage cryptographique | https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique | français | article | CC BY-SA
 ressource: Wikipédia, Bcrypt | https://fr.wikipedia.org/wiki/Bcrypt | français | article | CC BY-SA

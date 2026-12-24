@@ -1,0 +1,9 @@
+titre: Le SMS du colis et de l'amende
+genre: liens
+
+ressource: Cybermalveillance.gouv.fr, L'hameçonnage par SMS | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/smishing-hameconnage-sms | français | cours | Licence Ouverte
+ressource: Cybermalveillance.gouv.fr, Qu'est-ce que le phishing ou hameçonnage ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/dossier-phishing | français | cours | Licence Ouverte
+ressource: Wikipédia, Smishing | https://fr.wikipedia.org/wiki/Smishing | français | article | CC BY-SA
+ressource: Wikipédia, Spam | https://fr.wikipedia.org/wiki/Spam | français | article | CC BY-SA
+ressource: Wikipedia, URL shortening | https://en.wikipedia.org/wiki/URL_shortening | anglais | article | CC BY-SA
+ressource: Wikipedia, Phishing | https://en.wikipedia.org/wiki/Phishing | anglais | article | CC BY-SA

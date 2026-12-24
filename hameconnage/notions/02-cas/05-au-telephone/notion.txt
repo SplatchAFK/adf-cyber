@@ -1,0 +1,10 @@
+titre: La voix au téléphone, même imitée
+genre: liens
+
+ressource: Cybermalveillance.gouv.fr, Que faire en cas de fraude au faux conseiller bancaire ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-faux-conseiller-bancaire | français | cours | Licence Ouverte
+ressource: Cybermalveillance.gouv.fr, Comment réagir en cas d'arnaque au faux support technique ? | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/comment-reagir-en-cas-darnaque-au-faux-support-technique | français | cours | Licence Ouverte
+ressource: Wikipédia, Hameçonnage par téléphone | https://fr.wikipedia.org/wiki/Hame%C3%A7onnage_par_t%C3%A9l%C3%A9phone | français | article | CC BY-SA
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipedia, Audio deepfake | https://en.wikipedia.org/wiki/Audio_deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Voice phishing | https://en.wikipedia.org/wiki/Voice_phishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Pretexting | https://en.wikipedia.org/wiki/Pretexting | anglais | article | CC BY-SA

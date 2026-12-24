@@ -1,0 +1,11 @@
+titre: Jamais de mot de passe dans le code
+genre: liens
+
+ressource: The Twelve-Factor App, Configuration | https://12factor.net/fr/config | français | cours | CC BY
+ressource: GitHub Docs, Suppression de données sensibles dans un dépôt | https://docs.github.com/fr/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository | anglais | cours | CC BY
+ressource: Documentation de Python, getpass --- Portable password input | https://docs.python.org/fr/3.11/library/getpass.html | anglais | exemples | PSF
+ressource: Wikipédia, Variable d'environnement | https://fr.wikipedia.org/wiki/Variable_d%27environnement | français | article | CC BY-SA
+ressource: Wikipédia, GitGuardian | https://fr.wikipedia.org/wiki/GitGuardian | français | article | CC BY-SA
+ressource: Documentation de Python, os.environ | https://docs.python.org/fr/3.11/library/os.html#os.environ | français | référence | PSF
+ressource: OWASP Cheat Sheets, Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: GitHub Docs, Analyse de secrets | https://docs.github.com/fr/code-security/concepts/secret-security/secret-scanning | français | outil | CC BY

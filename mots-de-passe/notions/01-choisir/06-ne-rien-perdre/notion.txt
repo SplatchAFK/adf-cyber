@@ -1,0 +1,10 @@
+titre: Ne pas perdre son coffre
+genre: liens
+
+ressource: Security in a Box, Gérez vos mots de passe en toute sécurité | https://securityinabox.org/fr/passwords/password-managers | français | cours | CC BY-SA
+ressource: Security in a Box, Sauvegarder et se remettre de la perte d'informations | https://securityinabox.org/fr/files/backup | français | cours | CC BY-SA
+ressource: Privacy Guides, Authentification Multi-Facteurs | https://www.privacyguides.org/fr/basics/multi-factor-authentication/ | français | cours | CC BY-SA
+ressource: GitHub Docs, Méthodes de récupération pour l'authentification à 2 facteurs | https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods | français | exemples | CC BY
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, KeePass | https://fr.wikipedia.org/wiki/KeePass | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Multifactor Authentication Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html | anglais | référence | CC BY-SA

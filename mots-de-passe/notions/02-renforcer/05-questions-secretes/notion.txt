@@ -1,0 +1,10 @@
+titre: Le piège des questions secrètes
+genre: liens
+
+ressource: Security in a Box, Créer et maintenir des mots de passe forts | https://securityinabox.org/fr/passwords/passwords | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Créer des mots de passe forts | https://ssd.eff.org/fr/module/cr%C3%A9er-des-mots-de-passe-robustes | français | cours | CC BY
+ressource: OWASP, guide de test, Testing for Weak Security Question Answer | https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/08-Testing_for_Weak_Security_Question_Answer/ | anglais | exercice | CC BY-SA
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l%27information) | français | article | CC BY-SA
+ressource: Wikipedia, Security question | https://en.wikipedia.org/wiki/Security_question | anglais | article | CC BY-SA
+ressource: Wikipedia, Self-service password reset | https://en.wikipedia.org/wiki/Self-service_password_reset | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Choosing and Using Security Questions Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.html | anglais | référence | CC BY-SA
