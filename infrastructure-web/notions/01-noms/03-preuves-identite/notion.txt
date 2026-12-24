@@ -1,4 +1,4 @@
-titre: Ce que racontent les certificats
+titre: Ce que prouve le cadenas d'un site
 genre: liens
 
 ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
