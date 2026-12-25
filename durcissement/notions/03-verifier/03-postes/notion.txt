@@ -5,7 +5,7 @@ ressource: Security in a Box, Protégez votre ordinateur Windows | https://secur
 ressource: Security in a Box, Protégez votre ordinateur Linux | https://securityinabox.org/fr/phones-and-computers/linux | français | cours | CC BY-SA
 ressource: Security in a Box, Protéger votre appareil Android | https://securityinabox.org/fr/phones-and-computers/android | français | cours | CC BY-SA
 ressource: Privacy Guides, Choisissez Votre Matériel (Hardware) | https://www.privacyguides.org/fr/basics/hardware/ | français | cours | CC BY-SA
-ressource: Autodéfense contre la surveillance, EFF, Animated Overview: Protecting Your Device From Hackers | https://ssd.eff.org/fr/module/animated-overview-protecting-your-device-hackers | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Animated Overview: Protecting Your Device From Hackers | https://ssd.eff.org/fr/module/animated-overview-protecting-your-device-hackers | anglais | cours | CC BY
 ressource: Wikipédia, Sécurité des systèmes d'information | https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_des_syst%C3%A8mes_d'information | français | article | CC BY-SA
 ressource: Wikipedia, Endpoint security | https://en.wikipedia.org/wiki/Endpoint_security | anglais | article | CC BY-SA
 ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

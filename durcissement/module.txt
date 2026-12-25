@@ -2,7 +2,7 @@ id: durcissement
 genre: cursus
 nom: Durcir une machine
 description: Fermer ce qui ne sert pas, avant que d'autres s'en servent.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: moins | Moins de portes
 groupe: enfermer | Enfermer

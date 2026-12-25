@@ -2,7 +2,7 @@ id: retro-ingenierie
 genre: cursus
 nom: La rétro-ingénierie
 description: Comprendre un programme sans son code.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: avant | Avant d'ouvrir
 groupe: lire | Lire

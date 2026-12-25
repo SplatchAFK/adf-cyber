@@ -1,9 +1,9 @@
 titre: Lire une carte
 genre: liens
 
-ressource: Introduction aux SIG, QGIS, SIG : Présentation | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/introducing_gis.html | français | cours | GNU FDL
 ressource: Introduction aux SIG, QGIS, La production de cartes | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/map_production.html | français | cours | GNU FDL
 ressource: Exposing the Invisible, le kit, Utiliser les Cartes pour Voir Au-delà du Visible | https://kit.exposingtheinvisible.org/fr/maps.html | français | cours | CC BY-SA
+ressource: Introduction aux SIG, QGIS, SIG : Présentation | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/introducing_gis.html | anglais | cours | GNU FDL
 ressource: Wikipédia, Carte géographique | https://fr.wikipedia.org/wiki/Carte_g%C3%A9ographique | français | article | CC BY-SA
 ressource: Wikipédia, Légende (cartographie) | https://fr.wikipedia.org/wiki/L%C3%A9gende_(cartographie) | français | article | CC BY-SA
 ressource: Wikipédia, Projection cartographique | https://fr.wikipedia.org/wiki/Projection_cartographique | français | article | CC BY-SA

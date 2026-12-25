@@ -1,7 +1,7 @@
 titre: Un service dans sa boîte
 genre: liens
 
-ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | anglais | cours | CC BY-SA
 ressource: tldr, unshare | https://github.com/tldr-pages/tldr/blob/main/pages/linux/unshare.md | anglais | exemples | CC BY
 ressource: Wikipédia, Chroot | https://fr.wikipedia.org/wiki/Chroot | français | article | CC BY-SA
 ressource: Wikipedia, Sandbox (computer security) | https://en.wikipedia.org/wiki/Sandbox_(computer_security) | anglais | article | CC BY-SA

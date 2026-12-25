@@ -2,8 +2,8 @@ titre: Des programmes tenus en laisse
 genre: liens
 
 ressource: Linux Goffinet, Sécurités MAC SElinux et AppArmor | https://linux.goffinet.org/administration/gestion-securisee/securites-mac-selinux-apparmor/ | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, Introduction à AppArmor | https://debian-handbook.info/browse/fr-FR/stable/sect.apparmor.html | français | cours | CC BY-SA
 ressource: Cahier de l'administrateur Debian, Introduction à SELinux | https://debian-handbook.info/browse/fr-FR/stable/sect.selinux.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Introduction à AppArmor | https://debian-handbook.info/browse/fr-FR/stable/sect.apparmor.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, AppArmor | https://fr.wikipedia.org/wiki/AppArmor | français | article | CC BY-SA
 ressource: Wikipédia, SELinux | https://fr.wikipedia.org/wiki/SELinux | français | article | CC BY-SA
 ressource: Wikipedia, Mandatory access control | https://en.wikipedia.org/wiki/Mandatory_access_control | anglais | article | CC BY-SA
