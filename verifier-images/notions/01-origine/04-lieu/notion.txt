@@ -1,0 +1,10 @@
+titre: Trouver où elle a été prise
+genre: liens
+
+ressource: LearnOSM, Débuter sur OpenStreetMap.org | https://learnosm.org/fr/beginner/start-osm/ | français | cours | CC0
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Géolocalisation | https://fr.wikipedia.org/wiki/G%C3%A9olocalisation | français | article | CC BY-SA
+ressource: Wikipédia, Mapillary | https://fr.wikipedia.org/wiki/Mapillary | français | article | CC BY-SA
+ressource: Wikipedia, Geopositioning | https://en.wikipedia.org/wiki/Geopositioning | anglais | article | CC BY-SA
+ressource: Wikipedia, Google Street View | https://en.wikipedia.org/wiki/Google_Street_View | anglais | article | CC BY-SA
+ressource: Wikipedia, Mapillary | https://en.wikipedia.org/wiki/Mapillary | anglais | article | CC BY-SA

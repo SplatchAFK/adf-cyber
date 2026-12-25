@@ -1,0 +1,10 @@
+titre: Terrains et bâtiments
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cadastre | https://fr.wikipedia.org/wiki/Cadastre | français | article | CC BY-SA
+ressource: Wikipédia, Cadastre de France | https://fr.wikipedia.org/wiki/Cadastre_de_France | français | article | CC BY-SA
+ressource: Wikipédia, Permis de construire en France | https://fr.wikipedia.org/wiki/Permis_de_construire_en_France | français | article | CC BY-SA
+ressource: Wikipédia, Service de publicité foncière et de l'enregistrement | https://fr.wikipedia.org/wiki/Service_de_publicit%C3%A9_fonci%C3%A8re_et_de_l'enregistrement | français | article | CC BY-SA
+ressource: Wikipedia, Cadastre | https://en.wikipedia.org/wiki/Cadastre | anglais | article | CC BY-SA
+ressource: Wikipedia, Land registration | https://en.wikipedia.org/wiki/Land_registration | anglais | article | CC BY-SA

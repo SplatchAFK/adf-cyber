@@ -1,0 +1,9 @@
+titre: Dire à quel point on est sûr
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Incertitude de mesure | https://fr.wikipedia.org/wiki/Incertitude_de_mesure | français | article | CC BY-SA
+ressource: Wikipedia, Confidence interval | https://en.wikipedia.org/wiki/Confidence_interval | anglais | article | CC BY-SA
+ressource: Wikipedia, Margin of error | https://en.wikipedia.org/wiki/Margin_of_error | anglais | article | CC BY-SA
+ressource: Wikipedia, Words of estimative probability | https://en.wikipedia.org/wiki/Words_of_estimative_probability | anglais | article | CC BY-SA
+ressource: Wikipedia, Triangulation (social science) | https://en.wikipedia.org/wiki/Triangulation_(social_science) | anglais | article | CC BY-SA

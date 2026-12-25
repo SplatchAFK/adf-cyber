@@ -2,7 +2,7 @@ id: reseaux-enquete
 genre: cursus
 nom: Enquêter sur les réseaux sociaux
 description: Lire une publication, repérer les faux comptes et les campagnes.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: publication | Une publication
 groupe: comptes | Les comptes

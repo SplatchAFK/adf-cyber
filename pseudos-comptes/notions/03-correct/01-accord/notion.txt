@@ -1,8 +1,8 @@
 titre: Où il faut s'arrêter
 genre: liens
 
-ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/vulnerable-sources.html | français | cours | CC BY-SA
 ressource: Exposing the Invisible, le kit, La Sécurité Avant Tout ! | https://kit.exposingtheinvisible.org/fr/safety.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Navigating Sensitive Stories: A Guide to Ethical Engagement with Vulnerable Sources | https://kit.exposingtheinvisible.org/en/vulnerable-sources.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Divulgation de données personnelles | https://fr.wikipedia.org/wiki/Divulgation_de_donn%C3%A9es_personnelles | français | article | CC BY-SA
 ressource: Wikipédia, Cyberharcèlement | https://fr.wikipedia.org/wiki/Cyberharc%C3%A8lement | français | article | CC BY-SA
 ressource: Wikipédia, Vie privée | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e | français | article | CC BY-SA

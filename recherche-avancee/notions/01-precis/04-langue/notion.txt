@@ -1,0 +1,11 @@
+titre: Chercher dans une autre langue
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Recherche | https://kit.exposingtheinvisible.org/fr/search.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, Search | https://kit.exposingtheinvisible.org/en/search.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Traduction automatique | https://fr.wikipedia.org/wiki/Traduction_automatique | français | article | CC BY-SA
+ressource: Wikipédia, Transcription et translittération | https://fr.wikipedia.org/wiki/Transcription_et_translitt%C3%A9ration | français | article | CC BY-SA
+ressource: Wikipédia, Google Traduction | https://fr.wikipedia.org/wiki/Google_Traduction | français | article | CC BY-SA
+ressource: Wikipedia, Machine translation | https://en.wikipedia.org/wiki/Machine_translation | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross-language information retrieval | https://en.wikipedia.org/wiki/Cross-language_information_retrieval | anglais | article | CC BY-SA
+ressource: Wikipedia, Transliteration | https://en.wikipedia.org/wiki/Transliteration | anglais | article | CC BY-SA

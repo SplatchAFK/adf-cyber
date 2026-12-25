@@ -1,0 +1,10 @@
+titre: Dater avec une vue du ciel
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Geolocation Methods: A step by step guide | https://kit.exposingtheinvisible.org/en/geolocation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Imagerie spatiale | https://fr.wikipedia.org/wiki/Imagerie_spatiale | français | article | CC BY-SA
+ressource: Wikipédia, Sentinel-2 | https://fr.wikipedia.org/wiki/Sentinel-2 | français | article | CC BY-SA
+ressource: Wikipedia, Satellite imagery | https://en.wikipedia.org/wiki/Satellite_imagery | anglais | article | CC BY-SA
+ressource: Wikipedia, Sentinel-2 | https://en.wikipedia.org/wiki/Sentinel-2 | anglais | article | CC BY-SA
+ressource: Wikipedia, Landsat program | https://en.wikipedia.org/wiki/Landsat_program | anglais | article | CC BY-SA
+ressource: Wikipedia, Phenology | https://en.wikipedia.org/wiki/Phenology | anglais | article | CC BY-SA

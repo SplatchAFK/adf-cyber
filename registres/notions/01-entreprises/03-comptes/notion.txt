@@ -1,0 +1,11 @@
+titre: Lire les comptes d'une entreprise
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Qu'y a-t-il dans une Entreprise ? | https://kit.exposingtheinvisible.org/fr/companies.html | français | cours | CC BY-SA
+ressource: Wikipédia, État de la situation financière | https://fr.wikipedia.org/wiki/%C3%89tat_de_la_situation_financi%C3%A8re | français | article | CC BY-SA
+ressource: Wikipédia, État du résultat global | https://fr.wikipedia.org/wiki/%C3%89tat_du_r%C3%A9sultat_global | français | article | CC BY-SA
+ressource: Wikipédia, États financiers | https://fr.wikipedia.org/wiki/%C3%89tats_financiers | français | article | CC BY-SA
+ressource: Wikipedia, Balance sheet | https://en.wikipedia.org/wiki/Balance_sheet | anglais | article | CC BY-SA
+ressource: Wikipedia, Income statement | https://en.wikipedia.org/wiki/Income_statement | anglais | article | CC BY-SA
+ressource: Wikipedia, Financial statement | https://en.wikipedia.org/wiki/Financial_statement | anglais | article | CC BY-SA
+ressource: Wikipedia, Annual report | https://en.wikipedia.org/wiki/Annual_report | anglais | article | CC BY-SA

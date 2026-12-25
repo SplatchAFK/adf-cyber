@@ -1,7 +1,7 @@
 titre: Où il vit
 genre: liens
 
-ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/web.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
 ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
 ressource: tldr, nslookup | https://github.com/tldr-pages/tldr/blob/main/pages/common/nslookup.md | anglais | exemples | CC BY
 ressource: Wikipédia, Domain Name System | https://fr.wikipedia.org/wiki/Domain_Name_System | français | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Quand quelqu'un écrit
+genre: liens
+
+ressource: Programming Historian, Introduction to stylometry with Python | https://programminghistorian.org/en/lessons/introduction-to-stylometry-with-python | anglais | cours | CC BY
+ressource: Wikipédia, Stylométrie | https://fr.wikipedia.org/wiki/Stylom%C3%A9trie | français | article | CC BY-SA
+ressource: Wikipédia, Fuseau horaire | https://fr.wikipedia.org/wiki/Fuseau_horaire | français | article | CC BY-SA
+ressource: Wikipedia, Stylometry | https://en.wikipedia.org/wiki/Stylometry | anglais | article | CC BY-SA
+ressource: Wikipedia, Chronotype | https://en.wikipedia.org/wiki/Chronotype | anglais | article | CC BY-SA
+ressource: Wikipedia, Time zone | https://en.wikipedia.org/wiki/Time_zone | anglais | article | CC BY-SA
+ressource: Wikipedia, Author profiling | https://en.wikipedia.org/wiki/Author_profiling | anglais | article | CC BY-SA

@@ -2,7 +2,7 @@ id: infrastructure-web
 genre: cursus
 nom: Cartographier un réseau de loin
 description: Noms, adresses et cadenas, sans rien toucher.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: noms | Les noms
 groupe: machines | Les machines

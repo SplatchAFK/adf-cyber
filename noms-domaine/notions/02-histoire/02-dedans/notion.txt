@@ -2,8 +2,8 @@ titre: Lire la page elle-même
 genre: liens
 
 ressource: Programming Historian, Comprendre les pages web et le HTML | https://programminghistorian.org/fr/lecons/comprendre-les-pages-web | français | cours | CC BY
-ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/web.html | français | cours | CC BY-SA
 ressource: MDN, Qu'est-ce que sont les outils de développement ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Protocole d'exclusion des robots | https://fr.wikipedia.org/wiki/Protocole_d'exclusion_des_robots | français | article | CC BY-SA
 ressource: Wikipedia, Robots.txt | https://en.wikipedia.org/wiki/Robots.txt | anglais | article | CC BY-SA
 ressource: Wikipedia, Web analytics | https://en.wikipedia.org/wiki/Web_analytics | anglais | article | CC BY-SA

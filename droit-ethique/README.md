@@ -7,7 +7,10 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Site | Licence |
 |---|---|
 | Autodéfense contre la surveillance | CC BY |
+| Choose a License | CC BY |
 | Exposing the Invisible | CC BY-SA |
+| Guides open source | CC BY |
+| OWASP Cheat Sheets | CC BY-SA |
 | Security in a Box | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |

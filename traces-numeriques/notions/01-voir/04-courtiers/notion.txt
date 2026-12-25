@@ -1,0 +1,11 @@
+titre: Les vendeurs de données
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Ad.watch: Investiguer sur les Publicités Politiques sur Facebook | https://kit.exposingtheinvisible.org/fr/ad-watch.html | français | cours | CC BY-SA
+ressource: Wikipédia, Courtier en données | https://fr.wikipedia.org/wiki/Courtier_en_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Ciblage | https://fr.wikipedia.org/wiki/Ciblage | français | article | CC BY-SA
+ressource: Wikipédia, Économie de la surveillance | https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_surveillance | français | article | CC BY-SA
+ressource: Wikipedia, Data broker | https://en.wikipedia.org/wiki/Data_broker | anglais | article | CC BY-SA
+ressource: Wikipedia, Targeted advertising | https://en.wikipedia.org/wiki/Targeted_advertising | anglais | article | CC BY-SA
+ressource: Wikipedia, Surveillance capitalism | https://en.wikipedia.org/wiki/Surveillance_capitalism | anglais | article | CC BY-SA
+ressource: Wikipedia, Real-time bidding | https://en.wikipedia.org/wiki/Real-time_bidding | anglais | article | CC BY-SA

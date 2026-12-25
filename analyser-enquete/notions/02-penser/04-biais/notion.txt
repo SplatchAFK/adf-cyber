@@ -1,0 +1,12 @@
+titre: Les pièges de sa propre tête
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Wikipédia, Biais cognitif | https://fr.wikipedia.org/wiki/Biais_cognitif | français | article | CC BY-SA
+ressource: Wikipédia, Biais de confirmation | https://fr.wikipedia.org/wiki/Biais_de_confirmation | français | article | CC BY-SA
+ressource: Wikipédia, Ancrage (psychologie) | https://fr.wikipedia.org/wiki/Ancrage_(psychologie) | français | article | CC BY-SA
+ressource: Wikipedia, Cognitive bias | https://en.wikipedia.org/wiki/Cognitive_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Confirmation bias | https://en.wikipedia.org/wiki/Confirmation_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Anchoring effect | https://en.wikipedia.org/wiki/Anchoring_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, List of cognitive biases | https://en.wikipedia.org/wiki/List_of_cognitive_biases | anglais | article | CC BY-SA
+ressource: Wikipedia, Intelligence analysis | https://en.wikipedia.org/wiki/Intelligence_analysis | anglais | article | CC BY-SA

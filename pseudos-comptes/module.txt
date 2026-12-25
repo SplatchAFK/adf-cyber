@@ -2,7 +2,7 @@ id: pseudos-comptes
 genre: cursus
 nom: Pseudos et comptes
 description: Ce qu'un pseudo, une photo ou une adresse racontent.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: pseudo | Un pseudo
 groupe: contact | Adresses et numéros

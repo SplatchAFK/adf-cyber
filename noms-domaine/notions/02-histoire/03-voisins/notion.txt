@@ -1,0 +1,11 @@
+titre: Les sites de la même famille
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Hébergement mutualisé | https://fr.wikipedia.org/wiki/H%C3%A9bergement_mutualis%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Subdomain | https://en.wikipedia.org/wiki/Subdomain | anglais | article | CC BY-SA
+ressource: Wikipedia, Shared web hosting service | https://en.wikipedia.org/wiki/Shared_web_hosting_service | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual hosting | https://en.wikipedia.org/wiki/Virtual_hosting | anglais | article | CC BY-SA
+ressource: Wikipedia, Web analytics | https://en.wikipedia.org/wiki/Web_analytics | anglais | article | CC BY-SA
+ressource: Wikipedia, Certificate Transparency | https://en.wikipedia.org/wiki/Certificate_Transparency | anglais | article | CC BY-SA
+ressource: Wikipedia, Autonomous system (Internet) | https://en.wikipedia.org/wiki/Autonomous_system_(Internet) | anglais | article | CC BY-SA

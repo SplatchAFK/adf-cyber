@@ -1,7 +1,6 @@
 titre: Qui l'a réservé
 genre: liens
 
-ressource: Exposing the Invisible, le kit, Traduction non disponible | https://kit.exposingtheinvisible.org/fr/web.html | français | cours | CC BY-SA
 ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
 ressource: tldr, whois | https://github.com/tldr-pages/tldr/blob/main/pages/common/whois.md | anglais | exemples | CC BY
 ressource: Wikipédia, Whois | https://fr.wikipedia.org/wiki/Whois | français | article | CC BY-SA

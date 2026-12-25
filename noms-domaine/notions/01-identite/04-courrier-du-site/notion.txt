@@ -1,0 +1,11 @@
+titre: Ce que ses messages révèlent
+genre: liens
+
+ressource: Exposing the Invisible, the kit, How to See What’s Behind a Website | https://kit.exposingtheinvisible.org/en/web.html | anglais | cours | CC BY-SA
+ressource: tldr, dig | https://github.com/tldr-pages/tldr/blob/main/pages/common/dig.md | anglais | exemples | CC BY
+ressource: Wikipédia, Sender Policy Framework | https://fr.wikipedia.org/wiki/Sender_Policy_Framework | français | article | CC BY-SA
+ressource: Wikipédia, DomainKeys Identified Mail | https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail | français | article | CC BY-SA
+ressource: Wikipédia, DMARC | https://fr.wikipedia.org/wiki/DMARC | français | article | CC BY-SA
+ressource: Wikipedia, Email authentication | https://en.wikipedia.org/wiki/Email_authentication | anglais | article | CC BY-SA
+ressource: Wikipedia, Sender Policy Framework | https://en.wikipedia.org/wiki/Sender_Policy_Framework | anglais | article | CC BY-SA
+ressource: Wikipedia, MX record | https://en.wikipedia.org/wiki/MX_record | anglais | article | CC BY-SA

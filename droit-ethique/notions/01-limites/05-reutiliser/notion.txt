@@ -1,0 +1,12 @@
+titre: Réutiliser ce qui est à quelqu'un d'autre
+genre: liens
+
+ressource: Guides open source, Le côté légal de l'Open Source | https://opensource.guide/fr/legal/ | français | cours | CC BY
+ressource: Choose a License, Licenses | https://choosealicense.com/licenses/ | anglais | cours | CC BY
+ressource: Wikipédia, Licences Creative Commons | https://fr.wikipedia.org/wiki/Licences_Creative_Commons | français | article | CC BY-SA
+ressource: Wikipédia, Droit de courte citation | https://fr.wikipedia.org/wiki/Droit_de_courte_citation | français | article | CC BY-SA
+ressource: Wikipédia, Droit d'auteur | https://fr.wikipedia.org/wiki/Droit_d'auteur | français | article | CC BY-SA
+ressource: Wikipédia, Domaine public (propriété intellectuelle) | https://fr.wikipedia.org/wiki/Domaine_public_(propri%C3%A9t%C3%A9_intellectuelle) | français | article | CC BY-SA
+ressource: Wikipedia, Creative Commons license | https://en.wikipedia.org/wiki/Creative_Commons_license | anglais | article | CC BY-SA
+ressource: Wikipedia, Right to quote | https://en.wikipedia.org/wiki/Right_to_quote | anglais | article | CC BY-SA
+ressource: Wikipedia, Fair use | https://en.wikipedia.org/wiki/Fair_use | anglais | article | CC BY-SA

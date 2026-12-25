@@ -1,0 +1,10 @@
+titre: Remettre les faits dans l'ordre
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Programming Historian, Nettoyer ses données avec OpenRefine | https://programminghistorian.org/fr/lecons/nettoyer-ses-donnees-avec-openrefine | français | cours | CC BY
+ressource: Wikipédia, Chronologie | https://fr.wikipedia.org/wiki/Chronologie | français | article | CC BY-SA
+ressource: Wikipédia, Frise chronologique | https://fr.wikipedia.org/wiki/Frise_chronologique | français | article | CC BY-SA
+ressource: Wikipedia, Timeline | https://en.wikipedia.org/wiki/Timeline | anglais | article | CC BY-SA
+ressource: Wikipedia, Chronology | https://en.wikipedia.org/wiki/Chronology | anglais | article | CC BY-SA
+ressource: Wikipedia, Time | https://en.wikipedia.org/wiki/Time | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Séparer ses vies en ligne
+genre: liens
+
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Privacy Guides, Alias de courrier électronique | https://www.privacyguides.org/fr/email-aliasing/ | français | cours | CC BY-SA
+ressource: Wikipédia, Pseudonyme | https://fr.wikipedia.org/wiki/Pseudonyme | français | article | CC BY-SA
+ressource: Wikipédia, Anonymat sur Internet | https://fr.wikipedia.org/wiki/Anonymat_sur_Internet | français | article | CC BY-SA
+ressource: Wikipédia, Divulgation de données personnelles | https://fr.wikipedia.org/wiki/Divulgation_de_donn%C3%A9es_personnelles | français | article | CC BY-SA
+ressource: Wikipedia, Pseudonym | https://en.wikipedia.org/wiki/Pseudonym | anglais | article | CC BY-SA
+ressource: Wikipedia, Anonymity | https://en.wikipedia.org/wiki/Anonymity | anglais | article | CC BY-SA
+ressource: Wikipedia, Doxing | https://en.wikipedia.org/wiki/Doxing | anglais | article | CC BY-SA

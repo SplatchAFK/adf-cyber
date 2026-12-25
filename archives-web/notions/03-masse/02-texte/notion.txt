@@ -1,0 +1,11 @@
+titre: Rendre une image de texte cherchable
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Programming Historian, Working with batches of PDF files | https://programminghistorian.org/en/lessons/working-with-batches-of-pdf-files | anglais | cours | CC BY
+ressource: tldr, tesseract | https://github.com/tldr-pages/tldr/blob/main/pages/common/tesseract.md | anglais | exemples | CC BY
+ressource: tldr, pdftotext | https://github.com/tldr-pages/tldr/blob/main/pages/common/pdftotext.md | anglais | exemples | CC BY
+ressource: Wikipédia, Reconnaissance optique de caractères | https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res | français | article | CC BY-SA
+ressource: Wikipédia, Tesseract (logiciel) | https://fr.wikipedia.org/wiki/Tesseract_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Optical character recognition | https://en.wikipedia.org/wiki/Optical_character_recognition | anglais | article | CC BY-SA
+ressource: Wikipedia, Tesseract (software) | https://en.wikipedia.org/wiki/Tesseract_(software) | anglais | article | CC BY-SA

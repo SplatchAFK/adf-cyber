@@ -9,6 +9,8 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Autodéfense contre la surveillance | CC BY |
 | Awesome OSINT | CC BY-SA |
 | Exposing the Invisible | CC BY-SA |
+| LearnOSM | CC0 |
+| Manuel d'Audacity | CC BY |
 | Microsoft | MIT |
 | Privacy Guides | CC BY-SA |
 | Programming Historian | CC BY |

@@ -2,7 +2,7 @@ id: osint-debuter
 genre: cursus
 nom: Débuter en OSINT
 description: Trouver ce qui est public, avec méthode et sans rien forcer.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: comprendre | Comprendre
 groupe: commencer | Commencer

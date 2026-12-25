@@ -2,7 +2,7 @@ id: archives-web
 genre: cursus
 nom: Archiver le web
 description: Une page change ou disparaît : garde-la avant.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: retrouver | Retrouver
 groupe: garder | Garder

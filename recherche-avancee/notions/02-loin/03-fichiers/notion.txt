@@ -1,0 +1,11 @@
+titre: Trouver des documents et des données
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Recherche | https://kit.exposingtheinvisible.org/fr/search.html | français | cours | CC BY-SA
+ressource: Wikipédia, Données ouvertes | https://fr.wikipedia.org/wiki/Donn%C3%A9es_ouvertes | français | article | CC BY-SA
+ressource: Wikipédia, Data.gouv.fr | https://fr.wikipedia.org/wiki/Data.gouv.fr | français | article | CC BY-SA
+ressource: Wikipédia, Google hacking | https://fr.wikipedia.org/wiki/Google_hacking | français | article | CC BY-SA
+ressource: Wikipedia, Open data | https://en.wikipedia.org/wiki/Open_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Google Dataset Search | https://en.wikipedia.org/wiki/Google_Dataset_Search | anglais | article | CC BY-SA
+ressource: Wikipedia, Filename extension | https://en.wikipedia.org/wiki/Filename_extension | anglais | article | CC BY-SA
+ressource: Wikipedia, Google hacking | https://en.wikipedia.org/wiki/Google_hacking | anglais | article | CC BY-SA

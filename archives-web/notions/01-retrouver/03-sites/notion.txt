@@ -1,0 +1,12 @@
+titre: Garder un site entier
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: tldr, wget | https://github.com/tldr-pages/tldr/blob/main/pages/common/wget.md | anglais | exemples | CC BY
+ressource: tldr, httrack | https://github.com/tldr-pages/tldr/blob/main/pages/common/httrack.md | anglais | exemples | CC BY
+ressource: Wikipédia, Aspirateur de site web | https://fr.wikipedia.org/wiki/Aspirateur_de_site_web | français | article | CC BY-SA
+ressource: Wikipédia, Archivage du web | https://fr.wikipedia.org/wiki/Archivage_du_web | français | article | CC BY-SA
+ressource: Wikipédia, HTTrack | https://fr.wikipedia.org/wiki/HTTrack | français | article | CC BY-SA
+ressource: Wikipedia, Web archiving | https://en.wikipedia.org/wiki/Web_archiving | anglais | article | CC BY-SA
+ressource: Wikipedia, WARC (file format) | https://en.wikipedia.org/wiki/WARC_(file_format) | anglais | article | CC BY-SA
+ressource: Wikipedia, Web crawler | https://en.wikipedia.org/wiki/Web_crawler | anglais | article | CC BY-SA

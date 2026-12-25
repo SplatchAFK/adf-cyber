@@ -1,0 +1,12 @@
+titre: Et le son
+genre: liens
+
+ressource: Programming Historian, The Sound of Data (a gentle introduction to sonification for historians) | https://programminghistorian.org/en/lessons/sonification | anglais | cours | CC BY
+ressource: Manuel d'Audacity, Spectrogram View | https://manual.audacityteam.org/man/spectrogram_view.html | anglais | cours | CC BY
+ressource: Wikipédia, Spectrogramme | https://fr.wikipedia.org/wiki/Spectrogramme | français | article | CC BY-SA
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipédia, Audacity | https://fr.wikipedia.org/wiki/Audacity | français | article | CC BY-SA
+ressource: Wikipedia, Spectrogram | https://en.wikipedia.org/wiki/Spectrogram | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio forensics | https://en.wikipedia.org/wiki/Audio_forensics | anglais | article | CC BY-SA
+ressource: Wikipedia, Audio deepfake | https://en.wikipedia.org/wiki/Audio_deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Speech synthesis | https://en.wikipedia.org/wiki/Speech_synthesis | anglais | article | CC BY-SA
