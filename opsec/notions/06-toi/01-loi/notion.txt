@@ -1,4 +1,4 @@
-titre: Ce que dit la loi
+titre: Être anonyme, est-ce permis ?
 genre: liens
 
 ressource: Wikipédia, Anonymat sur Internet | https://fr.wikipedia.org/wiki/Anonymat_sur_Internet | français | cours | CC BY-SA

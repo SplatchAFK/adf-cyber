@@ -10,10 +10,10 @@ Dernière mise à jour : 30/12/2026. Licences lues sur ces pages :
 - https://guide.boum.org/ : Licence Art Libre, https://guide.boum.org/qui-parle.html
 - https://www.privacyguides.org/fr/ : CC BY-SA, https://github.com/privacyguides/privacyguides.org
 - https://archive.dni.gov/index.php/ncsc-what-we-do/operations-security : domaine public, https://www.usa.gov/government-copyright
-- https://wiki.nothing2hide.org/doku.php?id=protectionnumerique: : CC BY-SA, https://wiki.nothing2hide.org/doku.php?id=fr:start
 - https://www.eff.org/issues/ : CC BY, https://www.eff.org/copyright
 - https://coveryourtracks.eff.org/learn : CC BY, https://www.eff.org/copyright
 - https://tails.net/doc/ : GPL, https://tails.net/doc/about/license/index.fr.html
+- https://wiki.nothing2hide.org/doku.php?id=protectionnumerique: : CC BY-SA, https://wiki.nothing2hide.org/doku.php?id=fr:start
 - https://freedom.press/digisec/ : CC BY, https://freedom.press/digisec/guides/
 - https://programminghistorian.org/fr/lecons/ : CC BY, https://programminghistorian.org/fr/
 - https://github.com/psal/jstylo : BSD, https://github.com/psal/jstylo/blob/master/license.txt

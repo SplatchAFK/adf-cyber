@@ -1,4 +1,4 @@
-titre: Ton téléphone
+titre: Ce que ton téléphone envoie
 genre: liens
 
 ressource: Privacy Guides, Sur Android | https://www.privacyguides.org/fr/os/android-overview/ | français | cours | CC BY-SA
