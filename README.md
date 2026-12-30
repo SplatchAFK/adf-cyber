@@ -25,6 +25,7 @@ Une famille de modules de l'Atlas des fous : la sécurité et l'enquête en sour
 | `video-son` | Faire parler une vidéo |
 | `methode-enquete` | Mener une enquête |
 | `mots-de-passe` | Mots de passe et comptes |
+| `opsec` | OPSEC, rester invisible |
 | `pseudos-comptes` | Pseudos et comptes |
 | `hameconnage` | Reconnaître une arnaque |
 | `registres` | Registres publics |
@@ -35,6 +36,7 @@ Une famille de modules de l'Atlas des fous : la sécurité et l'enquête en sour
 | `suivre-argent` | Suivre l'argent |
 | `menaces-ouvertes` | Suivre les menaces |
 | `traces-numeriques` | Tes traces numériques |
+| `telemetrie` | La télémétrie |
 | `verifier-images` | Vérifier une image |
 | `verifier-info` | Vérifier une information |
 
