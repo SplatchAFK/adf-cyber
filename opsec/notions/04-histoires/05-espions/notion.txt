@@ -1,0 +1,12 @@
+titre: Les vieux trucs des espions
+genre: liens
+
+ressource: Wikipédia, Espion | https://fr.wikipedia.org/wiki/Espion | français | cours | CC BY-SA
+ressource: Wikipédia, Boîte aux lettres morte | https://fr.wikipedia.org/wiki/Bo%C3%AEte_aux_lettres_morte | français | article | CC BY-SA
+ressource: Wikipédia, Station de nombres | https://fr.wikipedia.org/wiki/Station_de_nombres | français | article | CC BY-SA
+ressource: Wikipédia, Agent dormant | https://fr.wikipedia.org/wiki/Agent_dormant | français | article | CC BY-SA
+ressource: Wikipédia, Cinq de Cambridge | https://fr.wikipedia.org/wiki/Cinq_de_Cambridge | français | article | CC BY-SA
+ressource: Wikipédia, Masque jetable | https://fr.wikipedia.org/wiki/Masque_jetable | français | article | CC BY-SA
+ressource: Wikipedia, Tradecraft | https://en.wikipedia.org/wiki/Tradecraft | anglais | article | CC BY-SA
+ressource: Wikipedia, Cover (intelligence gathering) | https://en.wikipedia.org/wiki/Cover_(intelligence_gathering) | anglais | article | CC BY-SA
+ressource: Wikipedia, Numbers station | https://en.wikipedia.org/wiki/Numbers_station | anglais | article | CC BY-SA

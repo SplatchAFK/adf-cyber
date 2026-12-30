@@ -1,0 +1,11 @@
+titre: Ton téléphone parle tout seul
+genre: liens
+
+ressource: Documentation de Tails, Anonymisation d'adresse MAC | https://tails.net/doc/first_steps/welcome_screen/mac_spoofing/index.fr.html | français | cours | GPL
+ressource: Autodéfense contre la surveillance, EFF, How to: Detect Bluetooth Trackers | https://ssd.eff.org/fr/module/how-to-detect-bluetooth-trackers | anglais | cours | CC BY
+ressource: Wikipédia, IMSI-catcher | https://fr.wikipedia.org/wiki/IMSI-catcher | français | article | CC BY-SA
+ressource: Wikipédia, Adresse MAC | https://fr.wikipedia.org/wiki/Adresse_MAC | français | article | CC BY-SA
+ressource: Wikipédia, Cage de Faraday | https://fr.wikipedia.org/wiki/Cage_de_Faraday | français | article | CC BY-SA
+ressource: Wikipedia, Mobile phone tracking | https://en.wikipedia.org/wiki/Mobile_phone_tracking | anglais | article | CC BY-SA
+ressource: Wikipedia, Prepaid mobile phone | https://en.wikipedia.org/wiki/Prepaid_mobile_phone | anglais | article | CC BY-SA
+ressource: ArchWiki, MAC address spoofing | https://wiki.archlinux.org/title/MAC_address_spoofing | anglais | référence | GNU FDL

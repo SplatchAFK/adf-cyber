@@ -1,0 +1,10 @@
+titre: Snowden et ses premiers messages
+genre: liens
+
+ressource: Freedom of the Press Foundation, Source protection | https://freedom.press/digisec/guides/source-protection/ | anglais | cours | CC BY
+ressource: Wikipédia, Citizenfour | https://fr.wikipedia.org/wiki/Citizenfour | français | article | CC BY-SA
+ressource: Wikipédia, Laura Poitras | https://fr.wikipedia.org/wiki/Laura_Poitras | français | article | CC BY-SA
+ressource: Wikipédia, Edward Snowden | https://fr.wikipedia.org/wiki/Edward_Snowden | français | article | CC BY-SA
+ressource: Wikipédia, Glenn Greenwald | https://fr.wikipedia.org/wiki/Glenn_Greenwald | français | article | CC BY-SA
+ressource: Freedom of the Press Foundation, The first time they reach out, protect sources from themselves | https://freedom.press/digisec/blog/first-time-they-reach-out-protect-sources-themselves/ | anglais | article | CC BY
+ressource: Wikipedia, Laura Poitras | https://en.wikipedia.org/wiki/Laura_Poitras | anglais | article | CC BY-SA

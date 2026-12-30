@@ -1,0 +1,10 @@
+titre: Se faire oublier
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : gérer votre empreinte numérique | https://ssd.eff.org/fr/module/guide-pratique-gerer-votre-empreinte-numerique | français | cours | CC BY
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Privacy Guides, Suppression de compte | https://www.privacyguides.org/fr/basics/account-deletion/ | français | cours | CC BY-SA
+ressource: Wikipédia, Droit à l'oubli | https://fr.wikipedia.org/wiki/Droit_%C3%A0_l'oubli | français | article | CC BY-SA
+ressource: Wikipedia, Data broker | https://en.wikipedia.org/wiki/Data_broker | anglais | article | CC BY-SA
+ressource: Wikipedia, Right to be forgotten | https://en.wikipedia.org/wiki/Right_to_be_forgotten | anglais | article | CC BY-SA
+ressource: Privacy Guides, Services de suppression de données | https://www.privacyguides.org/fr/data-broker-removals/ | français | outil | CC BY-SA

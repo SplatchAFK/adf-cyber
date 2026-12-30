@@ -1,0 +1,11 @@
+titre: Se cacher dans la foule
+genre: liens
+
+ressource: Cover Your Tracks, comprendre le résultat | https://coveryourtracks.eff.org/learn | anglais | cours | CC BY
+ressource: Wikipédia, Confidentialité différentielle | https://fr.wikipedia.org/wiki/Confidentialit%C3%A9_diff%C3%A9rentielle | français | article | CC BY-SA
+ressource: Wikipedia, K-anonymity | https://en.wikipedia.org/wiki/K-anonymity | anglais | article | CC BY-SA
+ressource: Wikipedia, Data re-identification | https://en.wikipedia.org/wiki/Data_re-identification | anglais | article | CC BY-SA
+ressource: Wikipedia, Quasi-identifier | https://en.wikipedia.org/wiki/Quasi-identifier | anglais | article | CC BY-SA
+ressource: Wikipedia, Latanya Sweeney | https://en.wikipedia.org/wiki/Latanya_Sweeney | anglais | article | CC BY-SA
+ressource: Wikipedia, AOL search log release | https://en.wikipedia.org/wiki/AOL_search_log_release | anglais | article | CC BY-SA
+ressource: Wikipedia, Netflix Prize | https://en.wikipedia.org/wiki/Netflix_Prize | anglais | article | CC BY-SA

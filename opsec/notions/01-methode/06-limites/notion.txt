@@ -1,0 +1,11 @@
+titre: Invisible pour de vrai ?
+genre: liens
+
+ressource: Guide d'autodéfense numérique, Quelques illusions de sécurité | https://guide.boum.org/hors-connexions-comprendre-illusions-de-securite.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Confiance et réduction des risques | https://guide.boum.org/hors-connexions-choisir-des-reponses-adaptees-confiance-et-rdr.html | français | cours | Licence Art Libre
+ressource: Documentation de Tails, Avertissements : Tails est sûr mais pas magique ! | https://tails.net/doc/about/warnings/index.fr.html | français | cours | GPL
+ressource: Privacy Guides, Idées reçues | https://www.privacyguides.org/fr/basics/common-misconceptions/ | français | cours | CC BY-SA
+ressource: Nothing2Hide, Protection numérique : les bases | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:lesbases | français | cours | CC BY-SA
+ressource: Wikipédia, Rien à cacher (argument) | https://fr.wikipedia.org/wiki/Rien_%C3%A0_cacher_(argument) | français | article | CC BY-SA
+ressource: Wikipédia, Sécurité par l'obscurité | https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_par_l'obscurit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Principe de Kerckhoffs | https://fr.wikipedia.org/wiki/Principe_de_Kerckhoffs | français | article | CC BY-SA

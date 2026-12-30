@@ -1,0 +1,10 @@
+titre: Windows
+genre: liens
+
+ressource: Privacy Guides, Aperçu de Windows | https://www.privacyguides.org/fr/os/windows/ | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Windows | https://securityinabox.org/fr/phones-and-computers/windows | français | cours | CC BY-SA
+ressource: Privacy Guides, Paramètres de stratégie de groupe | https://www.privacyguides.org/fr/os/windows/group-policies/ | français | cours | CC BY-SA
+ressource: Wikipédia, Windows 10 | https://fr.wikipedia.org/wiki/Windows_10 | français | article | CC BY-SA
+ressource: Wikipédia, Windows 11 | https://fr.wikipedia.org/wiki/Windows_11 | français | article | CC BY-SA
+ressource: Wikipedia, Windows Error Reporting | https://en.wikipedia.org/wiki/Windows_Error_Reporting | anglais | article | CC BY-SA
+ressource: Documentation de PowerShell, À propos de la télémétrie | https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_telemetry | français | référence | CC BY

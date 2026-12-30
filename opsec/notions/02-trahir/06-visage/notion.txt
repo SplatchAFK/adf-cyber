@@ -1,0 +1,10 @@
+titre: Ton visage et ta démarche
+genre: liens
+
+ressource: Privacy Guides, Caviardage de données et de métadonnées | https://www.privacyguides.org/fr/data-redaction/ | français | cours | CC BY-SA
+ressource: Wikipédia, Système de reconnaissance faciale | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_reconnaissance_faciale | français | article | CC BY-SA
+ressource: Wikipédia, Vidéosurveillance | https://fr.wikipedia.org/wiki/Vid%C3%A9osurveillance | français | article | CC BY-SA
+ressource: Wikipédia, Vidéosurveillance algorithmique | https://fr.wikipedia.org/wiki/Vid%C3%A9osurveillance_algorithmique | français | article | CC BY-SA
+ressource: Wikipédia, Lecture automatisée de plaques d'immatriculation | https://fr.wikipedia.org/wiki/Lecture_automatis%C3%A9e_de_plaques_d'immatriculation | français | article | CC BY-SA
+ressource: Wikipedia, Gait analysis | https://en.wikipedia.org/wiki/Gait_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer vision dazzle | https://en.wikipedia.org/wiki/Computer_vision_dazzle | anglais | article | CC BY-SA

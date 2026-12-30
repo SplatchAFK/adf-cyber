@@ -1,0 +1,11 @@
+titre: Un tableau de bord et des alertes
+genre: liens
+
+ressource: Documentation de Prometheus, Visualizing metrics using Grafana | https://prometheus.io/docs/tutorials/visualizing_metrics_using_grafana/ | anglais | cours | Apache 2.0
+ressource: Documentation de Prometheus, Instrumentation | https://prometheus.io/docs/practices/instrumentation/ | anglais | cours | Apache 2.0
+ressource: Documentation de Prometheus, Alerting | https://prometheus.io/docs/practices/alerting/ | anglais | cours | Apache 2.0
+ressource: School of SRE, Proactive monitoring using alerts | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/alerts/ | anglais | cours | CC BY
+ressource: Wikipédia, Grafana | https://fr.wikipedia.org/wiki/Grafana | français | article | CC BY-SA
+ressource: Wikipedia, Service-level objective | https://en.wikipedia.org/wiki/Service-level_objective | anglais | article | CC BY-SA
+ressource: Grafana, dessiner des tableaux de bord | https://github.com/grafana/grafana | anglais | outil | AGPL
+ressource: Netdata, surveiller sa machine en direct | https://github.com/netdata/netdata | anglais | outil | GPL

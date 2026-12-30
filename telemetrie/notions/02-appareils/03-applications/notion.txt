@@ -1,0 +1,10 @@
+titre: Les mouchards dans les applications
+genre: liens
+
+ressource: Privacy Guides, Obtenir des applications | https://www.privacyguides.org/fr/android/obtaining-apps/ | français | cours | CC BY-SA
+ressource: Wikipédia, Exodus Privacy | https://fr.wikipedia.org/wiki/Exodus_Privacy | français | article | CC BY-SA
+ressource: Wikipédia, Kit de développement | https://fr.wikipedia.org/wiki/Kit_de_d%C3%A9veloppement | français | article | CC BY-SA
+ressource: Wikipedia, Software development kit | https://en.wikipedia.org/wiki/Software_development_kit | anglais | article | CC BY-SA
+ressource: Exodus, trouver les mouchards d'une application | https://github.com/Exodus-Privacy/exodus | anglais | outil | AGPL
+ressource: Exodus-standalone, analyser une application chez soi | https://github.com/Exodus-Privacy/exodus-standalone | anglais | outil | AGPL
+ressource: TrackerControl, voir et couper les mouchards sur Android | https://github.com/TrackerControl/tracker-control-android | anglais | outil | GPL

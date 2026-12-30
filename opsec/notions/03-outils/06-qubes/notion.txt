@@ -1,0 +1,11 @@
+titre: Un ordinateur en plusieurs morceaux
+genre: liens
+
+ressource: Privacy Guides, Sur Qubes | https://www.privacyguides.org/fr/os/qubes-overview/ | français | cours | CC BY-SA
+ressource: Guide d'autodéfense numérique, Installer et utiliser un système virtualisé | https://guide.boum.org/hors-connexions-outils-utiliser-un-systeme-virtualise.html | français | cours | Licence Art Libre
+ressource: Documentation de Qubes OS, Introduction | https://github.com/QubesOS/qubes-doc/blob/main/introduction/intro.rst | anglais | cours | GPL
+ressource: Documentation de Qubes OS, How to organize your qubes | https://github.com/QubesOS/qubes-doc/blob/main/user/how-to-guides/how-to-organize-your-qubes.rst | anglais | cours | GPL
+ressource: Wikipédia, Qubes OS | https://fr.wikipedia.org/wiki/Qubes_OS | français | article | CC BY-SA
+ressource: Wikipédia, Whonix | https://fr.wikipedia.org/wiki/Whonix | français | article | CC BY-SA
+ressource: Wikipédia, Air gap | https://fr.wikipedia.org/wiki/Air_gap | français | article | CC BY-SA
+ressource: Wikipedia, Qubes OS | https://en.wikipedia.org/wiki/Qubes_OS | anglais | article | CC BY-SA

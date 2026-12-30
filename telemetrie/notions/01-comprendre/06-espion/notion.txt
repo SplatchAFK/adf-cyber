@@ -1,0 +1,10 @@
+titre: Utile ou espion ?
+genre: liens
+
+ressource: EFF, Behind the One-Way Mirror: A Deep Dive Into the Technology of Corporate Surveillance | https://www.eff.org/wp/behind-the-one-way-mirror | anglais | cours | CC BY
+ressource: Wikipédia, Logiciel espion | https://fr.wikipedia.org/wiki/Logiciel_espion | français | article | CC BY-SA
+ressource: Wikipédia, Pistage web | https://fr.wikipedia.org/wiki/Pistage_web | français | article | CC BY-SA
+ressource: Wikipédia, Pixel espion | https://fr.wikipedia.org/wiki/Pixel_espion | français | article | CC BY-SA
+ressource: Wikipédia, Économie de la surveillance | https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_surveillance | français | article | CC BY-SA
+ressource: Wikipedia, Web beacon | https://en.wikipedia.org/wiki/Web_beacon | anglais | article | CC BY-SA
+ressource: Wikipedia, Data broker | https://en.wikipedia.org/wiki/Data_broker | anglais | article | CC BY-SA

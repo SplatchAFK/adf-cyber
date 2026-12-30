@@ -1,0 +1,10 @@
+titre: Noyer le poisson
+genre: liens
+
+ressource: Wikipédia, Offuscation | https://fr.wikipedia.org/wiki/Offuscation | français | cours | CC BY-SA
+ressource: Wikipédia, Stéganographie | https://fr.wikipedia.org/wiki/St%C3%A9ganographie | français | article | CC BY-SA
+ressource: Wikipédia, Déni plausible | https://fr.wikipedia.org/wiki/D%C3%A9ni_plausible | français | article | CC BY-SA
+ressource: Wikipedia, Plausible deniability | https://en.wikipedia.org/wiki/Plausible_deniability | anglais | article | CC BY-SA
+ressource: Wikipedia, AdNauseam | https://en.wikipedia.org/wiki/AdNauseam | anglais | article | CC BY-SA
+ressource: Wikipedia, Helen Nissenbaum | https://en.wikipedia.org/wiki/Helen_Nissenbaum | anglais | article | CC BY-SA
+ressource: Wikipedia, Covert channel | https://en.wikipedia.org/wiki/Covert_channel | anglais | article | CC BY-SA

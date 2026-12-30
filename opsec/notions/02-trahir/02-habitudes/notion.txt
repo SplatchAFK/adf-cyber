@@ -1,0 +1,10 @@
+titre: Tes horaires et tes habitudes
+genre: liens
+
+ressource: Documentation de Tails, Limites du réseau Tor | https://tails.net/doc/about/warnings/tor/index.fr.html | français | cours | GPL
+ressource: Documentation de Tails, Pourquoi l'heure indiquée n'est pas la bonne ? | https://tails.net/doc/first_steps/desktop/time/index.fr.html | français | cours | GPL
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : gérer votre empreinte numérique | https://ssd.eff.org/fr/module/guide-pratique-gerer-votre-empreinte-numerique | français | cours | CC BY
+ressource: Wikipédia, Strava | https://fr.wikipedia.org/wiki/Strava | français | article | CC BY-SA
+ressource: Wikipédia, Géolocalisation | https://fr.wikipedia.org/wiki/G%C3%A9olocalisation | français | article | CC BY-SA
+ressource: Wikipedia, Pattern-of-life analysis | https://en.wikipedia.org/wiki/Pattern-of-life_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Traffic analysis | https://en.wikipedia.org/wiki/Traffic_analysis | anglais | article | CC BY-SA

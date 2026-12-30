@@ -1,0 +1,10 @@
+titre: Des nouvelles de l'espace
+genre: liens
+
+ressource: NASA, comment on parle à une sonde | https://science.nasa.gov/learn/basics-of-space-flight/chapter10-1/ | anglais | cours | domaine public
+ressource: Wikipédia, Deep Space Network | https://fr.wikipedia.org/wiki/Deep_Space_Network | français | article | CC BY-SA
+ressource: Wikipédia, Voyager 1 | https://fr.wikipedia.org/wiki/Voyager_1 | français | article | CC BY-SA
+ressource: Wikipédia, Spoutnik 1 | https://fr.wikipedia.org/wiki/Spoutnik_1 | français | article | CC BY-SA
+ressource: Wiki de SatNOGS, Un réseau d'antennes ouvert à tout le monde | https://wiki.satnogs.org/Main_Page | anglais | référence | CC BY-SA
+ressource: NASA, les antennes qui parlent aux sondes, en direct | https://eyes.nasa.gov/apps/dsn-now/ | anglais | outil | domaine public
+ressource: Radiosonde_auto_rx, écouter un ballon météo | https://github.com/projecthorus/radiosonde_auto_rx | anglais | outil | GPL

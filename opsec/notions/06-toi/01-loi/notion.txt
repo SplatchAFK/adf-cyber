@@ -1,0 +1,9 @@
+titre: Ce que dit la loi
+genre: liens
+
+ressource: Wikipédia, Anonymat sur Internet | https://fr.wikipedia.org/wiki/Anonymat_sur_Internet | français | cours | CC BY-SA
+ressource: Wikipédia, Pseudonyme | https://fr.wikipedia.org/wiki/Pseudonyme | français | article | CC BY-SA
+ressource: Wikipédia, Usurpation d'identité | https://fr.wikipedia.org/wiki/Usurpation_d'identit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Divulgation de données personnelles | https://fr.wikipedia.org/wiki/Divulgation_de_donn%C3%A9es_personnelles | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Loi pour la confiance dans l'économie numérique | https://fr.wikipedia.org/wiki/Loi_pour_la_confiance_dans_l'%C3%A9conomie_num%C3%A9rique | français | article | CC BY-SA

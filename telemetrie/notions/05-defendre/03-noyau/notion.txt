@@ -1,0 +1,11 @@
+titre: Regarder dans le noyau
+genre: liens
+
+ressource: eBPF.io, Comprendre eBPF | https://ebpf.io/fr-fr/what-is-ebpf/ | français | cours | CC BY
+ressource: Documentation de Falco, The Falco Project | https://falco.org/docs/ | anglais | cours | CC BY
+ressource: Documentation de Falco, Getting Started | https://falco.org/docs/getting-started/ | anglais | cours | CC BY
+ressource: Wikipédia, Berkeley Packet Filter | https://fr.wikipedia.org/wiki/Berkeley_Packet_Filter | français | article | CC BY-SA
+ressource: Wikipedia, EBPF | https://en.wikipedia.org/wiki/EBPF | anglais | article | CC BY-SA
+ressource: Wikipedia, DTrace | https://en.wikipedia.org/wiki/DTrace | anglais | article | CC BY-SA
+ressource: ArchWiki, Audit framework | https://wiki.archlinux.org/title/Audit_framework | anglais | référence | GNU FDL
+ressource: Bpftrace, poser une question au noyau | https://github.com/bpftrace/bpftrace | anglais | outil | Apache 2.0

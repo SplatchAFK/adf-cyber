@@ -1,0 +1,9 @@
+titre: Sysmon, l'œil de Windows
+genre: liens
+
+ressource: Sysinternals, Sysmon, et tous ses événements | https://learn.microsoft.com/fr-fr/sysinternals/downloads/sysmon | français | cours | CC BY
+ressource: Wikipedia, Event Viewer | https://en.wikipedia.org/wiki/Event_Viewer | anglais | article | CC BY-SA
+ressource: Wikipedia, Sysinternals | https://en.wikipedia.org/wiki/Sysinternals | anglais | article | CC BY-SA
+ressource: Documentation de PowerShell, Get-WinEvent | https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.diagnostics/get-winevent | français | référence | CC BY
+ressource: Sysinternals, Process Monitor, tout ce que fait un programme | https://learn.microsoft.com/fr-fr/sysinternals/downloads/procmon | français | outil | CC BY
+ressource: Sysinternals, Autoruns, ce qui démarre tout seul | https://learn.microsoft.com/fr-fr/sysinternals/downloads/autoruns | français | outil | CC BY

@@ -1,0 +1,12 @@
+titre: Ton accord, ou pas
+genre: liens
+
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | cours | CC BY-SA
+ressource: MDN, Sec-GPC header | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-GPC | anglais | cours | CC BY-SA
+ressource: Wikipédia, Directive ePrivacy | https://fr.wikipedia.org/wiki/Directive_ePrivacy | français | article | CC BY-SA
+ressource: Wikipédia, Opt in | https://fr.wikipedia.org/wiki/Opt_in | français | article | CC BY-SA
+ressource: Wikipédia, Opt-out (marketing) | https://fr.wikipedia.org/wiki/Opt-out_(marketing) | français | article | CC BY-SA
+ressource: Wikipédia, Dark pattern | https://fr.wikipedia.org/wiki/Dark_pattern | français | article | CC BY-SA
+ressource: Wikipédia, Do Not Track | https://fr.wikipedia.org/wiki/Do_Not_Track | français | article | CC BY-SA
+ressource: Wikipédia, Protection de la vie privée dès la conception | https://fr.wikipedia.org/wiki/Protection_de_la_vie_priv%C3%A9e_d%C3%A8s_la_conception | français | article | CC BY-SA
+ressource: Wikipedia, Global Privacy Control | https://en.wikipedia.org/wiki/Global_Privacy_Control | anglais | article | CC BY-SA

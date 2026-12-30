@@ -1,0 +1,11 @@
+titre: Des sites sans adresse
+genre: liens
+
+ressource: Communauté Tor, Comment fonctionnent les services onion ? | https://community.torproject.org/fr/onion-services/overview/ | français | cours | CC BY
+ressource: Guide d'autodéfense numérique, Utiliser OnionShare | https://guide.boum.org/en-ligne-outils-utiliser-onionshare.html | français | cours | Licence Art Libre
+ressource: Documentation de Tails, Partager des fichiers, des sites web et des salons de discussion avec OnionShare | https://tails.net/doc/anonymous_internet/onionshare/index.fr.html | français | cours | GPL
+ressource: Nothing2Hide, DarkNet | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:darknet | français | cours | CC BY-SA
+ressource: Wikipédia, .onion | https://fr.wikipedia.org/wiki/.onion | français | article | CC BY-SA
+ressource: Wikipédia, Darknet | https://fr.wikipedia.org/wiki/Darknet | français | article | CC BY-SA
+ressource: Projet Tor, Understanding .onion addresses and how onion services work | https://support.torproject.org/about-tor/onion-services/what-is-a-dot-onion/ | anglais | référence | CC BY
+ressource: OnionShare, partager sans intermédiaire | https://github.com/onionshare/onionshare | anglais | outil | GPL

@@ -1,0 +1,10 @@
+titre: Les logiciels libres aussi
+genre: liens
+
+ressource: Privacy Guides, Sur Linux | https://www.privacyguides.org/fr/os/linux-overview/ | français | cours | CC BY-SA
+ressource: Wiki de la communauté KDE, Policies/Telemetry Policy | https://community.kde.org/Policies/Telemetry_Policy | anglais | cours | CC BY-SA
+ressource: Documentation de Go, Telemetry in Go 1.23 and beyond | https://go.dev/blog/gotelemetry | anglais | cours | CC BY
+ressource: Wikipédia, Audacity | https://fr.wikipedia.org/wiki/Audacity | français | article | CC BY-SA
+ressource: Wikipédia, Ubuntu (système d'exploitation) | https://fr.wikipedia.org/wiki/Ubuntu_(syst%C3%A8me_d'exploitation) | français | article | CC BY-SA
+ressource: Wikipédia, Mozilla Firefox | https://fr.wikipedia.org/wiki/Mozilla_Firefox | français | article | CC BY-SA
+ressource: ArchWiki, Pkgstats | https://wiki.archlinux.org/title/Pkgstats | anglais | référence | GNU FDL

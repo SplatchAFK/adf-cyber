@@ -1,0 +1,9 @@
+titre: Les outils de développement
+genre: liens
+
+ressource: Documentation de .NET, Télémétrie du Kit de développement logiciel (SDK) .NET et de l’interface CLI .NET | https://learn.microsoft.com/fr-fr/dotnet/core/tools/telemetry | français | cours | CC BY
+ressource: Documentation de VS Code, Telemetry | https://code.visualstudio.com/docs/configure/telemetry | anglais | cours | CC BY
+ressource: Documentation de Go, Go Telemetry | https://go.dev/doc/telemetry | anglais | cours | CC BY
+ressource: Documentation de Homebrew, Anonymous Analytics | https://docs.brew.sh/Analytics | anglais | article | BSD
+ressource: Documentation de PowerShell, À propos de la télémétrie | https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_telemetry | français | référence | CC BY
+ressource: Toptout, couper la télémétrie des outils | https://github.com/beatcracker/toptout | anglais | outil | MIT

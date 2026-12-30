@@ -1,0 +1,11 @@
+titre: De petits détails mis bout à bout
+genre: liens
+
+ressource: Guide d'autodéfense numérique, Traces à tous les étages | https://guide.boum.org/hors-connexions-comprendre-traces-a-tous-les-etages.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Traces sur toute la ligne | https://guide.boum.org/en-ligne-comprendre-traces-sur-toute-la-ligne.html | français | cours | Licence Art Libre
+ressource: Autodéfense contre la surveillance, EFF, Pourquoi les métadonnées de communication sont importantes | https://ssd.eff.org/fr/module/voici-pourquoi-les-m%C3%A9tadonn%C3%A9es-sont-importantes | français | cours | CC BY
+ressource: Nothing2Hide, Métadonnées : vos fichiers parlent pour vous | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:meta-donneesl | français | cours | CC BY-SA
+ressource: Wikipédia, Métadonnée | https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Exchangeable image file format | https://fr.wikipedia.org/wiki/Exchangeable_image_file_format | français | article | CC BY-SA
+ressource: Freedom of the Press Foundation, Everything you wanted to know about media metadata, but were afraid to ask | https://freedom.press/digisec/blog/everything-you-wanted-know-about-media-metadata-were-afraid-ask/ | anglais | article | CC BY
+ressource: Wikipedia, Data re-identification | https://en.wikipedia.org/wiki/Data_re-identification | anglais | article | CC BY-SA

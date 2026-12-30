@@ -1,0 +1,13 @@
+titre: Parler sans laisser de liste
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Communiquer avec les autres | https://ssd.eff.org/fr/module/communiquer-avec-autrui | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique: utiliser Signal | https://ssd.eff.org/fr/module/guide-pratique-utiliser-signal | français | cours | CC BY
+ressource: Security in a Box, Utilisez les applications de messagerie de façon plus sécurisée | https://securityinabox.org/fr/communication/secure-chat | français | cours | CC BY-SA
+ressource: Privacy Guides, Types de réseaux de communication | https://www.privacyguides.org/fr/advanced/communication-network-types/ | français | cours | CC BY-SA
+ressource: Wikipédia, Signal (application) | https://fr.wikipedia.org/wiki/Signal_(application) | français | article | CC BY-SA
+ressource: Wikipédia, Off-the-Record Messaging | https://fr.wikipedia.org/wiki/Off-the-Record_Messaging | français | article | CC BY-SA
+ressource: Freedom of the Press Foundation, Locking down Signal | https://freedom.press/digisec/blog/locking-down-signal/ | anglais | article | CC BY
+ressource: Wikipedia, Briar (software) | https://en.wikipedia.org/wiki/Briar_(software) | anglais | article | CC BY-SA
+ressource: Privacy Guides, Communication en temps réel | https://www.privacyguides.org/fr/real-time-communication/ | français | outil | CC BY-SA
+ressource: Briar, des messages sans serveur | https://github.com/briar/briar | anglais | outil | GPL

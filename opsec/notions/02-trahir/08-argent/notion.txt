@@ -1,0 +1,10 @@
+titre: L'argent laisse une trace
+genre: liens
+
+ressource: Privacy Guides, Paiements privés | https://www.privacyguides.org/fr/advanced/payments/ | français | cours | CC BY-SA
+ressource: Bitcoin.org, Protéger votre confidentialité | https://bitcoin.org/fr/proteger-votre-vie-privee | français | cours | MIT
+ressource: Wikipédia, Bitcoin | https://fr.wikipedia.org/wiki/Bitcoin | français | article | CC BY-SA
+ressource: Wikipédia, Monero | https://fr.wikipedia.org/wiki/Monero | français | article | CC BY-SA
+ressource: Wikipédia, Monnaie fiduciaire | https://fr.wikipedia.org/wiki/Monnaie_fiduciaire | français | article | CC BY-SA
+ressource: Wikipedia, Blockchain analysis | https://en.wikipedia.org/wiki/Blockchain_analysis | anglais | article | CC BY-SA
+ressource: Privacy Guides, Crypto-monnaie | https://www.privacyguides.org/fr/cryptocurrency/ | français | outil | CC BY-SA

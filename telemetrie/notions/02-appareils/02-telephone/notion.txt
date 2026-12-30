@@ -1,0 +1,10 @@
+titre: Ton téléphone
+genre: liens
+
+ressource: Privacy Guides, Sur Android | https://www.privacyguides.org/fr/os/android-overview/ | français | cours | CC BY-SA
+ressource: Privacy Guides, iOS | https://www.privacyguides.org/fr/os/ios-overview/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : découvrir les paramètres de confidentialité et de sécurité Android | https://ssd.eff.org/fr/module/guide-pratique-decouvrir-les-parametres-de-confidentialite-et-de-securite-android | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : découvrir les paramètres de confidentialité et de sécurité de l'iPhone | https://ssd.eff.org/fr/module/guide-pratique-decouvrir-les-parametres-de-confidentialite-et-de-securite-de-l-iphone | français | cours | CC BY
+ressource: Android Developers, Bonnes pratiques pour les identifiants uniques | https://developer.android.com/identity/user-data-ids?hl=fr | français | cours | CC BY
+ressource: EFF, How to Disable Ad ID Tracking on iOS and Android, and Why You Should Do It Now | https://www.eff.org/deeplinks/2022/05/how-disable-ad-id-tracking-ios-and-android-and-why-you-should-do-it-now | anglais | article | CC BY
+ressource: Wikipedia, Identifier for Advertisers | https://en.wikipedia.org/wiki/Identifier_for_Advertisers | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Donner un fichier sans se donner
+genre: liens
+
+ressource: Guide d'autodéfense numérique, Nettoyer les métadonnées d’un document | https://guide.boum.org/hors-connexions-outils-nettoyer-des-metadonnees.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Cas d’usage : publier un document | https://guide.boum.org/en-ligne-choisir-des-reponses-adaptees-cas-d-usage-publier-un-document.html | français | cours | Licence Art Libre
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Privacy Guides, Caviardage de données et de métadonnées | https://www.privacyguides.org/fr/data-redaction/ | français | cours | CC BY-SA
+ressource: Mat2, enlever les métadonnées | https://github.com/jvoisin/mat2 | anglais | outil | LGPL
+ressource: Dangerzone, ouvrir un document douteux sans risque | https://github.com/freedomofpress/dangerzone | anglais | outil | AGPL
+ressource: ExifTool, lire toutes les métadonnées | https://github.com/exiftool/exiftool | anglais | outil | GPL

@@ -1,0 +1,11 @@
+titre: Une vie par usage
+genre: liens
+
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Guide d'autodéfense numérique, Identités contextuelles | https://guide.boum.org/en-ligne-comprendre-identites.html | français | cours | Licence Art Libre
+ressource: Wikipédia, Besoin d'en connaître | https://fr.wikipedia.org/wiki/Besoin_d'en_conna%C3%AEtre | français | article | CC BY-SA
+ressource: Wikipédia, Pseudonyme | https://fr.wikipedia.org/wiki/Pseudonyme | français | article | CC BY-SA
+ressource: Wikipédia, Faux-nez | https://fr.wikipedia.org/wiki/Faux-nez | français | article | CC BY-SA
+ressource: Wikipedia, Compartmentalization (information security) | https://en.wikipedia.org/wiki/Compartmentalization_(information_security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Clandestine cell system | https://en.wikipedia.org/wiki/Clandestine_cell_system | anglais | article | CC BY-SA
+ressource: Privacy Guides, Alias de courrier électronique | https://www.privacyguides.org/fr/email-aliasing/ | français | outil | CC BY-SA

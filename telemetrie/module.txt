@@ -1,0 +1,11 @@
+id: telemetrie
+genre: cursus
+nom: La télémétrie
+description: Ce que tes appareils racontent sur toi : le voir, le couper, et t'en servir à ton tour.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comprendre
+groupe: appareils | Ce que racontent tes appareils
+groupe: couper | Voir et couper
+groupe: mesurer | Mesurer ses propres programmes
+groupe: defendre | La télémétrie qui protège

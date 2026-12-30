@@ -1,0 +1,10 @@
+titre: Le réseau raconte aussi
+genre: liens
+
+ressource: Documentation de Zeek, About Zeek | https://github.com/zeek/zeek-docs/blob/master/about.rst | anglais | cours | CC BY
+ressource: Documentation de Zeek, Quickstart | https://github.com/zeek/zeek-docs/blob/master/quickstart.rst | anglais | cours | CC BY
+ressource: Documentation de Zeek, Conn.log, le journal des connexions | https://github.com/zeek/zeek-docs/blob/master/logs/conn.rst | anglais | cours | CC BY
+ressource: Wikipédia, NetFlow | https://fr.wikipedia.org/wiki/NetFlow | français | article | CC BY-SA
+ressource: Wikipédia, Simple Network Management Protocol | https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol | français | article | CC BY-SA
+ressource: Wikipedia, Zeek | https://en.wikipedia.org/wiki/Zeek | anglais | article | CC BY-SA
+ressource: Wikipedia, NetFlow | https://en.wikipedia.org/wiki/NetFlow | anglais | article | CC BY-SA

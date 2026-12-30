@@ -1,0 +1,9 @@
+titre: Ta télé et tes enceintes
+genre: liens
+
+ressource: Wikipédia, Téléviseur connecté | https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9viseur_connect%C3%A9 | français | cours | CC BY-SA
+ressource: Wikipédia, Enceinte connectée | https://fr.wikipedia.org/wiki/Enceinte_connect%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Assistant personnel intelligent | https://fr.wikipedia.org/wiki/Assistant_personnel_intelligent | français | article | CC BY-SA
+ressource: Wikipédia, Domotique | https://fr.wikipedia.org/wiki/Domotique | français | article | CC BY-SA
+ressource: Wikipedia, Automatic content recognition | https://en.wikipedia.org/wiki/Automatic_content_recognition | anglais | article | CC BY-SA
+ressource: Wikipedia, Smart TV | https://en.wikipedia.org/wiki/Smart_TV | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Des points jaunes sur tes feuilles
+genre: liens
+
+ressource: EFF, Printer Tracking | https://www.eff.org/issues/printers | anglais | cours | CC BY
+ressource: Wikipédia, Code d'identification de machine | https://fr.wikipedia.org/wiki/Code_d'identification_de_machine | français | article | CC BY-SA
+ressource: Wikipédia, Stéganographie | https://fr.wikipedia.org/wiki/St%C3%A9ganographie | français | article | CC BY-SA
+ressource: Wikipédia, Reality Winner | https://fr.wikipedia.org/wiki/Reality_Winner | français | article | CC BY-SA
+ressource: EFF, List of Printers Which Do or Do Not Display Tracking Dots | https://www.eff.org/pages/list-printers-which-do-or-do-not-display-tracking-dots | anglais | article | CC BY
+ressource: Wikipedia, Printer tracking dots | https://en.wikipedia.org/wiki/Printer_tracking_dots | anglais | article | CC BY-SA
+ressource: Wikipedia, Reality Winner | https://en.wikipedia.org/wiki/Reality_Winner | anglais | article | CC BY-SA

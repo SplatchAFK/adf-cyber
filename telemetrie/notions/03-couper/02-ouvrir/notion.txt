@@ -1,0 +1,10 @@
+titre: Ouvrir un échange chiffré
+genre: liens
+
+ressource: Documentation de mitmproxy, Getting Started | https://docs.mitmproxy.org/stable/overview/getting-started/ | anglais | cours | MIT
+ressource: Documentation de mitmproxy, How mitmproxy works | https://docs.mitmproxy.org/stable/concepts/how-mitmproxy-works/ | anglais | cours | MIT
+ressource: Documentation de mitmproxy, About Certificates | https://docs.mitmproxy.org/stable/concepts/certificates/ | anglais | cours | MIT
+ressource: Wikipédia, Attaque de l'homme du milieu | https://fr.wikipedia.org/wiki/Attaque_de_l'homme_du_milieu | français | article | CC BY-SA
+ressource: Wikipédia, Transport Layer Security | https://fr.wikipedia.org/wiki/Transport_Layer_Security | français | article | CC BY-SA
+ressource: Wikipédia, Proxy | https://fr.wikipedia.org/wiki/Proxy | français | article | CC BY-SA
+ressource: Mitmproxy, lire ses propres échanges web | https://github.com/mitmproxy/mitmproxy | anglais | outil | MIT

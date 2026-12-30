@@ -1,0 +1,10 @@
+titre: Comprendre un programme de loin
+genre: liens
+
+ressource: Documentation d'OpenTelemetry, Introduction à l'observabilité | https://opentelemetry.io/fr/docs/concepts/observability-primer/ | français | cours | CC BY
+ressource: Documentation d'OpenTelemetry, Qu'est-ce qu'OpenTelemetry ? | https://opentelemetry.io/fr/docs/what-is-opentelemetry/ | français | cours | CC BY
+ressource: Glossaire du cloud natif, CNCF, Observabilité | https://glossary.cncf.io/fr/observability/ | français | cours | CC BY
+ressource: Documentation de .NET, Observabilité .NET avec OpenTelemetry | https://learn.microsoft.com/fr-fr/dotnet/core/diagnostics/observability-with-otel | français | cours | CC BY
+ressource: School of SRE, Observability | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/observability/ | anglais | cours | CC BY
+ressource: Wikipédia, Surveillance (informatique) | https://fr.wikipedia.org/wiki/Surveillance_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Observability (software) | https://en.wikipedia.org/wiki/Observability_(software) | anglais | article | CC BY-SA

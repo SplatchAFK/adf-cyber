@@ -1,0 +1,9 @@
+titre: Suivre une demande de bout en bout
+genre: liens
+
+ressource: Documentation d'OpenTelemetry, Traces | https://opentelemetry.io/fr/docs/concepts/signals/traces/ | français | cours | CC BY
+ressource: Documentation d'OpenTelemetry, Propagation du contexte | https://opentelemetry.io/fr/docs/concepts/context-propagation/ | français | cours | CC BY
+ressource: OpenTelemetry Demo, une boutique entière à observer | https://github.com/open-telemetry/opentelemetry-demo | anglais | exercice | Apache 2.0
+ressource: Wikipédia, Microservices | https://fr.wikipedia.org/wiki/Microservices | français | article | CC BY-SA
+ressource: Wikipedia, Tracing (software) | https://en.wikipedia.org/wiki/Tracing_(software) | anglais | article | CC BY-SA
+ressource: Jaeger, voir le chemin d'une demande | https://github.com/jaegertracing/jaeger | anglais | outil | Apache 2.0

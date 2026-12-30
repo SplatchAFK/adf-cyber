@@ -1,0 +1,10 @@
+titre: Des artistes sans visage
+genre: liens
+
+ressource: Wikipédia, Banksy | https://fr.wikipedia.org/wiki/Banksy | français | cours | CC BY-SA
+ressource: Wikipédia, Elena Ferrante | https://fr.wikipedia.org/wiki/Elena_Ferrante | français | article | CC BY-SA
+ressource: Wikipédia, Romain Gary | https://fr.wikipedia.org/wiki/Romain_Gary | français | article | CC BY-SA
+ressource: Wikipédia, Thomas Pynchon | https://fr.wikipedia.org/wiki/Thomas_Pynchon | français | article | CC BY-SA
+ressource: Wikipédia, Pseudonyme | https://fr.wikipedia.org/wiki/Pseudonyme | français | article | CC BY-SA
+ressource: Wikipedia, Banksy | https://en.wikipedia.org/wiki/Banksy | anglais | article | CC BY-SA
+ressource: Wikipedia, Elena Ferrante | https://en.wikipedia.org/wiki/Elena_Ferrante | anglais | article | CC BY-SA

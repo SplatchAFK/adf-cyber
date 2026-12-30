@@ -1,0 +1,10 @@
+titre: Ta façon d'écrire
+genre: liens
+
+ressource: Programming Historian, Introduction à la stylométrie en Python | https://programminghistorian.org/fr/lecons/introduction-a-la-stylometrie-avec-python | français | cours | CC BY
+ressource: Wikipédia, Stylométrie | https://fr.wikipedia.org/wiki/Stylom%C3%A9trie | français | article | CC BY-SA
+ressource: Wikipédia, Theodore Kaczynski | https://fr.wikipedia.org/wiki/Theodore_Kaczynski | français | article | CC BY-SA
+ressource: Wikipedia, Stylometry | https://en.wikipedia.org/wiki/Stylometry | anglais | article | CC BY-SA
+ressource: Wikipedia, Adversarial stylometry | https://en.wikipedia.org/wiki/Adversarial_stylometry | anglais | article | CC BY-SA
+ressource: Wikipedia, Forensic linguistics | https://en.wikipedia.org/wiki/Forensic_linguistics | anglais | article | CC BY-SA
+ressource: JStylo, reconnaître un style d'écriture | https://github.com/psal/jstylo | anglais | outil | BSD

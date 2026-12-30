@@ -1,0 +1,10 @@
+titre: Un logiciel qui donne des nouvelles
+genre: liens
+
+ressource: Documentation de .NET, Télémétrie du Kit de développement logiciel (SDK) .NET et de l’interface CLI .NET | https://learn.microsoft.com/fr-fr/dotnet/core/tools/telemetry | français | cours | CC BY
+ressource: MDN, Navigator.sendBeacon() | https://developer.mozilla.org/fr/docs/Web/API/Navigator/sendBeacon | français | cours | CC BY-SA
+ressource: Documentation de Go, Go Telemetry | https://go.dev/doc/telemetry | anglais | cours | CC BY
+ressource: Documentation de Homebrew, Anonymous Analytics | https://docs.brew.sh/Analytics | anglais | cours | BSD
+ressource: Wikipedia, Phoning home | https://en.wikipedia.org/wiki/Phoning_home | anglais | article | CC BY-SA
+ressource: Wikipedia, Crash reporter | https://en.wikipedia.org/wiki/Crash_reporter | anglais | article | CC BY-SA
+ressource: Wikipedia, Windows Error Reporting | https://en.wikipedia.org/wiki/Windows_Error_Reporting | anglais | article | CC BY-SA

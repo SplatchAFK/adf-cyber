@@ -1,0 +1,10 @@
+titre: Voir qui parle
+genre: liens
+
+ressource: Guide de Wireshark, Introduction | https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html | anglais | cours | GPL
+ressource: Wikipédia, Netstat | https://fr.wikipedia.org/wiki/Netstat | français | article | CC BY-SA
+ressource: Sysinternals, TCPView, qui se connecte à quoi | https://learn.microsoft.com/fr-fr/sysinternals/downloads/tcpview | français | outil | CC BY
+ressource: Sysinternals, Process Monitor, tout ce que fait un programme | https://learn.microsoft.com/fr-fr/sysinternals/downloads/procmon | français | outil | CC BY
+ressource: OpenSnitch, demander avant chaque connexion | https://github.com/evilsocket/opensnitch | anglais | outil | GPL
+ressource: Portmaster, voir et bloquer les connexions | https://github.com/safing/portmaster | anglais | outil | GPL
+ressource: PCAPdroid, regarder le réseau de son téléphone | https://github.com/emanuele-f/PCAPdroid | anglais | outil | GPL

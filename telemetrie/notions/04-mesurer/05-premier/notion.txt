@@ -1,0 +1,9 @@
+titre: Ton premier programme qui raconte
+genre: liens
+
+ressource: Documentation d'OpenTelemetry, Débuter pour les développeurs | https://opentelemetry.io/fr/docs/getting-started/dev/ | français | cours | CC BY
+ressource: Documentation d'OpenTelemetry, Instrumentation sans code Python | https://opentelemetry.io/fr/docs/zero-code/python/ | français | cours | CC BY
+ressource: Documentation d'OpenTelemetry, Exemple d'auto-instrumentation | https://opentelemetry.io/fr/docs/zero-code/python/example/ | français | exercice | CC BY
+ressource: Documentation d'OpenTelemetry, Python, Getting Started | https://opentelemetry.io/docs/languages/python/getting-started/ | anglais | exercice | CC BY
+ressource: Documentation d'OpenTelemetry, Node.js, Getting Started | https://opentelemetry.io/docs/languages/js/getting-started/nodejs/ | anglais | exercice | CC BY
+ressource: Documentation de Python, logging - Fonctionnalités de journalisation pour Python | https://docs.python.org/fr/3.11/library/logging.html | français | référence | PSF

@@ -1,0 +1,10 @@
+titre: Des lignes qui servent
+genre: liens
+
+ressource: Documentation de Python, Tutoriel sur la journalisation | https://docs.python.org/fr/3.11/howto/logging.html | français | cours | PSF
+ressource: Documentation de Kubernetes, Architecture de Journalisation d'évènements (logging) | https://kubernetes.io/fr/docs/concepts/cluster-administration/logging/ | français | cours | CC BY
+ressource: Documentation d'OpenTelemetry, Logs | https://opentelemetry.io/docs/concepts/signals/logs/ | anglais | cours | CC BY
+ressource: Wikipédia, Historique (informatique) | https://fr.wikipedia.org/wiki/Historique_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Syslog | https://fr.wikipedia.org/wiki/Syslog | français | article | CC BY-SA
+ressource: Wikipedia, Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing) | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Logging Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html | anglais | référence | CC BY-SA

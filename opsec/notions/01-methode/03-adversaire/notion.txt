@@ -1,0 +1,11 @@
+titre: De qui tu te caches ?
+genre: liens
+
+ressource: Privacy Guides, Menaces courantes | https://www.privacyguides.org/fr/basics/common-threats/ | français | cours | CC BY-SA
+ressource: Guide d'autodéfense numérique, Surveillance et contrôle des communications | https://guide.boum.org/en-ligne-comprendre-surveillance-et-controle-des-communications.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Logiciels malveillants, mouchards et autres espions | https://guide.boum.org/hors-connexions-comprendre-malware-mouchards-espions.html | français | cours | Licence Art Libre
+ressource: Nothing2Hide, Smartphones et sécurité | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:pegasus | français | cours | CC BY-SA
+ressource: Wikipédia, Surveillance globale | https://fr.wikipedia.org/wiki/Surveillance_globale | français | article | CC BY-SA
+ressource: Wikipédia, Économie de la surveillance | https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_surveillance | français | article | CC BY-SA
+ressource: Wikipédia, Ingénierie sociale (sécurité de l'information) | https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_sociale_(s%C3%A9curit%C3%A9_de_l'information) | français | article | CC BY-SA
+ressource: Wikipedia, Data broker | https://en.wikipedia.org/wiki/Data_broker | anglais | article | CC BY-SA

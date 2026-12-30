@@ -1,0 +1,11 @@
+titre: Ton navigateur et les sites
+genre: liens
+
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: MDN, Navigator.sendBeacon() | https://developer.mozilla.org/fr/docs/Web/API/Navigator/sendBeacon | français | cours | CC BY-SA
+ressource: MDN, Privacy on the web | https://developer.mozilla.org/en-US/docs/Web/Privacy | anglais | cours | CC BY-SA
+ressource: Cover Your Tracks, teste ton navigateur | https://coveryourtracks.eff.org/ | anglais | exercice | CC BY
+ressource: Wikipédia, Pistage web | https://fr.wikipedia.org/wiki/Pistage_web | français | article | CC BY-SA
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Google Analytics | https://fr.wikipedia.org/wiki/Google_Analytics | français | article | CC BY-SA
+ressource: ArchWiki, Firefox/Privacy | https://wiki.archlinux.org/title/Firefox/Privacy | anglais | référence | GNU FDL

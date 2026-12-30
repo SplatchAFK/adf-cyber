@@ -1,0 +1,10 @@
+titre: Ton plan à toi
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Sept étapes vers la sécurité numérique | https://ssd.eff.org/fr/module/sept-%C3%A9tapes-vers-la-s%C3%A9curit%C3%A9-num%C3%A9rique | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Guide d'autodéfense numérique, Cas d’usage : un nouveau départ, pour ne plus payer les pots cassés | https://guide.boum.org/hors-connexions-choisir-des-reponses-adaptees-cas-d-usage-un-nouveau-depart.html | français | cours | Licence Art Libre
+ressource: Nothing2Hide, Sécurité numérique : les 10 conseils de base | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:10conseilsdebase | français | cours | CC BY-SA
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | exercice | MIT
+ressource: The Hitchhiker's Guide to Online Anonymity, le guide complet | https://github.com/Anon-Planet/thgtoa/blob/main/docs/guide/index.md | anglais | référence | CC BY-SA
+ressource: Privacy Guides, Outils de protection de la vie privée | https://www.privacyguides.org/fr/tools/ | français | outil | CC BY-SA

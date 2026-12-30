@@ -1,0 +1,9 @@
+titre: Choisir des outils qui n'écoutent pas
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Wikipédia, Logiciel libre | https://fr.wikipedia.org/wiki/Logiciel_libre | français | article | CC BY-SA
+ressource: Wikipédia, Framasoft | https://fr.wikipedia.org/wiki/Framasoft | français | article | CC BY-SA
+ressource: Emancip'Asso, sortir des géants du numérique | https://www.emancipasso.org/ | français | article | CC BY
+ressource: OWASP Cheat Sheets, User Privacy Protection Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: Privacy Guides, Outils de protection de la vie privée | https://www.privacyguides.org/fr/tools/ | français | outil | CC BY-SA

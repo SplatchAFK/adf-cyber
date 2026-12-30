@@ -1,0 +1,11 @@
+titre: Protéger la personne qui parle
+genre: liens
+
+ressource: Documentation de SecureDrop, SecureDrop for Sources | https://docs.securedrop.org/en/stable/source/source.html | anglais | cours | AGPL
+ressource: Freedom of the Press Foundation, Source protection | https://freedom.press/digisec/guides/source-protection/ | anglais | cours | CC BY
+ressource: Wikipédia, Protection des sources d'information des journalistes | https://fr.wikipedia.org/wiki/Protection_des_sources_d'information_des_journalistes | français | article | CC BY-SA
+ressource: Wikipédia, Lanceur d'alerte | https://fr.wikipedia.org/wiki/Lanceur_d'alerte | français | article | CC BY-SA
+ressource: Wikipédia, SecureDrop | https://fr.wikipedia.org/wiki/SecureDrop | français | article | CC BY-SA
+ressource: Wikipédia, GlobaLeaks | https://fr.wikipedia.org/wiki/GlobaLeaks | français | article | CC BY-SA
+ressource: Wikipédia, Mark Felt | https://fr.wikipedia.org/wiki/Mark_Felt | français | article | CC BY-SA
+ressource: Freedom of the Press Foundation, Here’s how to share sensitive leaks with the press | https://freedom.press/digisec/blog/sharing-sensitive-leaks-press/ | anglais | article | CC BY

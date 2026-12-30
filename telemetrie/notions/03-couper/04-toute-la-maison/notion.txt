@@ -1,0 +1,10 @@
+titre: Couper pour toute la maison
+genre: liens
+
+ressource: Privacy Guides, Filtrage DNS | https://www.privacyguides.org/fr/self-hosting/dns-filtering/ | français | cours | CC BY-SA
+ressource: Documentation de Pi-hole, Installation | https://docs.pi-hole.net/main/basic-install/ | anglais | cours | CC BY-SA
+ressource: Documentation de Pi-hole, Unbound | https://docs.pi-hole.net/guides/dns/unbound/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Hosts | https://fr.wikipedia.org/wiki/Hosts | français | article | CC BY-SA
+ressource: Wikipédia, Pi-hole | https://fr.wikipedia.org/wiki/Pi-hole | français | article | CC BY-SA
+ressource: Wikipedia, Pi-hole | https://en.wikipedia.org/wiki/Pi-hole | anglais | article | CC BY-SA
+ressource: AdGuard Home, filtrer toute la maison | https://github.com/AdguardTeam/AdGuardHome | anglais | outil | GPL

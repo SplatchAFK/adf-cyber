@@ -1,0 +1,10 @@
+titre: Voir une attaque arriver
+genre: liens
+
+ressource: Wikipédia, Système de détection d'intrusion | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9tection_d'intrusion | français | cours | CC BY-SA
+ressource: Wikipédia, Endpoint detection and response | https://fr.wikipedia.org/wiki/Endpoint_detection_and_response | français | article | CC BY-SA
+ressource: Wikipédia, Security information and event management | https://fr.wikipedia.org/wiki/Security_information_and_event_management | français | article | CC BY-SA
+ressource: Wikipédia, Centre des opérations de sécurité | https://fr.wikipedia.org/wiki/Centre_des_op%C3%A9rations_de_s%C3%A9curit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, ATT&CK | https://fr.wikipedia.org/wiki/ATT%26CK | français | article | CC BY-SA
+ressource: Wikipédia, Détection d'anomalies | https://fr.wikipedia.org/wiki/D%C3%A9tection_d'anomalies | français | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Logging Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html | anglais | référence | CC BY-SA

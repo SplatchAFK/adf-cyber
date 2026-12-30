@@ -1,0 +1,10 @@
+titre: Mesurer de loin
+genre: liens
+
+ressource: Wikipédia, Télémesure | https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9mesure | français | cours | CC BY-SA
+ressource: NASA, comment on parle à une sonde | https://science.nasa.gov/learn/basics-of-space-flight/chapter10-1/ | anglais | cours | domaine public
+ressource: Wikipédia, Capteur | https://fr.wikipedia.org/wiki/Capteur | français | article | CC BY-SA
+ressource: Wikipédia, Radiosonde | https://fr.wikipedia.org/wiki/Radiosonde | français | article | CC BY-SA
+ressource: Wikipédia, Système Argos | https://fr.wikipedia.org/wiki/Syst%C3%A8me_Argos | français | article | CC BY-SA
+ressource: Wikipédia, Sonde spatiale | https://fr.wikipedia.org/wiki/Sonde_spatiale | français | article | CC BY-SA
+ressource: Wikipedia, Telemetry | https://en.wikipedia.org/wiki/Telemetry | anglais | article | CC BY-SA

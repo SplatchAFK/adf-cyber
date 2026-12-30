@@ -1,0 +1,9 @@
+titre: Une vieille adresse mail
+genre: liens
+
+ressource: Wikipédia, Ross Ulbricht | https://fr.wikipedia.org/wiki/Ross_Ulbricht | français | cours | CC BY-SA
+ressource: Wikipédia, AlphaBay | https://fr.wikipedia.org/wiki/AlphaBay | français | article | CC BY-SA
+ressource: Wikipédia, Opération Onymous | https://fr.wikipedia.org/wiki/Op%C3%A9ration_Onymous | français | article | CC BY-SA
+ressource: Wikipedia, Silk Road (marketplace) | https://en.wikipedia.org/wiki/Silk_Road_(marketplace) | anglais | article | CC BY-SA
+ressource: Wikipedia, Ross Ulbricht | https://en.wikipedia.org/wiki/Ross_Ulbricht | anglais | article | CC BY-SA
+ressource: Wikipedia, AlphaBay | https://en.wikipedia.org/wiki/AlphaBay | anglais | article | CC BY-SA

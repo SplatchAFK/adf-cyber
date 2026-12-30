@@ -1,0 +1,10 @@
+titre: Cinq questions avant d'agir
+genre: liens
+
+ressource: Guide d'autodéfense numérique, Évaluation des risques | https://guide.boum.org/hors-connexions-choisir-des-reponses-adaptees-evaluation-des-risques.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Définir une politique de sécurité | https://guide.boum.org/hors-connexions-choisir-des-reponses-adaptees-politique-de-securite.html | français | cours | Licence Art Libre
+ressource: Privacy Guides, Modélisation des menaces | https://www.privacyguides.org/fr/basics/threat-modeling/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Wikipédia, Modèle de menace | https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_menace | français | article | CC BY-SA
+ressource: Wikipedia, Threat model | https://en.wikipedia.org/wiki/Threat_model | anglais | article | CC BY-SA
+ressource: Les cinq étapes de l'OPSEC, renseignement américain | https://archive.dni.gov/index.php/ncsc-what-we-do/operations-security | anglais | référence | domaine public

@@ -1,0 +1,9 @@
+titre: Interroger toutes ses machines
+genre: liens
+
+ressource: Documentation d'osquery, Using osqueryi | https://github.com/osquery/osquery/blob/master/docs/wiki/introduction/using-osqueryi.md | anglais | cours | Apache 2.0
+ressource: Documentation d'osquery, SQL introduction | https://github.com/osquery/osquery/blob/master/docs/wiki/introduction/sql.md | anglais | cours | Apache 2.0
+ressource: Documentation d'osquery, Using osqueryd | https://github.com/osquery/osquery/blob/master/docs/wiki/introduction/using-osqueryd.md | anglais | cours | Apache 2.0
+ressource: Wikipédia, Structured Query Language | https://fr.wikipedia.org/wiki/Structured_Query_Language | français | article | CC BY-SA
+ressource: Wikipédia, Supervision (informatique) | https://fr.wikipedia.org/wiki/Supervision_(informatique) | français | article | CC BY-SA
+ressource: Osquery, lire sa machine comme une base de données | https://github.com/osquery/osquery | anglais | outil | Apache 2.0

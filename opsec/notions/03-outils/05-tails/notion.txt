@@ -1,0 +1,11 @@
+titre: Un ordinateur qui oublie tout
+genre: liens
+
+ressource: Documentation de Tails, Fonctionnalités et logiciels inclus | https://tails.net/doc/about/features/index.fr.html | français | cours | GPL
+ressource: Documentation de Tails, Démarrer Tails sur PC | https://tails.net/doc/first_steps/start/pc/index.fr.html | français | cours | GPL
+ressource: Documentation de Tails, Comment puis-je avoir confiance en Tails ? | https://tails.net/doc/about/trust/index.fr.html | français | cours | GPL
+ressource: Documentation de Tails, Stockage persistant | https://tails.net/doc/persistent_storage/index.fr.html | français | cours | GPL
+ressource: Guide d'autodéfense numérique, Utiliser un système live | https://guide.boum.org/hors-connexions-outils-utiliser-un-systeme-live.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Cas d’usage : travailler sur un document sensible | https://guide.boum.org/hors-connexions-choisir-des-reponses-adaptees-cas-d-usage-travailler-sur-un-document-sensible.html | français | cours | Licence Art Libre
+ressource: Wikipédia, Tails (système d'exploitation) | https://fr.wikipedia.org/wiki/Tails_(syst%C3%A8me_d'exploitation) | français | article | CC BY-SA
+ressource: Wikipedia, Tails (operating system) | https://en.wikipedia.org/wiki/Tails_(operating_system) | anglais | article | CC BY-SA

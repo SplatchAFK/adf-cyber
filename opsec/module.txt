@@ -1,0 +1,12 @@
+id: opsec
+genre: cursus
+nom: OPSEC, rester invisible
+description: Comment on retrouve quelqu'un, comment certains disparaissent, et la petite erreur qui les trahit.
+version: 0.1.0
+base: 0.1.0
+groupe: methode | La méthode
+groupe: trahir | Ce qui trahit
+groupe: outils | Les outils des invisibles
+groupe: histoires | Comment ils ont fait
+groupe: erreurs | L'erreur qui a tout gâché
+groupe: toi | Et toi ?

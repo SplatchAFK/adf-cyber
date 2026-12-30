@@ -1,0 +1,10 @@
+titre: Ta voiture et ton compteur
+genre: liens
+
+ressource: EFF, How to Figure Out What Your Car Knows About You (and Opt Out of Sharing When You Can) | https://www.eff.org/deeplinks/2024/03/how-figure-out-what-your-car-knows-about-you-and-opt-out-sharing-when-you-can | anglais | cours | CC BY
+ressource: Wikipédia, Véhicule connecté | https://fr.wikipedia.org/wiki/V%C3%A9hicule_connect%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, ECall | https://fr.wikipedia.org/wiki/ECall | français | article | CC BY-SA
+ressource: Wikipédia, Linky | https://fr.wikipedia.org/wiki/Linky | français | article | CC BY-SA
+ressource: Wikipédia, Compteur communicant | https://fr.wikipedia.org/wiki/Compteur_communicant | français | article | CC BY-SA
+ressource: Wikipedia, Connected car | https://en.wikipedia.org/wiki/Connected_car | anglais | article | CC BY-SA
+ressource: Wikipedia, Event data recorder | https://en.wikipedia.org/wiki/Event_data_recorder | anglais | article | CC BY-SA

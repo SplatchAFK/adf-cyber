@@ -1,0 +1,68 @@
+# Provenance
+
+La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
+
+Dernière mise à jour : 30/12/2026. Licences lues sur ces pages :
+
+- https://science.nasa.gov/learn/basics-of-space-flight/chapter10-1/ : domaine public, https://www.nasa.gov/nasa-brand-center/images-and-media/
+- https://eyes.nasa.gov/apps/dsn-now/ : domaine public, https://www.nasa.gov/nasa-brand-center/images-and-media/
+- https://wiki.satnogs.org/ : CC BY-SA, https://wiki.satnogs.org/Main_Page
+- https://github.com/projecthorus/radiosonde_auto_rx : GPL, https://github.com/projecthorus/radiosonde_auto_rx/blob/master/LICENSE
+- https://github.com/theOehrly/Fast-F1 : MIT, https://github.com/theOehrly/Fast-F1/blob/main/LICENSE
+- https://go.dev/ : CC BY, https://go.dev/copyright
+- https://docs.brew.sh/ : BSD, https://github.com/Homebrew/brew/blob/main/LICENSE.txt
+- https://learn.microsoft.com/fr-fr/dotnet/ : CC BY, https://github.com/dotnet/docs/blob/main/LICENSE
+- https://developer.mozilla.org/fr/docs/ : CC BY-SA, https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+- https://developer.mozilla.org/en-US/docs/ : CC BY-SA, https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+- https://www.eff.org/ : CC BY, https://www.eff.org/copyright
+- https://www.privacyguides.org/fr/ : CC BY-SA, https://github.com/privacyguides/privacyguides.org
+- https://securityinabox.org/fr/ : CC BY-SA, https://securityinabox.org/fr/about/
+- https://learn.microsoft.com/fr-fr/powershell/module/ : CC BY, https://github.com/MicrosoftDocs/PowerShell-Docs
+- https://ssd.eff.org/fr/module/ : CC BY, https://www.eff.org/copyright
+- https://developer.android.com/ : CC BY, https://developer.android.com/license
+- https://github.com/Exodus-Privacy/exodus : AGPL, https://github.com/Exodus-Privacy/exodus/blob/v1/LICENSE
+- https://github.com/Exodus-Privacy/exodus-standalone : AGPL, https://github.com/Exodus-Privacy/exodus-standalone/blob/master/LICENSE
+- https://github.com/TrackerControl/tracker-control-android : GPL, https://github.com/TrackerControl/tracker-control-android/blob/master/LICENSE
+- https://wiki.archlinux.org/title/ : GNU FDL, https://wiki.archlinux.org/title/Bash
+- https://coveryourtracks.eff.org/ : CC BY, https://www.eff.org/copyright
+- https://code.visualstudio.com/docs/ : CC BY, https://github.com/microsoft/vscode-docs/blob/main/LICENSE.md
+- https://github.com/beatcracker/toptout : MIT, https://github.com/beatcracker/toptout/blob/master/LICENSE
+- https://community.kde.org/ : CC BY-SA, https://community.kde.org/Policies/Telemetry_Policy
+- https://learn.microsoft.com/fr-fr/sysinternals/ : CC BY, https://github.com/MicrosoftDocs/sysinternals/blob/main/LICENSE
+- https://www.wireshark.org/docs/wsug_html_chunked/ : GPL, https://www.wireshark.org/docs/wsug_html_chunked/AppGPL.html
+- https://github.com/evilsocket/opensnitch : GPL, https://github.com/evilsocket/opensnitch/blob/master/LICENSE
+- https://github.com/safing/portmaster : GPL, https://github.com/safing/portmaster/blob/master/LICENSE
+- https://github.com/emanuele-f/PCAPdroid : GPL, https://github.com/emanuele-f/PCAPdroid/blob/master/COPYING
+- https://docs.mitmproxy.org/stable/ : MIT, https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE
+- https://github.com/mitmproxy/mitmproxy : MIT, https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE
+- https://docs.pi-hole.net/ : CC BY-SA, https://docs.pi-hole.net/
+- https://github.com/tldr-pages/tldr/blob/main/pages/ : CC BY, https://github.com/tldr-pages/tldr/blob/main/LICENSE.md
+- https://github.com/AdguardTeam/AdGuardHome : GPL, https://github.com/AdguardTeam/AdGuardHome/blob/master/LICENSE.txt
+- https://github.com/henrypp/simplewall : GPL, https://github.com/henrypp/simplewall/blob/master/LICENSE
+- https://github.com/objective-see/LuLu : GPL, https://github.com/objective-see/LuLu/blob/master/LICENSE.md
+- https://github.com/M66B/NetGuard : GPL, https://github.com/M66B/NetGuard/blob/master/LICENSE
+- https://github.com/celzero/rethink-app : Apache 2.0, https://github.com/celzero/rethink-app/blob/main/LICENSE
+- https://www.emancipasso.org/ : CC BY, https://www.emancipasso.org/
+- https://cheatsheetseries.owasp.org/cheatsheets/ : CC BY-SA, https://cheatsheetseries.owasp.org/
+- https://opentelemetry.io/fr/docs/ : CC BY, https://github.com/open-telemetry/opentelemetry.io/blob/main/LICENSE
+- https://glossary.cncf.io/fr/ : CC BY, https://github.com/cncf/glossary
+- https://linkedin.github.io/school-of-sre/ : CC BY, https://linkedin.github.io/school-of-sre/
+- https://docs.python.org/fr/3.11/ : PSF, https://docs.python.org/fr/3.11/license.html
+- https://kubernetes.io/fr/docs/ : CC BY, https://github.com/kubernetes/website/blob/main/LICENSE
+- https://opentelemetry.io/docs/ : CC BY, https://github.com/open-telemetry/opentelemetry.io/blob/main/LICENSE
+- https://prometheus.io/docs/ : Apache 2.0, https://github.com/prometheus/docs/blob/main/LICENSE
+- https://github.com/jaegertracing/jaeger : Apache 2.0, https://github.com/jaegertracing/jaeger/blob/main/LICENSE
+- https://github.com/open-telemetry/opentelemetry-demo : Apache 2.0, https://github.com/open-telemetry/opentelemetry-demo/blob/main/LICENSE
+- https://github.com/grafana/grafana : AGPL, https://github.com/grafana/grafana/blob/main/LICENSE
+- https://github.com/netdata/netdata : GPL, https://github.com/netdata/netdata/blob/master/LICENSE
+- https://www.nist.gov/blogs/cybersecurity-insights/differential-privacy-privacy-preserving-data-analysis-introduction-our : domaine public, https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+- https://github.com/google/differential-privacy : Apache 2.0, https://github.com/google/differential-privacy/blob/main/LICENSE
+- https://github.com/umami-software/umami : MIT, https://github.com/umami-software/umami/blob/master/LICENSE
+- https://github.com/matomo-org/matomo : GPL, https://github.com/matomo-org/matomo/blob/5.x-dev/LICENSE
+- https://ebpf.io/fr-fr/ : CC BY, https://ebpf.io/fr-fr/what-is-ebpf/
+- https://falco.org/docs/ : CC BY, https://github.com/falcosecurity/falco-website/blob/master/LICENSE
+- https://github.com/bpftrace/bpftrace : Apache 2.0, https://github.com/bpftrace/bpftrace/blob/master/LICENSE
+- https://github.com/zeek/zeek-docs/blob/master/ : CC BY, https://github.com/zeek/zeek-docs/blob/master/LICENSE
+- https://github.com/osquery/osquery/blob/master/docs/wiki/ : Apache 2.0, https://github.com/osquery/osquery/blob/master/LICENSE
+- https://github.com/osquery/osquery : Apache 2.0, https://github.com/osquery/osquery/blob/master/LICENSE
+- Wikipédia, Wikilivres, Wikiversité, Stack Overflow, Learn X in Y minutes : CC BY-SA. Rosetta Code : GNU FDL.

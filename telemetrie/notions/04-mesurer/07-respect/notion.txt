@@ -1,0 +1,12 @@
+titre: Mesurer sans espionner
+genre: liens
+
+ressource: NIST, protéger les personnes dans des données | https://www.nist.gov/blogs/cybersecurity-insights/differential-privacy-privacy-preserving-data-analysis-introduction-our | anglais | cours | domaine public
+ressource: Wikipédia, Confidentialité différentielle | https://fr.wikipedia.org/wiki/Confidentialit%C3%A9_diff%C3%A9rentielle | français | article | CC BY-SA
+ressource: Wikipédia, Matomo (logiciel) | https://fr.wikipedia.org/wiki/Matomo_(logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Differential privacy | https://en.wikipedia.org/wiki/Differential_privacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Randomized response | https://en.wikipedia.org/wiki/Randomized_response | anglais | article | CC BY-SA
+ressource: Wikipedia, Local differential privacy | https://en.wikipedia.org/wiki/Local_differential_privacy | anglais | article | CC BY-SA
+ressource: Google, des bibliothèques de confidentialité différentielle | https://github.com/google/differential-privacy | anglais | outil | Apache 2.0
+ressource: Umami, compter ses visites sans pister | https://github.com/umami-software/umami | anglais | outil | MIT
+ressource: Matomo, des statistiques gardées chez soi | https://github.com/matomo-org/matomo | anglais | outil | GPL

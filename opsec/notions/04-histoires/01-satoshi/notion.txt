@@ -1,0 +1,10 @@
+titre: Satoshi Nakamoto, jamais retrouvé
+genre: liens
+
+ressource: Wikipédia, Satoshi Nakamoto | https://fr.wikipedia.org/wiki/Satoshi_Nakamoto | français | cours | CC BY-SA
+ressource: Wikipédia, Cypherpunk | https://fr.wikipedia.org/wiki/Cypherpunk | français | article | CC BY-SA
+ressource: Wikipédia, Bitcoin | https://fr.wikipedia.org/wiki/Bitcoin | français | article | CC BY-SA
+ressource: Wikipedia, Satoshi Nakamoto | https://en.wikipedia.org/wiki/Satoshi_Nakamoto | anglais | article | CC BY-SA
+ressource: Wikipedia, Cypherpunk | https://en.wikipedia.org/wiki/Cypherpunk | anglais | article | CC BY-SA
+ressource: Wikipedia, Hal Finney (computer scientist) | https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist) | anglais | article | CC BY-SA
+ressource: Wikipedia, Nick Szabo | https://en.wikipedia.org/wiki/Nick_Szabo | anglais | article | CC BY-SA

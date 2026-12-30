@@ -1,0 +1,9 @@
+titre: Une seule connexion sans protection
+genre: liens
+
+ressource: Wikipedia, Hector Monsegur | https://en.wikipedia.org/wiki/Hector_Monsegur | anglais | cours | CC BY-SA
+ressource: Wikipédia, LulzSec | https://fr.wikipedia.org/wiki/LulzSec | français | article | CC BY-SA
+ressource: Wikipédia, Anonymous (collectif) | https://fr.wikipedia.org/wiki/Anonymous_(collectif) | français | article | CC BY-SA
+ressource: Wikipédia, Kevin Mitnick | https://fr.wikipedia.org/wiki/Kevin_Mitnick | français | article | CC BY-SA
+ressource: Wikipedia, Guccifer 2.0 | https://en.wikipedia.org/wiki/Guccifer_2.0 | anglais | article | CC BY-SA
+ressource: Wikipedia, The Cuckoo's Egg (book) | https://en.wikipedia.org/wiki/The_Cuckoo's_Egg_(book) | anglais | article | CC BY-SA

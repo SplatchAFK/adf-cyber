@@ -1,0 +1,10 @@
+titre: Couper sur le téléphone
+genre: liens
+
+ressource: Security in a Box, Protéger votre appareil Android | https://securityinabox.org/fr/phones-and-computers/android | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre appareil iOS | https://securityinabox.org/fr/phones-and-computers/ios | français | cours | CC BY-SA
+ressource: EFF, How to Disable Ad ID Tracking on iOS and Android, and Why You Should Do It Now | https://www.eff.org/deeplinks/2022/05/how-disable-ad-id-tracking-ios-and-android-and-why-you-should-do-it-now | anglais | article | CC BY
+ressource: Privacy Guides, Smartphones | https://www.privacyguides.org/fr/mobile-phones/ | français | outil | CC BY-SA
+ressource: NetGuard, couper internet application par application | https://github.com/M66B/NetGuard | anglais | outil | GPL
+ressource: TrackerControl, voir et couper les mouchards sur Android | https://github.com/TrackerControl/tracker-control-android | anglais | outil | GPL
+ressource: Rethink, un pare-feu et un DNS pour Android | https://github.com/celzero/rethink-app | anglais | outil | Apache 2.0

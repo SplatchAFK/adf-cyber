@@ -1,0 +1,13 @@
+titre: Trois relais pour brouiller la piste
+genre: liens
+
+ressource: Guide d'autodéfense numérique, Tor ou le routage en oignon | https://guide.boum.org/en-ligne-comprendre-routage-en-oignon.html | français | cours | Licence Art Libre
+ressource: Guide d'autodéfense numérique, Naviguer sur le web avec Tor | https://guide.boum.org/en-ligne-outils-naviguer-avec-tor.html | français | cours | Licence Art Libre
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : Utiliser Tor | https://ssd.eff.org/fr/module/guide-pratique-utiliser-tor | français | cours | CC BY
+ressource: Privacy Guides, Introduction à Tor | https://www.privacyguides.org/fr/advanced/tor-overview/ | français | cours | CC BY-SA
+ressource: Security in a Box, Anonymiser vos connexions et communications | https://securityinabox.org/fr/internet-connection/anonymity | français | cours | CC BY-SA
+ressource: Nothing2Hide, Protéger son identité en ligne | https://wiki.nothing2hide.org/doku.php?id=protectionnumerique:tor | français | cours | CC BY-SA
+ressource: Wikipédia, Tor (réseau) | https://fr.wikipedia.org/wiki/Tor_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Wikipedia, Onion routing | https://en.wikipedia.org/wiki/Onion_routing | anglais | article | CC BY-SA
+ressource: Projet Tor, What Tor is, how it works, and why people use it | https://support.torproject.org/about-tor/how-tor-works/overview/ | anglais | référence | CC BY
+ressource: ArchWiki, Tor | https://wiki.archlinux.org/title/Tor | anglais | référence | GNU FDL

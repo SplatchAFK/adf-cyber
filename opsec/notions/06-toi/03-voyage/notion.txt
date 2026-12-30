@@ -1,0 +1,9 @@
+titre: En déplacement
+genre: liens
+
+ressource: Security in a Box, Protéger vos informations et vos appareils lors de vos voyages | https://securityinabox.org/fr/assess-plan/safer-travel | français | cours | CC BY-SA
+ressource: Security in a Box, Se protéger contre les menaces physiques | https://securityinabox.org/fr/assess-plan/physical-security | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : activer le mode Isolement sur iPhone | https://ssd.eff.org/fr/module/guide-pratique-activer-le-mode-isolement-sur-iphone | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : chiffrer votre iPhone | https://ssd.eff.org/fr/module/guide-pratique-chiffrer-votre-iphone | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique: chiffrer votre ordinateur Windows, Mac ou Linux | https://ssd.eff.org/fr/module/guide-pratique-chiffrer-votre-appareil-windows | français | cours | CC BY
+ressource: Freedom of the Press Foundation, Reporting in the field | https://freedom.press/digisec/guides/reporting-in-the-field/ | anglais | article | CC BY

@@ -1,0 +1,11 @@
+titre: Couper sur l'ordinateur
+genre: liens
+
+ressource: Privacy Guides, Paramètres de stratégie de groupe | https://www.privacyguides.org/fr/os/windows/group-policies/ | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Windows | https://securityinabox.org/fr/phones-and-computers/windows | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Mac | https://securityinabox.org/fr/phones-and-computers/mac | français | cours | CC BY-SA
+ressource: Wikipédia, Pare-feu (informatique) | https://fr.wikipedia.org/wiki/Pare-feu_(informatique) | français | article | CC BY-SA
+ressource: Simplewall, un pare-feu simple pour Windows | https://github.com/henrypp/simplewall | anglais | outil | GPL
+ressource: Portmaster, voir et bloquer les connexions | https://github.com/safing/portmaster | anglais | outil | GPL
+ressource: LuLu, un pare-feu pour Mac | https://github.com/objective-see/LuLu | anglais | outil | GPL
+ressource: Toptout, couper la télémétrie des outils | https://github.com/beatcracker/toptout | anglais | outil | MIT

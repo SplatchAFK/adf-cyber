@@ -1,0 +1,10 @@
+titre: Voitures de course, avions et baleines
+genre: liens
+
+ressource: Wikipedia, Telemetry | https://en.wikipedia.org/wiki/Telemetry | anglais | cours | CC BY-SA
+ressource: FastF1, la télémétrie des vraies courses en Python | https://github.com/theOehrly/Fast-F1 | anglais | exercice | MIT
+ressource: Wikipédia, Formule 1 | https://fr.wikipedia.org/wiki/Formule_1 | français | article | CC BY-SA
+ressource: Wikipédia, Enregistreur de vol | https://fr.wikipedia.org/wiki/Enregistreur_de_vol | français | article | CC BY-SA
+ressource: Wikipédia, Système Argos | https://fr.wikipedia.org/wiki/Syst%C3%A8me_Argos | français | article | CC BY-SA
+ressource: Wikipedia, Animal migration tracking | https://en.wikipedia.org/wiki/Animal_migration_tracking | anglais | article | CC BY-SA
+ressource: Wikipedia, Biotelemetry | https://en.wikipedia.org/wiki/Biotelemetry | anglais | article | CC BY-SA
